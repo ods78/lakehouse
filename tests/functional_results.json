@@ -1,0 +1,200 @@
+{
+  "generated_at": "2026-12-01T14:23:42.698019",
+  "passed": 32,
+  "failed": 0,
+  "total": 32,
+  "results": [
+    {
+      "group": "Foundation",
+      "name": "container_runtime",
+      "status": "PASS",
+      "detail": "33/33 containers up"
+    },
+    {
+      "group": "Foundation",
+      "name": "postgres_databases",
+      "status": "PASS",
+      "detail": "7/7 service databases"
+    },
+    {
+      "group": "Foundation",
+      "name": "docker_network",
+      "status": "PASS",
+      "detail": "33 attached containers, subnet 172.31.100.0/24"
+    },
+    {
+      "group": "Sources",
+      "name": "mssql_cdc_source",
+      "status": "PASS",
+      "detail": "CDC enabled=1, customers=224012"
+    },
+    {
+      "group": "Sources",
+      "name": "debezium_connector",
+      "status": "PASS",
+      "detail": "connector=RUNNING, tasks=RUNNING"
+    },
+    {
+      "group": "Sources",
+      "name": "kafka_cdc_topic",
+      "status": "PASS",
+      "detail": "lakehouse.lakehouse_src.dbo.customers"
+    },
+    {
+      "group": "Sources",
+      "name": "live_cdc_event",
+      "status": "PASS",
+      "detail": "MSSQL insert -> Debezium -> Kafka (offset 224012) FUNCTEST_142251"
+    },
+    {
+      "group": "Sources",
+      "name": "schema_registry",
+      "status": "PASS",
+      "detail": "HTTP 200 on /subjects"
+    },
+    {
+      "group": "Storage",
+      "name": "ceph_cluster",
+      "status": "PASS",
+      "detail": "HEALTH_OK"
+    },
+    {
+      "group": "Storage",
+      "name": "ceph_s3_buckets",
+      "status": "PASS",
+      "detail": "6/6 buckets"
+    },
+    {
+      "group": "Storage",
+      "name": "s3_object_roundtrip",
+      "status": "PASS",
+      "detail": "PUT+GET lake-landing/functest/probe-20261201142301.txt"
+    },
+    {
+      "group": "Storage",
+      "name": "clickhouse_query",
+      "status": "PASS",
+      "detail": "version 24.8.4.13"
+    },
+    {
+      "group": "Storage",
+      "name": "clickhouse_table_io",
+      "status": "PASS",
+      "detail": "functest.events rows=3"
+    },
+    {
+      "group": "Storage",
+      "name": "clickhouse_cold_policy",
+      "status": "PASS",
+      "detail": "storage policies: default,tiered"
+    },
+    {
+      "group": "Processing",
+      "name": "iceberg_rest_catalog",
+      "status": "PASS",
+      "detail": "HTTP 200 on /v1/config"
+    },
+    {
+      "group": "Processing",
+      "name": "spark_iceberg_bronze_silver",
+      "status": "PASS",
+      "detail": "FUNCTIONAL OK bronze=3 silver=3 snapshots=6"
+    },
+    {
+      "group": "Serving",
+      "name": "trino_reads_iceberg",
+      "status": "PASS",
+      "detail": "bronze rows=\"3\""
+    },
+    {
+      "group": "Serving",
+      "name": "trino_engine",
+      "status": "PASS",
+      "detail": "version \"476\""
+    },
+    {
+      "group": "Serving",
+      "name": "trino_opa_enforced",
+      "status": "PASS",
+      "detail": "guest query rejected"
+    },
+    {
+      "group": "Serving",
+      "name": "starrocks_table_io",
+      "status": "PASS",
+      "detail": "BE alive=True, rows=2"
+    },
+    {
+      "group": "Consumers",
+      "name": "airflow_api_dags",
+      "status": "PASS",
+      "detail": "health=healthy, DAGs=lakehouse_batch,lakehouse_cdc"
+    },
+    {
+      "group": "Consumers",
+      "name": "superset_health",
+      "status": "PASS",
+      "detail": "HTTP 200"
+    },
+    {
+      "group": "Consumers",
+      "name": "mlflow_experiment",
+      "status": "PASS",
+      "detail": "created experiment 618814073944462508"
+    },
+    {
+      "group": "Consumers",
+      "name": "jupyterhub_api",
+      "status": "PASS",
+      "detail": "HTTP 200 (200/403 both indicate a live API)"
+    },
+    {
+      "group": "Consumers",
+      "name": "keycloak_realm",
+      "status": "PASS",
+      "detail": "realm lakehouse HTTP 200"
+    },
+    {
+      "group": "Ops",
+      "name": "vault_kv_roundtrip",
+      "status": "PASS",
+      "detail": "unsealed=True, KV write/read=True"
+    },
+    {
+      "group": "Ops",
+      "name": "opa_policy_decisions",
+      "status": "PASS",
+      "detail": "admin/SELECT=True, analyst/SELECT=True, analyst/INSERT=False, guest/SELECT=False"
+    },
+    {
+      "group": "Ops",
+      "name": "prometheus_scraping",
+      "status": "PASS",
+      "detail": "4/7 active targets up"
+    },
+    {
+      "group": "Ops",
+      "name": "loki_log_ingestion",
+      "status": "PASS",
+      "detail": "5 labels"
+    },
+    {
+      "group": "Ops",
+      "name": "grafana_health",
+      "status": "PASS",
+      "detail": "HTTP 200"
+    },
+    {
+      "group": "Ops",
+      "name": "openmetadata_api",
+      "status": "PASS",
+      "detail": "JWKS HTTP 200"
+    },
+    {
+      "group": "Ops",
+      "name": "haproxy_routing",
+      "status": "PASS",
+      "detail": "5/5 host routes OK"
+    }
+  ]
+}
