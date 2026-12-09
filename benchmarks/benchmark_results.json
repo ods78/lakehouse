@@ -351,29 +351,29 @@
   },
   "phase3_failover": {
     "phase": 3,
-    "generated_at": "2026-11-16T07:41:51.295784+00:00",
+    "generated_at": "2026-12-01T12:51:51.592420+00:00",
     "test": "single-node serving-tier failure (docker restart lakehouse-clickhouse) under continuous load through HAProxy edge",
     "client_path": "python http client -> HAProxy :10080 (Host: clickhouse.lakehouse.local) -> backend be_clickhouse -> clickhouse:8123",
     "concurrency": 6,
     "query": "SELECT lo_year, count() FROM bench.lineorder (2M rows) GROUP BY lo_year",
     "baseline_s": 15,
-    "failure_injected_at": "2026-11-16T07:41:16.510744+00:00",
-    "unavailability_window_s": 12.29,
-    "recovery_time_s_from_restart": 12.29,
-    "first_failure_at_s": 15.36,
-    "first_success_after_failure_s": 27.65,
-    "sustained_recovery_at_s": 27.65,
-    "failed_requests": 8103,
-    "successful_requests": 8688,
-    "total_requests": 16791,
+    "failure_injected_at": "2026-12-01T12:51:20.502758+00:00",
+    "unavailability_window_s": 9.01,
+    "recovery_time_s_from_restart": 9.01,
+    "first_failure_at_s": 15.08,
+    "first_success_after_failure_s": 24.08,
+    "sustained_recovery_at_s": 24.09,
+    "failed_requests": 3454,
+    "successful_requests": 7740,
+    "total_requests": 11194,
     "failure_breakdown": {
-      "http_503": 8091,
-      "TimeoutError: timed out": 12
+      "TimeoutError: timed out": 12,
+      "http_503": 3442
     },
-    "availability_pct_during_test": 51.742,
+    "availability_pct_during_test": 69.144,
     "healthy_latency_ms": {
-      "median": 21.8,
-      "p95": 32.8
+      "median": 22.3,
+      "p95": 47.3
     }
   }
 }

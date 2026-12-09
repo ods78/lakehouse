@@ -1,0 +1,325 @@
+{
+  "generated_at": "2026-12-01T13:12:41+00:00",
+  "suite": "advanced system-design KPIs",
+  "kpis": {
+    "cdc_backpressure": {
+      "rows_inserted": 12000,
+      "insert_wall_s": 0.41,
+      "kafka_growth_while_paused": 0,
+      "pause_held_s": 8,
+      "resume_drain_s": 6.61,
+      "final_offset_delta": 12000,
+      "no_loss": true,
+      "connector_state_after": "RUNNING",
+      "interpretation": "Connector pause creates source-side backlog; resume drains all events with exact offset delta",
+      "timeline": [
+        {
+          "t": 2.19,
+          "offset": 218648
+        }
+      ]
+    },
+    "failure_matrix": {
+      "targets": {
+        "kafka": {
+          "container": "lakehouse-kafka",
+          "first_failure_s_from_injection": 1.17,
+          "recovery_s_from_injection": 8.6,
+          "unavailability_window_s": 7.43,
+          "failed_probes": 2,
+          "total_probes": 23,
+          "availability_pct": 91.3,
+          "restored": true
+        },
+        "debezium": {
+          "container": "lakehouse-debezium",
+          "first_failure_s_from_injection": 2.05,
+          "recovery_s_from_injection": 13.55,
+          "unavailability_window_s": 11.5,
+          "failed_probes": 12,
+          "total_probes": 33,
+          "availability_pct": 63.64,
+          "restored": true
+        },
+        "ceph-rgw": {
+          "container": "lakehouse-ceph-rgw",
+          "first_failure_s_from_injection": 0.72,
+          "recovery_s_from_injection": 119.46,
+          "unavailability_window_s": 118.74,
+          "failed_probes": 1,
+          "total_probes": 22,
+          "availability_pct": 95.45,
+          "restored": true
+        },
+        "postgres": {
+          "container": "lakehouse-postgres",
+          "first_failure_s_from_injection": null,
+          "recovery_s_from_injection": null,
+          "unavailability_window_s": null,
+          "failed_probes": 0,
+          "total_probes": 199,
+          "availability_pct": 100.0,
+          "restored": true
+        },
+        "starrocks-be": {
+          "container": "lakehouse-starrocks-be",
+          "first_failure_s_from_injection": 10.37,
+          "recovery_s_from_injection": 13.78,
+          "unavailability_window_s": 3.41,
+          "failed_probes": 3,
+          "total_probes": 24,
+          "availability_pct": 87.5,
+          "restored": true
+        }
+      },
+      "probe_interval_s": 0.5,
+      "baseline_probes": 10,
+      "settle_probes": 10
+    },
+    "scalability_ladder": {
+      "ladder": [
+        {
+          "vus": 10,
+          "requests": 9583,
+          "rps": 478.9,
+          "p50_ms": 15.0,
+          "p95_ms": 33.0,
+          "p99_ms": 268.4,
+          "error_rate": 0,
+          "exit": 0
+        },
+        {
+          "vus": 50,
+          "requests": 8246,
+          "rps": 410.3,
+          "p50_ms": 80.3,
+          "p95_ms": 284.1,
+          "p99_ms": 562.8,
+          "error_rate": 0,
+          "exit": 0
+        },
+        {
+          "vus": 100,
+          "requests": 7506,
+          "rps": 373.2,
+          "p50_ms": 222.8,
+          "p95_ms": 652.4,
+          "p99_ms": 1156.1,
+          "error_rate": 0,
+          "exit": 0
+        },
+        {
+          "vus": 200,
+          "requests": 5123,
+          "rps": 250.0,
+          "p50_ms": 733.6,
+          "p95_ms": 1725.3,
+          "p99_ms": 2868.9,
+          "error_rate": 0,
+          "exit": 0
+        }
+      ],
+      "scaling": [
+        {
+          "vus": 10,
+          "throughput_scaling_efficiency_pct": 100.0,
+          "p95_degradation_x": 1.0
+        },
+        {
+          "vus": 50,
+          "throughput_scaling_efficiency_pct": 17.1,
+          "p95_degradation_x": 8.61
+        },
+        {
+          "vus": 100,
+          "throughput_scaling_efficiency_pct": 7.8,
+          "p95_degradation_x": 19.77
+        },
+        {
+          "vus": 200,
+          "throughput_scaling_efficiency_pct": 2.6,
+          "p95_degradation_x": 52.28
+        }
+      ],
+      "infrastructure": {
+        "lakehouse-clickhouse": {
+          "cpu_avg_pct": 1093.9,
+          "cpu_peak_pct": 1653.1,
+          "mem_avg_pct": 1.6
+        },
+        "lakehouse-kafka": {
+          "cpu_avg_pct": 56.2,
+          "cpu_peak_pct": 242.1,
+          "mem_avg_pct": 0.4
+        },
+        "lakehouse-debezium": {
+          "cpu_avg_pct": 3.5,
+          "cpu_peak_pct": 13.5,
+          "mem_avg_pct": 0.5
+        },
+        "lakehouse-ceph-osd": {
+          "cpu_avg_pct": 0.5,
+          "cpu_peak_pct": 0.9,
+          "mem_avg_pct": 0.1
+        },
+        "lakehouse-ceph-rgw": {
+          "cpu_avg_pct": 0.3,
+          "cpu_peak_pct": 0.6,
+          "mem_avg_pct": 0.1
+        },
+        "lakehouse-trino": {
+          "cpu_avg_pct": 3.1,
+          "cpu_peak_pct": 9.9,
+          "mem_avg_pct": 1.7
+        },
+        "lakehouse-postgres": {
+          "cpu_avg_pct": 5.9,
+          "cpu_peak_pct": 19.8,
+          "mem_avg_pct": 0.1
+        }
+      },
+      "host_cpu_avg_pct": 45.2,
+      "host_cpu_peak_pct": 58.1,
+      "cpu_seconds_all_services": 930.7,
+      "cpu_seconds_per_1000_queries": 30.557,
+      "total_requests": 30458
+    },
+    "storage_efficiency": {
+      "clickhouse": {
+        "rows": 100000,
+        "compressed_mb": 1.71,
+        "uncompressed_mb": 2.9,
+        "disk_mb": 1.71,
+        "compression_ratio": 1.7
+      },
+      "iceberg": {
+        "snapshots": 4,
+        "s3_objects": 109,
+        "s3_bytes": 4682405,
+        "s3_mb": 4.68
+      },
+      "starrocks_show_data": [
+        [
+          "lineorder",
+          "lineorder",
+          "931.207 KB",
+          "4",
+          "100000"
+        ],
+        [
+          "",
+          "Total",
+          "931.207 KB",
+          "4",
+          ""
+        ]
+      ]
+    },
+    "security_kpis": {
+      "opa_decisions": [
+        {
+          "user": "admin",
+          "operation": "SELECT",
+          "allowed": true,
+          "expected": true,
+          "correct": true
+        },
+        {
+          "user": "admin",
+          "operation": "INSERT",
+          "allowed": true,
+          "expected": true,
+          "correct": true
+        },
+        {
+          "user": "analyst",
+          "operation": "SELECT",
+          "allowed": true,
+          "expected": true,
+          "correct": true
+        },
+        {
+          "user": "analyst",
+          "operation": "INSERT",
+          "allowed": false,
+          "expected": false,
+          "correct": true
+        },
+        {
+          "user": "guest",
+          "operation": "SELECT",
+          "allowed": false,
+          "expected": false,
+          "correct": true
+        }
+      ],
+      "opa_accuracy_pct": 100.0,
+      "vault_unsealed": true,
+      "keycloak_realm_http": 200,
+      "credential_leaks_in_logs": [],
+      "security_pass": true
+    },
+    "slo_scorecard": {
+      "scorecard": [
+        {
+          "slo": "CH query p95 < 100 ms",
+          "actual": 78.4,
+          "target": 100,
+          "unit": "ms",
+          "met": true
+        },
+        {
+          "slo": "Trino query p95 < 1000 ms",
+          "actual": 346.7,
+          "target": 1000,
+          "unit": "ms",
+          "met": true
+        },
+        {
+          "slo": "CDC first event < 10 s",
+          "actual": 5.14,
+          "target": 10,
+          "unit": "s",
+          "met": true
+        },
+        {
+          "slo": "CDC full drain < 30 s",
+          "actual": 9.49,
+          "target": 30,
+          "unit": "s",
+          "met": true
+        },
+        {
+          "slo": "Load error rate < 1%",
+          "actual": 0.0,
+          "target": 1,
+          "unit": "%",
+          "met": true
+        },
+        {
+          "slo": "Worst-case component availability > 50%",
+          "actual": 63.64,
+          "target": 50,
+          "unit": "%",
+          "met": true
+        },
+        {
+          "slo": "CDC no-loss on pause/resume",
+          "actual": 100.0,
+          "target": 100,
+          "unit": "%",
+          "met": true
+        },
+        {
+          "slo": "Security controls pass",
+          "actual": 100.0,
+          "target": 100,
+          "unit": "%",
+          "met": true
+        }
+      ],
+      "met": 8,
+      "total": 8
+    }
+  }
+}

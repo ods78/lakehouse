@@ -1,0 +1,342 @@
+{
+  "generated_at": "2026-12-01T12:48:54+00:00",
+  "dataset": {
+    "lineorder_rows": 100000,
+    "customer_rows": 10000,
+    "product_rows": 2000,
+    "seed": 42
+  },
+  "method": "canonical dataset in all engines; 1 warmup + 5 measured runs per query per engine",
+  "phases": {
+    "dataset_generation": {
+      "customer.csv": 246394,
+      "lineorder.csv": 3185527,
+      "product.csv": 30643
+    },
+    "load_clickhouse": {
+      "load_s": {
+        "lineorder": 0.29,
+        "customer": 0.21,
+        "product": 0.2
+      },
+      "rows": {
+        "lineorder": 100000,
+        "customer": 10000,
+        "product": 2000
+      }
+    },
+    "load_iceberg": {
+      "load_s": {
+        "lineorder": 5.99,
+        "customer": 0.59,
+        "product": 0.42
+      },
+      "rows": {
+        "lineorder": 100000,
+        "customer": 10000,
+        "product": 2000
+      }
+    },
+    "load_starrocks": {
+      "load_s": {
+        "lineorder": 0.86,
+        "customer": 0.74,
+        "product": 0.73
+      },
+      "rows": {
+        "lineorder": 100000,
+        "customer": 10000,
+        "product": 2000
+      }
+    },
+    "query_latency": {
+      "queries": {
+        "Q1_agg_year": {
+          "clickhouse": {
+            "min_s": 0.0132,
+            "median_s": 0.0189,
+            "p95_s": 0.0501,
+            "max_s": 0.0501,
+            "rows": 5,
+            "fingerprint": "504a75478cd89693"
+          },
+          "trino": {
+            "min_s": 0.132,
+            "median_s": 0.1364,
+            "p95_s": 0.1403,
+            "max_s": 0.1403,
+            "rows": 5,
+            "fingerprint": "504a75478cd89693"
+          },
+          "starrocks": {
+            "min_s": 0.0356,
+            "median_s": 0.0376,
+            "p95_s": 0.0404,
+            "max_s": 0.0404,
+            "rows": 5,
+            "fingerprint": "504a75478cd89693"
+          },
+          "_comparison": {
+            "fastest": "clickhouse",
+            "speedup_vs_slowest": 7.22
+          },
+          "_correct": true
+        },
+        "Q2_join_region": {
+          "clickhouse": {
+            "min_s": 0.0268,
+            "median_s": 0.0292,
+            "p95_s": 0.0353,
+            "max_s": 0.0353,
+            "rows": 4,
+            "fingerprint": "cb0135a2454a661a"
+          },
+          "trino": {
+            "min_s": 0.2511,
+            "median_s": 0.2667,
+            "p95_s": 0.2819,
+            "max_s": 0.2819,
+            "rows": 4,
+            "fingerprint": "cb0135a2454a661a"
+          },
+          "starrocks": {
+            "min_s": 0.0513,
+            "median_s": 0.0548,
+            "p95_s": 0.0575,
+            "max_s": 0.0575,
+            "rows": 4,
+            "fingerprint": "cb0135a2454a661a"
+          },
+          "_comparison": {
+            "fastest": "clickhouse",
+            "speedup_vs_slowest": 9.13
+          },
+          "_correct": true
+        },
+        "Q3_three_join": {
+          "clickhouse": {
+            "min_s": 0.0361,
+            "median_s": 0.0379,
+            "p95_s": 0.0477,
+            "max_s": 0.0477,
+            "rows": 32,
+            "fingerprint": "0f383aa9f371c9a8"
+          },
+          "trino": {
+            "min_s": 0.3297,
+            "median_s": 0.342,
+            "p95_s": 0.3467,
+            "max_s": 0.3467,
+            "rows": 32,
+            "fingerprint": "0f383aa9f371c9a8"
+          },
+          "starrocks": {
+            "min_s": 0.0606,
+            "median_s": 0.0724,
+            "p95_s": 0.078,
+            "max_s": 0.078,
+            "rows": 32,
+            "fingerprint": "0f383aa9f371c9a8"
+          },
+          "_comparison": {
+            "fastest": "clickhouse",
+            "speedup_vs_slowest": 9.02
+          },
+          "_correct": true
+        },
+        "Q4_window_topn": {
+          "clickhouse": {
+            "min_s": 0.041,
+            "median_s": 0.0449,
+            "p95_s": 0.0784,
+            "max_s": 0.0784,
+            "rows": 12,
+            "fingerprint": "a5b505df72fe5e3d"
+          },
+          "trino": {
+            "min_s": 0.2722,
+            "median_s": 0.2827,
+            "p95_s": 0.3111,
+            "max_s": 0.3111,
+            "rows": 12,
+            "fingerprint": "a5b505df72fe5e3d"
+          },
+          "starrocks": {
+            "min_s": 0.0671,
+            "median_s": 0.0718,
+            "p95_s": 0.0801,
+            "max_s": 0.0801,
+            "rows": 12,
+            "fingerprint": "a5b505df72fe5e3d"
+          },
+          "_comparison": {
+            "fastest": "clickhouse",
+            "speedup_vs_slowest": 6.3
+          },
+          "_correct": true
+        },
+        "Q5_distinct_segment": {
+          "clickhouse": {
+            "min_s": 0.025,
+            "median_s": 0.0264,
+            "p95_s": 0.0718,
+            "max_s": 0.0718,
+            "rows": 5,
+            "fingerprint": "cd8ea8bf0184223e"
+          },
+          "trino": {
+            "min_s": 0.2995,
+            "median_s": 0.318,
+            "p95_s": 0.3236,
+            "max_s": 0.3236,
+            "rows": 5,
+            "fingerprint": "cd8ea8bf0184223e"
+          },
+          "starrocks": {
+            "min_s": 0.0569,
+            "median_s": 0.0652,
+            "p95_s": 0.069,
+            "max_s": 0.069,
+            "rows": 5,
+            "fingerprint": "cd8ea8bf0184223e"
+          },
+          "_comparison": {
+            "fastest": "clickhouse",
+            "speedup_vs_slowest": 12.05
+          },
+          "_correct": true
+        }
+      },
+      "repeats": 5,
+      "warmup": 1
+    },
+    "cdc_ingest": {
+      "rows_inserted": 50000,
+      "mssql_insert_wall_s": 0.76,
+      "first_kafka_event_s": 5.14,
+      "kafka_complete_s": 9.49,
+      "events_per_s": 5268.7,
+      "kafka_offset_start": 150011,
+      "kafka_offset_end": 200011,
+      "timeline": [
+        {
+          "t_s": 0.76,
+          "kafka_offset": 150011
+        }
+      ],
+      "settings": "Debezium 2.7.3 defaults (batch 2000, poll 500ms); MSSQL CDC capture 5s; Kafka 1 partition"
+    },
+    "bulk_insert": {
+      "rows": 100000,
+      "elapsed_s": 0.03,
+      "rows_per_s": 3070135.0
+    },
+    "concurrent_load": {
+      "wall_s": 70.7,
+      "k6": {
+        "requests": 28155,
+        "rps": 402.12,
+        "duration_median_ms": 42.74,
+        "duration_p95_ms": 293.36,
+        "duration_max_ms": 916.01,
+        "error_rate": 0,
+        "checks_failed": 0
+      },
+      "infrastructure": {
+        "lakehouse-clickhouse": {
+          "cpu_avg_pct": 1110.5,
+          "cpu_peak_pct": 1659.9,
+          "mem_avg_pct": 1.1,
+          "samples": 14
+        },
+        "lakehouse-kafka": {
+          "cpu_avg_pct": 33.3,
+          "cpu_peak_pct": 241.6,
+          "mem_avg_pct": 0.8,
+          "samples": 14
+        },
+        "lakehouse-debezium": {
+          "cpu_avg_pct": 2.4,
+          "cpu_peak_pct": 11.7,
+          "mem_avg_pct": 0.6,
+          "samples": 14
+        },
+        "lakehouse-ceph-osd": {
+          "cpu_avg_pct": 0.5,
+          "cpu_peak_pct": 1.0,
+          "mem_avg_pct": 0.1,
+          "samples": 14
+        },
+        "lakehouse-ceph-rgw": {
+          "cpu_avg_pct": 0.4,
+          "cpu_peak_pct": 1.6,
+          "mem_avg_pct": 0.1,
+          "samples": 14
+        },
+        "lakehouse-trino": {
+          "cpu_avg_pct": 7.6,
+          "cpu_peak_pct": 21.5,
+          "mem_avg_pct": 1.7,
+          "samples": 14
+        },
+        "lakehouse-spark-master": {
+          "cpu_avg_pct": 0.9,
+          "cpu_peak_pct": 8.6,
+          "mem_avg_pct": 0.3,
+          "samples": 14
+        },
+        "lakehouse-postgres": {
+          "cpu_avg_pct": 3.6,
+          "cpu_peak_pct": 12.3,
+          "mem_avg_pct": 0.1,
+          "samples": 14
+        }
+      },
+      "host_cpu_avg_pct": 40.5,
+      "host_cpu_peak_pct": 49.0,
+      "k6_exit": 0,
+      "k6_stderr": ""
+    },
+    "storage_throughput": {
+      "object_mib": 8,
+      "put": {
+        "seconds": 2.24,
+        "MiB_per_s": 3.57,
+        "ok": true
+      },
+      "get": {
+        "seconds": 1.96,
+        "MiB_per_s": 4.07,
+        "ok": true
+      }
+    },
+    "resilience": {
+      "phase": 3,
+      "generated_at": "2026-12-01T12:51:51.592420+00:00",
+      "test": "single-node serving-tier failure (docker restart lakehouse-clickhouse) under continuous load through HAProxy edge",
+      "client_path": "python http client -> HAProxy :10080 (Host: clickhouse.lakehouse.local) -> backend be_clickhouse -> clickhouse:8123",
+      "concurrency": 6,
+      "query": "SELECT lo_year, count() FROM bench.lineorder (2M rows) GROUP BY lo_year",
+      "baseline_s": 15,
+      "failure_injected_at": "2026-12-01T12:51:20.502758+00:00",
+      "unavailability_window_s": 9.01,
+      "recovery_time_s_from_restart": 9.01,
+      "first_failure_at_s": 15.08,
+      "first_success_after_failure_s": 24.08,
+      "sustained_recovery_at_s": 24.09,
+      "failed_requests": 3454,
+      "successful_requests": 7740,
+      "total_requests": 11194,
+      "failure_breakdown": {
+        "TimeoutError: timed out": 12,
+        "http_503": 3442
+      },
+      "availability_pct_during_test": 69.144,
+      "healthy_latency_ms": {
+        "median": 22.3,
+        "p95": 47.3
+      },
+      "runner_exit": 0
+    }
+  }
+}
