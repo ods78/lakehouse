@@ -11,3 +11,14 @@ dbt/logs/
 
 # Large artifacts (reproducible: benchmarks/gen_dataset.py + jar downloads)
 *.log
+
+# Generated datasets and bulky run workspaces (archived in the shipped *.zip files)
+contract_stage53b/workspace/
+contract_stage53b/results/
+contract_stage53b/oracle/
+stage55_controlled_benchmark/data/
+final_evidence_export/final_evidence_supplement.zip
+!final_evidence_export/README.txt
+!final_evidence_export/FINAL_EXPERIMENT_LIMITATIONS.md
+!final_evidence_export/MASTER_ARTIFACT_INVENTORY.json
+!final_evidence_export/SHA256SUMS
