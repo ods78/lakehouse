@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render docs/BENCHMARK_REPORT.md from comparative_results.json + evidence manifests."""
+"""Render docs/reports/BENCHMARK_REPORT.md from comparative_results.json + evidence manifests."""
 import json
 import pathlib
 import statistics
@@ -7,7 +7,7 @@ import statistics
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 RES = json.loads((ROOT / "benchmarks" / "comparative_results.json").read_text())
 P = RES["phases"]
-ENV = json.loads((ROOT / "lakehouse_environment_kit" / "environment.current.json").read_text())
+ENV = json.loads((ROOT / "evidence" / "environment" / "lakehouse_environment_kit" / "environment.current.json").read_text())
 FUNC_PATH = ROOT / "tests" / "functional_results.json"
 FUNC = json.loads(FUNC_PATH.read_text()) if FUNC_PATH.exists() else None
 
@@ -338,7 +338,7 @@ A("```")
 A("")
 A("- Raw metrics: `benchmarks/comparative_results.json`")
 A("- Functional results: `tests/functional_results.json`")
-A("- Environment evidence: `lakehouse_environment_kit/environment.current.json` and `evidence/current-env-01/`")
+A("- Environment evidence: `evidence/environment/lakehouse_environment_kit/environment.current.json` and `evidence/environment/lakehouse_environment_kit/evidence/current-env-01/`")
 A("- Benchmark job scripts: `benchmarks/comparative_benchmark.py`, `benchmarks/phase3_failover.py`")
 A("")
 A("### Limitations")
@@ -351,6 +351,6 @@ A("- S3 throughput wall times include CLI container startup; steady-state rates 
 A("- These are performance measurements, not the historical benchmark environment described by "
   "`environment.partial.json`.")
 
-out = ROOT / "docs" / "BENCHMARK_REPORT.md"
+out = ROOT / "docs" / "reports" / "BENCHMARK_REPORT.md"
 out.write_text("\n".join(lines) + "\n")
 print("wrote", out, "(%d lines)" % len(lines))

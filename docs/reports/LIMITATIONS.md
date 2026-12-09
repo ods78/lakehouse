@@ -15,4 +15,4 @@
 9. Empty tables (Q0 batch rejection) legitimately have metadata objects but no data objects.
 10. No historical Stage 5.3.A/5.3.B/5.4.A result was modified.
 11. Isolated leftovers from superseded debugging iterations were removed under a strict
-    s54b_/s54b- name guard; see results/legacy_cleanup.json.
+    s54b_/s54b- name guard; see evidence/results/legacy_cleanup.json.

@@ -9,8 +9,15 @@ import json
 import pathlib
 import sys
 
-ROOT = pathlib.Path(__file__).resolve().parents[2]
-STAGE = ROOT / "contract_stage53"
+def _repo_root(p):
+    for parent in p.parents:
+        if (parent / "docker-compose.yml").exists():
+            return parent
+    return p.parents[4]
+
+
+ROOT = _repo_root(pathlib.Path(__file__).resolve())
+STAGE = ROOT / "evidence" / "stages" / "contract_stage53"
 RES = STAGE / "results"
 
 
@@ -19,7 +26,7 @@ def sha256(path):
 
 
 inspection = json.loads((RES / "enforcement_inspection.json").read_text())
-current = json.loads((ROOT / "lakehouse_environment_kit/environment.current.json").read_text())
+current = json.loads((ROOT / "evidence" / "environment" / "lakehouse_environment_kit/environment.current.json").read_text())
 
 packaged = [
     ("results/enforcement_inspection.json", "read-only enforcement inspection"),
@@ -31,7 +38,7 @@ packaged = [
 # Inherited host capture refs must resolve inside this experiment package.
 import shutil  # noqa: E402
 for ref in ("host.json", "SHA256SUMS", "container-inventory.json"):
-    src = ROOT / "lakehouse_environment_kit/evidence/current-env-01" / ref
+    src = ROOT / "evidence" / "environment" / "lakehouse_environment_kit/evidence/current-env-01" / ref
     dst = STAGE / "evidence/current-env-01" / ref
     dst.parent.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(src, dst)

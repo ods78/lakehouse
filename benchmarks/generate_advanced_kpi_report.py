@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render docs/ADVANCED_KPI_REPORT.md from advanced_kpi_results.json."""
+"""Render docs/reports/ADVANCED_KPI_REPORT.md from advanced_kpi_results.json."""
 import json
 import pathlib
 
@@ -21,7 +21,7 @@ def table(headers, rows):
 A("# LakeHouse — Advanced System-Design KPI Report")
 A("")
 A(f"> Generated: {R['generated_at']} · Raw data: `benchmarks/advanced_kpi_results.json` · "
-  "Companion: `docs/BENCHMARK_REPORT.md`")
+  "Companion: `docs/reports/BENCHMARK_REPORT.md`")
 A("")
 A("## 1. Executive summary")
 A("")
@@ -250,6 +250,6 @@ A("- Single host, single Kafka partition, single ClickHouse/StarRocks node — t
   "this topology and must be re-measured after scaling out.")
 A("- SLO targets are proposed defaults for this study, not agreed production objectives.")
 
-out = ROOT / "docs" / "ADVANCED_KPI_REPORT.md"
+out = ROOT / "docs" / "reports" / "ADVANCED_KPI_REPORT.md"
 out.write_text("\n".join(L) + "\n")
 print("wrote", out, "(%d lines)" % len(L))

@@ -8,9 +8,16 @@ import re
 import sys
 import zipfile
 
-ROOT = pathlib.Path(__file__).resolve().parents[2]
-STAGE = ROOT / "contract_stage53"
-OUT = ROOT / "contract_scientific_validation.zip"
+def _repo_root(p):
+    for parent in p.parents:
+        if (parent / "docker-compose.yml").exists():
+            return parent
+    return p.parents[4]
+
+
+ROOT = _repo_root(pathlib.Path(__file__).resolve())
+STAGE = ROOT / "evidence" / "stages" / "contract_stage53"
+OUT = ROOT / "evidence" / "archives" / "contract_scientific_validation.zip"
 SCAN = STAGE / "results/package_scan.json"
 
 FORBIDDEN = re.compile(

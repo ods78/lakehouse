@@ -4,8 +4,15 @@ import datetime
 import json
 import pathlib
 
-ROOT = pathlib.Path(__file__).resolve().parents[2]
-STAGE = ROOT / "contract_stage53"
+def _repo_root(p):
+    for parent in p.parents:
+        if (parent / "docker-compose.yml").exists():
+            return parent
+    return p.parents[4]
+
+
+ROOT = _repo_root(pathlib.Path(__file__).resolve())
+STAGE = ROOT / "evidence" / "stages" / "contract_stage53"
 RES = STAGE / "results"
 
 
@@ -189,7 +196,7 @@ A("")
 scan_path = RES / "package_scan.json"
 if scan_path.exists():
     scan = json.loads(scan_path.read_text())
-    A("The sanitized evidence archive is `contract_scientific_validation.zip` in the repo root. "
+    A("The sanitized evidence archive is `contract_scientific_validation.zip` under `evidence/archives/`. "
       "The pre-export scan status is `%s` with %d findings across %d files; the current "
       "archive SHA-256 is recorded in `results/package_scan.json`."
       % (scan.get("status"), len(scan.get("findings", [])), scan.get("scanned_files", 0)))

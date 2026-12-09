@@ -13,8 +13,15 @@ import shlex
 import subprocess
 import sys
 
-ROOT = pathlib.Path(__file__).resolve().parents[2]
-STAGE = ROOT / "contract_stage53"
+def _repo_root(p):
+    for parent in p.parents:
+        if (parent / "docker-compose.yml").exists():
+            return parent
+    return p.parents[4]
+
+
+ROOT = _repo_root(pathlib.Path(__file__).resolve())
+STAGE = ROOT / "evidence" / "stages" / "contract_stage53"
 RES = STAGE / "results"
 RES.mkdir(parents=True, exist_ok=True)
 
@@ -177,7 +184,7 @@ out = {
     "observation_interval_utc": {"start": start, "end": end},
     "method": "read-only config inspection and local file review; no service was restarted or modified",
     "software_versions": {s["component"]: s["version"] for s in json.loads(
-        (ROOT / "lakehouse_environment_kit/environment.current.json").read_text())["services"]},
+        (ROOT / "evidence" / "environment" / "lakehouse_environment_kit/environment.current.json").read_text())["services"]},
     "fixture": fixture,
     "classifications": findings,
     "summary": {

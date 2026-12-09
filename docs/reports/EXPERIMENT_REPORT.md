@@ -79,7 +79,7 @@ B1–B3 comparisons were not executed.
 ## Reproduction
 
 ```bash
-cd ~/Dockers/LakeHouse/stage54_live
+cd ~/Dockers/LakeHouse/evidence/stages/stage54_live
 python3 contract_validation/run_experiment.py
 python3 contract_validation/build_reports.py
 python3 -m unittest -v tests/test_stage54b.py

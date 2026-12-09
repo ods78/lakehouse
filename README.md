@@ -208,19 +208,46 @@ python3 benchmarks/phase3_failover.py
 |---|---|
 | [`docs/architecture.md`](docs/architecture.md) | Layer map & integration contract per service |
 | [`docs/runbook.md`](docs/runbook.md) | Per-service operations, SSO wiring, DR procedures |
+| [`docs/reports/BENCHMARK_REPORT.md`](docs/reports/BENCHMARK_REPORT.md) | Comparative benchmark & verification report |
+| [`docs/reports/ADVANCED_KPI_REPORT.md`](docs/reports/ADVANCED_KPI_REPORT.md) | Advanced system-design KPI report |
+| [`docs/reports/EXPERIMENT_REPORT.md`](docs/reports/EXPERIMENT_REPORT.md) | Stage 5.4 contract-validation experiment report |
+| [`docs/reports/LIMITATIONS.md`](docs/reports/LIMITATIONS.md) | Scope and limitations of the evaluation |
+| [`docs/reports/REPRODUCIBILITY.md`](docs/reports/REPRODUCIBILITY.md) | Reproduction commands for Stage 5.4.B |
+| [`docs/REPO_MAP.md`](docs/REPO_MAP.md) | Where every file category lives |
 
 ## Project Layout
 
 ```text
 LakeHouse/
-├── lakehouse.sh           # one-stop control script (init/up/smoke/backup/...)
-├── docker-compose.*.yml   # one compose file per phase/layer
-├── sources/ ingestion/ storage/ catalog/   # per-phase service configs
-├── processing/            # Spark jobs, dbt, Great Expectations, Airflow
-├── serving/ consumers/    # Trino/StarRocks, Superset/Jupyter/MLflow
-├── ops/                   # HAProxy, OPA, Keycloak, observability stack
-├── scripts/               # helper + smoke-test scripts
-├── benchmarks/            # 3-phase benchmark suite + results
-├── docs/                  # architecture & runbook
-└── V2/                    # next-iteration compose layout (experimental)
+├── lakehouse.sh            # one-stop control script (init/up/smoke/backup/...)
+├── docker-compose.*.yml    # one compose file per phase/layer
+├── sources/                # SQL Server source + CDC bootstrap
+├── ingestion/              # Debezium connector definitions
+├── storage/                # Ceph + ClickHouse hot/cold tier
+├── catalog/                # Iceberg REST catalog config
+├── processing/             # Spark jobs, dbt, Great Expectations, Airflow
+├── serving/                # Trino / StarRocks
+├── consumers/              # Superset / JupyterHub / MLflow
+├── ops/                    # HAProxy, OPA, Keycloak, observability stack
+├── scripts/                # helper + smoke-test scripts
+├── benchmarks/             # benchmark drivers, datasets and results
+├── tests/
+│   ├── functional/         # end-to-end stack checks
+│   └── integration/        # artifact/contract checks (no live calls)
+├── docs/
+│   ├── architecture.md, runbook.md
+│   ├── REPO_MAP.md         # classification of the whole tree
+│   └── reports/            # benchmark, KPI and experiment reports
+├── evidence/               # research artifacts, kept out of the code paths
+│   ├── manifests/          # top-level result JSONs
+│   ├── results/            # Stage 5.4.A raw runs
+│   ├── environment/        # environment manifests kit
+│   ├── stages/             # Stage 5.3, 5.3.B, 5.4, 5.5 implementations + results
+│   ├── archives/           # shipped *.zip evidence bundles
+│   └── SHA256SUMS          # historical checksum inventory
+└── V2/                     # next-iteration compose layout (experimental)
 ```
+
+> The runtime stack directories stay at the repository root because the Compose
+> files, Docker build contexts and `lakehouse.sh` address them by relative path.
+

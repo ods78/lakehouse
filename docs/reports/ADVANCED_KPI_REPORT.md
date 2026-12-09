@@ -1,6 +1,6 @@
 # LakeHouse — Advanced System-Design KPI Report
 
-> Generated: 2026-12-01T13:12:41+00:00 · Raw data: `benchmarks/advanced_kpi_results.json` · Companion: `docs/BENCHMARK_REPORT.md`
+> Generated: 2026-12-01T13:12:41+00:00 · Raw data: `benchmarks/advanced_kpi_results.json` · Companion: `docs/reports/BENCHMARK_REPORT.md`
 
 ## 1. Executive summary
 

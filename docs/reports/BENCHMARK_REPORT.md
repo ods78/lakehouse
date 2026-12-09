@@ -235,7 +235,7 @@ python3 benchmarks/generate_benchmark_report.py  # regenerate this document
 
 - Raw metrics: `benchmarks/comparative_results.json`
 - Functional results: `tests/functional_results.json`
-- Environment evidence: `lakehouse_environment_kit/environment.current.json` and `evidence/current-env-01/`
+- Environment evidence: `evidence/environment/lakehouse_environment_kit/environment.current.json` and `evidence/environment/lakehouse_environment_kit/evidence/current-env-01/`
 - Benchmark job scripts: `benchmarks/comparative_benchmark.py`, `benchmarks/phase3_failover.py`
 
 ### Limitations

@@ -120,7 +120,7 @@ def record(group, name, ok, detail=""):
 # Foundation
 # ---------------------------------------------------------------------------
 def test_containers():
-    manifest = ROOT / "lakehouse_environment_kit" / "environment.current.json"
+    manifest = ROOT / "evidence" / "environment" / "lakehouse_environment_kit" / "environment.current.json"
     names = [s["alias"] for s in json.loads(manifest.read_text())["services"]]
     one_shot = {"lakehouse-mssql-init-1", "lakehouse-airflow-init", "lakehouse-openmetadata-migrate"}
     bad = []
