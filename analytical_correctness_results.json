@@ -1,0 +1,4010 @@
+{
+  "generated_at": "2026-12-05T05:10:26.905309+00:00",
+  "method": "Full normalized result sets read independently from Trino (Iceberg) and ClickHouse; expected outcomes from independent oracle, not supplied to either system.",
+  "runs": [
+    {
+      "all_checks_pass": true,
+      "ceph_referenced_data_objects": [
+        "lake-iceberg/warehouse/s54b_s54a1205050440_c0/events/data/00000-1-b82bb986-1dc0-4c96-b020-134adb8013c3-0-00001.parquet",
+        "lake-iceberg/warehouse/s54b_s54a1205050440_c0/events/data/00001-2-b82bb986-1dc0-4c96-b020-134adb8013c3-0-00001.parquet"
+      ],
+      "ceph_referenced_metadata_objects": [
+        "lake-iceberg/warehouse/s54b_s54a1205050440_c0/events/metadata/00000-d068b482-5685-49d0-a0fa-b7bab19d0e7c.metadata.json",
+        "lake-iceberg/warehouse/s54b_s54a1205050440_c0/events/metadata/866f6fab-f5e4-4a04-8572-be66fb1a8100-m0.avro",
+        "lake-iceberg/warehouse/s54b_s54a1205050440_c0/events/metadata/snap-6288068688089926652-1-866f6fab-f5e4-4a04-8572-be66fb1a8100.avro"
+      ],
+      "checks": {
+        "all_cases_accounted": true,
+        "ceph_metadata_objects_verified": true,
+        "dispositions_match_independent_oracle": true,
+        "final_values_and_multiplicities_match": true,
+        "iceberg_clickhouse_trino_outputs_identical": true,
+        "kafka_partition_offset_captured": true,
+        "snapshots_recorded_in_spark_and_trino": true
+      },
+      "configuration": "C0",
+      "full_normalized_clickhouse_output": [
+        [
+          "e000001",
+          "d000",
+          1,
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          "e000002",
+          "d001",
+          2,
+          101,
+          0,
+          0,
+          1
+        ],
+        [
+          "e000003",
+          "d002",
+          3,
+          102,
+          0,
+          0,
+          2
+        ],
+        [
+          "e000004",
+          "d003",
+          4,
+          103,
+          0,
+          0,
+          3
+        ],
+        [
+          "e000005",
+          "d004",
+          5,
+          104,
+          0,
+          0,
+          4
+        ],
+        [
+          "e000006",
+          "d005",
+          6,
+          105,
+          0,
+          0,
+          5
+        ],
+        [
+          "e000007",
+          "d006",
+          7,
+          106,
+          0,
+          0,
+          6
+        ],
+        [
+          "e000008",
+          "d007",
+          8,
+          107,
+          0,
+          0,
+          7
+        ],
+        [
+          "e000009",
+          "d008",
+          9,
+          108,
+          0,
+          0,
+          8
+        ],
+        [
+          "e000010",
+          "d009",
+          10,
+          109,
+          0,
+          0,
+          9
+        ],
+        [
+          "e000011",
+          "d010",
+          11,
+          110,
+          0,
+          0,
+          10
+        ],
+        [
+          "e000012",
+          "dm00",
+          10,
+          0,
+          0,
+          0,
+          11
+        ],
+        [
+          "e000013",
+          "dm01",
+          10,
+          0,
+          0,
+          0,
+          12
+        ],
+        [
+          "e000014",
+          "dm02",
+          10,
+          0,
+          0,
+          0,
+          13
+        ],
+        [
+          "e000015",
+          "dm03",
+          10,
+          0,
+          0,
+          0,
+          14
+        ],
+        [
+          "e000016",
+          "dm04",
+          10,
+          0,
+          0,
+          0,
+          15
+        ],
+        [
+          "e000017",
+          "dm05",
+          10,
+          0,
+          0,
+          0,
+          16
+        ],
+        [
+          "e000018",
+          "dw00",
+          20,
+          0,
+          0,
+          0,
+          17
+        ],
+        [
+          "e000019",
+          "dw01",
+          20,
+          0,
+          0,
+          0,
+          18
+        ],
+        [
+          "e000020",
+          "dw02",
+          20,
+          0,
+          0,
+          0,
+          19
+        ],
+        [
+          "e000021",
+          "dw03",
+          20,
+          0,
+          0,
+          0,
+          20
+        ],
+        [
+          "e000022",
+          "dw04",
+          20,
+          0,
+          0,
+          0,
+          21
+        ],
+        [
+          "e000023",
+          "dw05",
+          20,
+          0,
+          0,
+          0,
+          22
+        ],
+        [
+          "e000024",
+          "dn00",
+          30,
+          -1,
+          0,
+          0,
+          23
+        ],
+        [
+          "e000025",
+          "dn01",
+          30,
+          -1,
+          0,
+          0,
+          24
+        ],
+        [
+          "e000026",
+          "dn02",
+          30,
+          -1,
+          0,
+          0,
+          25
+        ],
+        [
+          "e000027",
+          "dn03",
+          30,
+          -1,
+          0,
+          0,
+          26
+        ],
+        [
+          "e000028",
+          "dn04",
+          30,
+          -1,
+          0,
+          0,
+          27
+        ],
+        [
+          "e000029",
+          "dn05",
+          30,
+          -1,
+          0,
+          0,
+          28
+        ],
+        [
+          "e000030",
+          "du00",
+          101,
+          100,
+          0,
+          0,
+          29
+        ],
+        [
+          "e000031",
+          "du01",
+          101,
+          100,
+          0,
+          0,
+          30
+        ],
+        [
+          "e000032",
+          "du02",
+          101,
+          100,
+          0,
+          0,
+          31
+        ],
+        [
+          "e000033",
+          "du03",
+          101,
+          100,
+          0,
+          0,
+          32
+        ],
+        [
+          "e000034",
+          "du04",
+          101,
+          100,
+          0,
+          0,
+          33
+        ],
+        [
+          "e000035",
+          "du05",
+          101,
+          100,
+          0,
+          0,
+          34
+        ],
+        [
+          "e900101",
+          "ddupA",
+          40,
+          100,
+          0,
+          0,
+          35
+        ],
+        [
+          "e900101",
+          "ddupB",
+          40,
+          150,
+          0,
+          0,
+          36
+        ],
+        [
+          "e900102",
+          "dgrpA",
+          50,
+          10,
+          0,
+          0,
+          37
+        ],
+        [
+          "e900103",
+          "dgrpB",
+          51,
+          20,
+          0,
+          0,
+          38
+        ],
+        [
+          "e900104",
+          "dgrpC",
+          52,
+          300,
+          0,
+          0,
+          39
+        ]
+      ],
+      "full_normalized_iceberg_output": [
+        [
+          "e000001",
+          "d000",
+          1,
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          "e000002",
+          "d001",
+          2,
+          101,
+          0,
+          0,
+          1
+        ],
+        [
+          "e000003",
+          "d002",
+          3,
+          102,
+          0,
+          0,
+          2
+        ],
+        [
+          "e000004",
+          "d003",
+          4,
+          103,
+          0,
+          0,
+          3
+        ],
+        [
+          "e000005",
+          "d004",
+          5,
+          104,
+          0,
+          0,
+          4
+        ],
+        [
+          "e000006",
+          "d005",
+          6,
+          105,
+          0,
+          0,
+          5
+        ],
+        [
+          "e000007",
+          "d006",
+          7,
+          106,
+          0,
+          0,
+          6
+        ],
+        [
+          "e000008",
+          "d007",
+          8,
+          107,
+          0,
+          0,
+          7
+        ],
+        [
+          "e000009",
+          "d008",
+          9,
+          108,
+          0,
+          0,
+          8
+        ],
+        [
+          "e000010",
+          "d009",
+          10,
+          109,
+          0,
+          0,
+          9
+        ],
+        [
+          "e000011",
+          "d010",
+          11,
+          110,
+          0,
+          0,
+          10
+        ],
+        [
+          "e000012",
+          "dm00",
+          10,
+          0,
+          0,
+          0,
+          11
+        ],
+        [
+          "e000013",
+          "dm01",
+          10,
+          0,
+          0,
+          0,
+          12
+        ],
+        [
+          "e000014",
+          "dm02",
+          10,
+          0,
+          0,
+          0,
+          13
+        ],
+        [
+          "e000015",
+          "dm03",
+          10,
+          0,
+          0,
+          0,
+          14
+        ],
+        [
+          "e000016",
+          "dm04",
+          10,
+          0,
+          0,
+          0,
+          15
+        ],
+        [
+          "e000017",
+          "dm05",
+          10,
+          0,
+          0,
+          0,
+          16
+        ],
+        [
+          "e000018",
+          "dw00",
+          20,
+          0,
+          0,
+          0,
+          17
+        ],
+        [
+          "e000019",
+          "dw01",
+          20,
+          0,
+          0,
+          0,
+          18
+        ],
+        [
+          "e000020",
+          "dw02",
+          20,
+          0,
+          0,
+          0,
+          19
+        ],
+        [
+          "e000021",
+          "dw03",
+          20,
+          0,
+          0,
+          0,
+          20
+        ],
+        [
+          "e000022",
+          "dw04",
+          20,
+          0,
+          0,
+          0,
+          21
+        ],
+        [
+          "e000023",
+          "dw05",
+          20,
+          0,
+          0,
+          0,
+          22
+        ],
+        [
+          "e000024",
+          "dn00",
+          30,
+          -1,
+          0,
+          0,
+          23
+        ],
+        [
+          "e000025",
+          "dn01",
+          30,
+          -1,
+          0,
+          0,
+          24
+        ],
+        [
+          "e000026",
+          "dn02",
+          30,
+          -1,
+          0,
+          0,
+          25
+        ],
+        [
+          "e000027",
+          "dn03",
+          30,
+          -1,
+          0,
+          0,
+          26
+        ],
+        [
+          "e000028",
+          "dn04",
+          30,
+          -1,
+          0,
+          0,
+          27
+        ],
+        [
+          "e000029",
+          "dn05",
+          30,
+          -1,
+          0,
+          0,
+          28
+        ],
+        [
+          "e000030",
+          "du00",
+          101,
+          100,
+          0,
+          0,
+          29
+        ],
+        [
+          "e000031",
+          "du01",
+          101,
+          100,
+          0,
+          0,
+          30
+        ],
+        [
+          "e000032",
+          "du02",
+          101,
+          100,
+          0,
+          0,
+          31
+        ],
+        [
+          "e000033",
+          "du03",
+          101,
+          100,
+          0,
+          0,
+          32
+        ],
+        [
+          "e000034",
+          "du04",
+          101,
+          100,
+          0,
+          0,
+          33
+        ],
+        [
+          "e000035",
+          "du05",
+          101,
+          100,
+          0,
+          0,
+          34
+        ],
+        [
+          "e900101",
+          "ddupA",
+          40,
+          100,
+          0,
+          0,
+          35
+        ],
+        [
+          "e900101",
+          "ddupB",
+          40,
+          150,
+          0,
+          0,
+          36
+        ],
+        [
+          "e900102",
+          "dgrpA",
+          50,
+          10,
+          0,
+          0,
+          37
+        ],
+        [
+          "e900103",
+          "dgrpB",
+          51,
+          20,
+          0,
+          0,
+          38
+        ],
+        [
+          "e900104",
+          "dgrpC",
+          52,
+          300,
+          0,
+          0,
+          39
+        ]
+      ],
+      "group": "diagnostic",
+      "iceberg_snapshot_ids_spark": [
+        "6288068688089926652",
+        "8881948872812069430",
+        "666376169773576819",
+        "1166737493121484968"
+      ],
+      "iceberg_snapshot_ids_trino": [
+        "6288068688089926652"
+      ],
+      "kafka_partition_offset_records": [
+        {
+          "offset": 0,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 100,
+            "case_id": "d000",
+            "correction_version": 0,
+            "customer_id": 1,
+            "event_id": "e000001"
+          }
+        },
+        {
+          "offset": 1,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 101,
+            "case_id": "d001",
+            "correction_version": 0,
+            "customer_id": 2,
+            "event_id": "e000002"
+          }
+        },
+        {
+          "offset": 2,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 102,
+            "case_id": "d002",
+            "correction_version": 0,
+            "customer_id": 3,
+            "event_id": "e000003"
+          }
+        },
+        {
+          "offset": 3,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 103,
+            "case_id": "d003",
+            "correction_version": 0,
+            "customer_id": 4,
+            "event_id": "e000004"
+          }
+        },
+        {
+          "offset": 4,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 104,
+            "case_id": "d004",
+            "correction_version": 0,
+            "customer_id": 5,
+            "event_id": "e000005"
+          }
+        },
+        {
+          "offset": 5,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 105,
+            "case_id": "d005",
+            "correction_version": 0,
+            "customer_id": 6,
+            "event_id": "e000006"
+          }
+        },
+        {
+          "offset": 6,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 106,
+            "case_id": "d006",
+            "correction_version": 0,
+            "customer_id": 7,
+            "event_id": "e000007"
+          }
+        },
+        {
+          "offset": 7,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 107,
+            "case_id": "d007",
+            "correction_version": 0,
+            "customer_id": 8,
+            "event_id": "e000008"
+          }
+        },
+        {
+          "offset": 8,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 108,
+            "case_id": "d008",
+            "correction_version": 0,
+            "customer_id": 9,
+            "event_id": "e000009"
+          }
+        },
+        {
+          "offset": 9,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 109,
+            "case_id": "d009",
+            "correction_version": 0,
+            "customer_id": 10,
+            "event_id": "e000010"
+          }
+        },
+        {
+          "offset": 10,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 110,
+            "case_id": "d010",
+            "correction_version": 0,
+            "customer_id": 11,
+            "event_id": "e000011"
+          }
+        },
+        {
+          "offset": 11,
+          "partition": 0,
+          "payload": {
+            "case_id": "dm00",
+            "correction_version": 0,
+            "customer_id": 10,
+            "event_id": "e000012"
+          }
+        },
+        {
+          "offset": 12,
+          "partition": 0,
+          "payload": {
+            "case_id": "dm01",
+            "correction_version": 0,
+            "customer_id": 10,
+            "event_id": "e000013"
+          }
+        },
+        {
+          "offset": 13,
+          "partition": 0,
+          "payload": {
+            "case_id": "dm02",
+            "correction_version": 0,
+            "customer_id": 10,
+            "event_id": "e000014"
+          }
+        },
+        {
+          "offset": 14,
+          "partition": 0,
+          "payload": {
+            "case_id": "dm03",
+            "correction_version": 0,
+            "customer_id": 10,
+            "event_id": "e000015"
+          }
+        },
+        {
+          "offset": 15,
+          "partition": 0,
+          "payload": {
+            "case_id": "dm04",
+            "correction_version": 0,
+            "customer_id": 10,
+            "event_id": "e000016"
+          }
+        },
+        {
+          "offset": 16,
+          "partition": 0,
+          "payload": {
+            "case_id": "dm05",
+            "correction_version": 0,
+            "customer_id": 10,
+            "event_id": "e000017"
+          }
+        },
+        {
+          "offset": 17,
+          "partition": 0,
+          "payload": {
+            "amount_cents": "not-an-integer",
+            "case_id": "dw00",
+            "correction_version": 0,
+            "customer_id": 20,
+            "event_id": "e000018"
+          }
+        },
+        {
+          "offset": 18,
+          "partition": 0,
+          "payload": {
+            "amount_cents": "not-an-integer",
+            "case_id": "dw01",
+            "correction_version": 0,
+            "customer_id": 20,
+            "event_id": "e000019"
+          }
+        },
+        {
+          "offset": 19,
+          "partition": 0,
+          "payload": {
+            "amount_cents": "not-an-integer",
+            "case_id": "dw02",
+            "correction_version": 0,
+            "customer_id": 20,
+            "event_id": "e000020"
+          }
+        },
+        {
+          "offset": 20,
+          "partition": 0,
+          "payload": {
+            "amount_cents": "not-an-integer",
+            "case_id": "dw03",
+            "correction_version": 0,
+            "customer_id": 20,
+            "event_id": "e000021"
+          }
+        },
+        {
+          "offset": 21,
+          "partition": 0,
+          "payload": {
+            "amount_cents": "not-an-integer",
+            "case_id": "dw04",
+            "correction_version": 0,
+            "customer_id": 20,
+            "event_id": "e000022"
+          }
+        },
+        {
+          "offset": 22,
+          "partition": 0,
+          "payload": {
+            "amount_cents": "not-an-integer",
+            "case_id": "dw05",
+            "correction_version": 0,
+            "customer_id": 20,
+            "event_id": "e000023"
+          }
+        },
+        {
+          "offset": 23,
+          "partition": 0,
+          "payload": {
+            "amount_cents": -1,
+            "case_id": "dn00",
+            "correction_version": 0,
+            "customer_id": 30,
+            "event_id": "e000024"
+          }
+        },
+        {
+          "offset": 24,
+          "partition": 0,
+          "payload": {
+            "amount_cents": -1,
+            "case_id": "dn01",
+            "correction_version": 0,
+            "customer_id": 30,
+            "event_id": "e000025"
+          }
+        },
+        {
+          "offset": 25,
+          "partition": 0,
+          "payload": {
+            "amount_cents": -1,
+            "case_id": "dn02",
+            "correction_version": 0,
+            "customer_id": 30,
+            "event_id": "e000026"
+          }
+        },
+        {
+          "offset": 26,
+          "partition": 0,
+          "payload": {
+            "amount_cents": -1,
+            "case_id": "dn03",
+            "correction_version": 0,
+            "customer_id": 30,
+            "event_id": "e000027"
+          }
+        },
+        {
+          "offset": 27,
+          "partition": 0,
+          "payload": {
+            "amount_cents": -1,
+            "case_id": "dn04",
+            "correction_version": 0,
+            "customer_id": 30,
+            "event_id": "e000028"
+          }
+        },
+        {
+          "offset": 28,
+          "partition": 0,
+          "payload": {
+            "amount_cents": -1,
+            "case_id": "dn05",
+            "correction_version": 0,
+            "customer_id": 30,
+            "event_id": "e000029"
+          }
+        },
+        {
+          "offset": 29,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 100,
+            "case_id": "du00",
+            "correction_version": 0,
+            "customer_id": 101,
+            "event_id": "e000030"
+          }
+        },
+        {
+          "offset": 30,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 100,
+            "case_id": "du01",
+            "correction_version": 0,
+            "customer_id": 101,
+            "event_id": "e000031"
+          }
+        },
+        {
+          "offset": 31,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 100,
+            "case_id": "du02",
+            "correction_version": 0,
+            "customer_id": 101,
+            "event_id": "e000032"
+          }
+        },
+        {
+          "offset": 32,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 100,
+            "case_id": "du03",
+            "correction_version": 0,
+            "customer_id": 101,
+            "event_id": "e000033"
+          }
+        },
+        {
+          "offset": 33,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 100,
+            "case_id": "du04",
+            "correction_version": 0,
+            "customer_id": 101,
+            "event_id": "e000034"
+          }
+        },
+        {
+          "offset": 34,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 100,
+            "case_id": "du05",
+            "correction_version": 0,
+            "customer_id": 101,
+            "event_id": "e000035"
+          }
+        },
+        {
+          "offset": 35,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 100,
+            "case_id": "ddupA",
+            "correction_version": 0,
+            "customer_id": 40,
+            "event_id": "e900101",
+            "identity_tag": "conflict"
+          }
+        },
+        {
+          "offset": 36,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 150,
+            "case_id": "ddupB",
+            "correction_version": 0,
+            "customer_id": 40,
+            "event_id": "e900101",
+            "identity_tag": "conflict"
+          }
+        },
+        {
+          "offset": 37,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 10,
+            "case_id": "dgrpA",
+            "correction_version": 0,
+            "customer_id": 50,
+            "event_id": "e900102",
+            "group_total": 100,
+            "transaction_group": "G1"
+          }
+        },
+        {
+          "offset": 38,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 20,
+            "case_id": "dgrpB",
+            "correction_version": 0,
+            "customer_id": 51,
+            "event_id": "e900103",
+            "group_total": 100,
+            "transaction_group": "G1"
+          }
+        },
+        {
+          "offset": 39,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 300,
+            "case_id": "dgrpC",
+            "correction_version": 0,
+            "customer_id": 52,
+            "event_id": "e900104",
+            "group_total": 300,
+            "transaction_group": "G2"
+          }
+        }
+      ],
+      "output_sha256": {
+        "clickhouse": "fa4d42d266003b1448155f3e5689ee5493dc66292484241fe2f285b818016dc2",
+        "trino": "fa4d42d266003b1448155f3e5689ee5493dc66292484241fe2f285b818016dc2"
+      },
+      "phase": "main",
+      "run_id": "s54a1205050440"
+    },
+    {
+      "all_checks_pass": true,
+      "ceph_referenced_data_objects": [
+        "lake-iceberg/warehouse/s54b_s54a1205050509_c1/events/data/00000-1-8290424c-414c-420f-a41f-1f27d4a0898a-0-00001.parquet",
+        "lake-iceberg/warehouse/s54b_s54a1205050509_c1/events/data/00001-2-8290424c-414c-420f-a41f-1f27d4a0898a-0-00001.parquet"
+      ],
+      "ceph_referenced_metadata_objects": [
+        "lake-iceberg/warehouse/s54b_s54a1205050509_c1/events/metadata/00000-393f3631-047a-44b5-9d02-542fce977cdf.metadata.json",
+        "lake-iceberg/warehouse/s54b_s54a1205050509_c1/events/metadata/08914e2f-de8c-45d9-9ace-0eb29f205687-m0.avro",
+        "lake-iceberg/warehouse/s54b_s54a1205050509_c1/events/metadata/snap-741377617681224758-1-08914e2f-de8c-45d9-9ace-0eb29f205687.avro"
+      ],
+      "checks": {
+        "all_cases_accounted": true,
+        "ceph_metadata_objects_verified": true,
+        "dispositions_match_independent_oracle": true,
+        "final_values_and_multiplicities_match": true,
+        "iceberg_clickhouse_trino_outputs_identical": true,
+        "kafka_partition_offset_captured": true,
+        "snapshots_recorded_in_spark_and_trino": true
+      },
+      "configuration": "C1",
+      "full_normalized_clickhouse_output": [
+        [
+          "e000001",
+          "d000",
+          1,
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          "e000002",
+          "d001",
+          2,
+          101,
+          0,
+          0,
+          1
+        ],
+        [
+          "e000003",
+          "d002",
+          3,
+          102,
+          0,
+          0,
+          2
+        ],
+        [
+          "e000004",
+          "d003",
+          4,
+          103,
+          0,
+          0,
+          3
+        ],
+        [
+          "e000005",
+          "d004",
+          5,
+          104,
+          0,
+          0,
+          4
+        ],
+        [
+          "e000006",
+          "d005",
+          6,
+          105,
+          0,
+          0,
+          5
+        ],
+        [
+          "e000007",
+          "d006",
+          7,
+          106,
+          0,
+          0,
+          6
+        ],
+        [
+          "e000008",
+          "d007",
+          8,
+          107,
+          0,
+          0,
+          7
+        ],
+        [
+          "e000009",
+          "d008",
+          9,
+          108,
+          0,
+          0,
+          8
+        ],
+        [
+          "e000010",
+          "d009",
+          10,
+          109,
+          0,
+          0,
+          9
+        ],
+        [
+          "e000011",
+          "d010",
+          11,
+          110,
+          0,
+          0,
+          10
+        ],
+        [
+          "e000024",
+          "dn00",
+          30,
+          -1,
+          0,
+          0,
+          23
+        ],
+        [
+          "e000025",
+          "dn01",
+          30,
+          -1,
+          0,
+          0,
+          24
+        ],
+        [
+          "e000026",
+          "dn02",
+          30,
+          -1,
+          0,
+          0,
+          25
+        ],
+        [
+          "e000027",
+          "dn03",
+          30,
+          -1,
+          0,
+          0,
+          26
+        ],
+        [
+          "e000028",
+          "dn04",
+          30,
+          -1,
+          0,
+          0,
+          27
+        ],
+        [
+          "e000029",
+          "dn05",
+          30,
+          -1,
+          0,
+          0,
+          28
+        ],
+        [
+          "e000030",
+          "du00",
+          101,
+          100,
+          0,
+          0,
+          29
+        ],
+        [
+          "e000031",
+          "du01",
+          101,
+          100,
+          0,
+          0,
+          30
+        ],
+        [
+          "e000032",
+          "du02",
+          101,
+          100,
+          0,
+          0,
+          31
+        ],
+        [
+          "e000033",
+          "du03",
+          101,
+          100,
+          0,
+          0,
+          32
+        ],
+        [
+          "e000034",
+          "du04",
+          101,
+          100,
+          0,
+          0,
+          33
+        ],
+        [
+          "e000035",
+          "du05",
+          101,
+          100,
+          0,
+          0,
+          34
+        ],
+        [
+          "e900101",
+          "ddupB",
+          40,
+          150,
+          0,
+          0,
+          36
+        ],
+        [
+          "e900102",
+          "dgrpA",
+          50,
+          10,
+          0,
+          0,
+          37
+        ],
+        [
+          "e900103",
+          "dgrpB",
+          51,
+          20,
+          0,
+          0,
+          38
+        ],
+        [
+          "e900104",
+          "dgrpC",
+          52,
+          300,
+          0,
+          0,
+          39
+        ]
+      ],
+      "full_normalized_iceberg_output": [
+        [
+          "e000001",
+          "d000",
+          1,
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          "e000002",
+          "d001",
+          2,
+          101,
+          0,
+          0,
+          1
+        ],
+        [
+          "e000003",
+          "d002",
+          3,
+          102,
+          0,
+          0,
+          2
+        ],
+        [
+          "e000004",
+          "d003",
+          4,
+          103,
+          0,
+          0,
+          3
+        ],
+        [
+          "e000005",
+          "d004",
+          5,
+          104,
+          0,
+          0,
+          4
+        ],
+        [
+          "e000006",
+          "d005",
+          6,
+          105,
+          0,
+          0,
+          5
+        ],
+        [
+          "e000007",
+          "d006",
+          7,
+          106,
+          0,
+          0,
+          6
+        ],
+        [
+          "e000008",
+          "d007",
+          8,
+          107,
+          0,
+          0,
+          7
+        ],
+        [
+          "e000009",
+          "d008",
+          9,
+          108,
+          0,
+          0,
+          8
+        ],
+        [
+          "e000010",
+          "d009",
+          10,
+          109,
+          0,
+          0,
+          9
+        ],
+        [
+          "e000011",
+          "d010",
+          11,
+          110,
+          0,
+          0,
+          10
+        ],
+        [
+          "e000024",
+          "dn00",
+          30,
+          -1,
+          0,
+          0,
+          23
+        ],
+        [
+          "e000025",
+          "dn01",
+          30,
+          -1,
+          0,
+          0,
+          24
+        ],
+        [
+          "e000026",
+          "dn02",
+          30,
+          -1,
+          0,
+          0,
+          25
+        ],
+        [
+          "e000027",
+          "dn03",
+          30,
+          -1,
+          0,
+          0,
+          26
+        ],
+        [
+          "e000028",
+          "dn04",
+          30,
+          -1,
+          0,
+          0,
+          27
+        ],
+        [
+          "e000029",
+          "dn05",
+          30,
+          -1,
+          0,
+          0,
+          28
+        ],
+        [
+          "e000030",
+          "du00",
+          101,
+          100,
+          0,
+          0,
+          29
+        ],
+        [
+          "e000031",
+          "du01",
+          101,
+          100,
+          0,
+          0,
+          30
+        ],
+        [
+          "e000032",
+          "du02",
+          101,
+          100,
+          0,
+          0,
+          31
+        ],
+        [
+          "e000033",
+          "du03",
+          101,
+          100,
+          0,
+          0,
+          32
+        ],
+        [
+          "e000034",
+          "du04",
+          101,
+          100,
+          0,
+          0,
+          33
+        ],
+        [
+          "e000035",
+          "du05",
+          101,
+          100,
+          0,
+          0,
+          34
+        ],
+        [
+          "e900101",
+          "ddupB",
+          40,
+          150,
+          0,
+          0,
+          36
+        ],
+        [
+          "e900102",
+          "dgrpA",
+          50,
+          10,
+          0,
+          0,
+          37
+        ],
+        [
+          "e900103",
+          "dgrpB",
+          51,
+          20,
+          0,
+          0,
+          38
+        ],
+        [
+          "e900104",
+          "dgrpC",
+          52,
+          300,
+          0,
+          0,
+          39
+        ]
+      ],
+      "group": "diagnostic",
+      "iceberg_snapshot_ids_spark": [
+        "741377617681224758",
+        "2600313308158239256",
+        "2160058698925451047",
+        "2761754562222876583"
+      ],
+      "iceberg_snapshot_ids_trino": [
+        "741377617681224758"
+      ],
+      "kafka_partition_offset_records": [
+        {
+          "offset": 0,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 100,
+            "case_id": "d000",
+            "correction_version": 0,
+            "customer_id": 1,
+            "event_id": "e000001"
+          }
+        },
+        {
+          "offset": 1,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 101,
+            "case_id": "d001",
+            "correction_version": 0,
+            "customer_id": 2,
+            "event_id": "e000002"
+          }
+        },
+        {
+          "offset": 2,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 102,
+            "case_id": "d002",
+            "correction_version": 0,
+            "customer_id": 3,
+            "event_id": "e000003"
+          }
+        },
+        {
+          "offset": 3,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 103,
+            "case_id": "d003",
+            "correction_version": 0,
+            "customer_id": 4,
+            "event_id": "e000004"
+          }
+        },
+        {
+          "offset": 4,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 104,
+            "case_id": "d004",
+            "correction_version": 0,
+            "customer_id": 5,
+            "event_id": "e000005"
+          }
+        },
+        {
+          "offset": 5,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 105,
+            "case_id": "d005",
+            "correction_version": 0,
+            "customer_id": 6,
+            "event_id": "e000006"
+          }
+        },
+        {
+          "offset": 6,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 106,
+            "case_id": "d006",
+            "correction_version": 0,
+            "customer_id": 7,
+            "event_id": "e000007"
+          }
+        },
+        {
+          "offset": 7,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 107,
+            "case_id": "d007",
+            "correction_version": 0,
+            "customer_id": 8,
+            "event_id": "e000008"
+          }
+        },
+        {
+          "offset": 8,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 108,
+            "case_id": "d008",
+            "correction_version": 0,
+            "customer_id": 9,
+            "event_id": "e000009"
+          }
+        },
+        {
+          "offset": 9,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 109,
+            "case_id": "d009",
+            "correction_version": 0,
+            "customer_id": 10,
+            "event_id": "e000010"
+          }
+        },
+        {
+          "offset": 10,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 110,
+            "case_id": "d010",
+            "correction_version": 0,
+            "customer_id": 11,
+            "event_id": "e000011"
+          }
+        },
+        {
+          "offset": 11,
+          "partition": 0,
+          "payload": {
+            "case_id": "dm00",
+            "correction_version": 0,
+            "customer_id": 10,
+            "event_id": "e000012"
+          }
+        },
+        {
+          "offset": 12,
+          "partition": 0,
+          "payload": {
+            "case_id": "dm01",
+            "correction_version": 0,
+            "customer_id": 10,
+            "event_id": "e000013"
+          }
+        },
+        {
+          "offset": 13,
+          "partition": 0,
+          "payload": {
+            "case_id": "dm02",
+            "correction_version": 0,
+            "customer_id": 10,
+            "event_id": "e000014"
+          }
+        },
+        {
+          "offset": 14,
+          "partition": 0,
+          "payload": {
+            "case_id": "dm03",
+            "correction_version": 0,
+            "customer_id": 10,
+            "event_id": "e000015"
+          }
+        },
+        {
+          "offset": 15,
+          "partition": 0,
+          "payload": {
+            "case_id": "dm04",
+            "correction_version": 0,
+            "customer_id": 10,
+            "event_id": "e000016"
+          }
+        },
+        {
+          "offset": 16,
+          "partition": 0,
+          "payload": {
+            "case_id": "dm05",
+            "correction_version": 0,
+            "customer_id": 10,
+            "event_id": "e000017"
+          }
+        },
+        {
+          "offset": 17,
+          "partition": 0,
+          "payload": {
+            "amount_cents": "not-an-integer",
+            "case_id": "dw00",
+            "correction_version": 0,
+            "customer_id": 20,
+            "event_id": "e000018"
+          }
+        },
+        {
+          "offset": 18,
+          "partition": 0,
+          "payload": {
+            "amount_cents": "not-an-integer",
+            "case_id": "dw01",
+            "correction_version": 0,
+            "customer_id": 20,
+            "event_id": "e000019"
+          }
+        },
+        {
+          "offset": 19,
+          "partition": 0,
+          "payload": {
+            "amount_cents": "not-an-integer",
+            "case_id": "dw02",
+            "correction_version": 0,
+            "customer_id": 20,
+            "event_id": "e000020"
+          }
+        },
+        {
+          "offset": 20,
+          "partition": 0,
+          "payload": {
+            "amount_cents": "not-an-integer",
+            "case_id": "dw03",
+            "correction_version": 0,
+            "customer_id": 20,
+            "event_id": "e000021"
+          }
+        },
+        {
+          "offset": 21,
+          "partition": 0,
+          "payload": {
+            "amount_cents": "not-an-integer",
+            "case_id": "dw04",
+            "correction_version": 0,
+            "customer_id": 20,
+            "event_id": "e000022"
+          }
+        },
+        {
+          "offset": 22,
+          "partition": 0,
+          "payload": {
+            "amount_cents": "not-an-integer",
+            "case_id": "dw05",
+            "correction_version": 0,
+            "customer_id": 20,
+            "event_id": "e000023"
+          }
+        },
+        {
+          "offset": 23,
+          "partition": 0,
+          "payload": {
+            "amount_cents": -1,
+            "case_id": "dn00",
+            "correction_version": 0,
+            "customer_id": 30,
+            "event_id": "e000024"
+          }
+        },
+        {
+          "offset": 24,
+          "partition": 0,
+          "payload": {
+            "amount_cents": -1,
+            "case_id": "dn01",
+            "correction_version": 0,
+            "customer_id": 30,
+            "event_id": "e000025"
+          }
+        },
+        {
+          "offset": 25,
+          "partition": 0,
+          "payload": {
+            "amount_cents": -1,
+            "case_id": "dn02",
+            "correction_version": 0,
+            "customer_id": 30,
+            "event_id": "e000026"
+          }
+        },
+        {
+          "offset": 26,
+          "partition": 0,
+          "payload": {
+            "amount_cents": -1,
+            "case_id": "dn03",
+            "correction_version": 0,
+            "customer_id": 30,
+            "event_id": "e000027"
+          }
+        },
+        {
+          "offset": 27,
+          "partition": 0,
+          "payload": {
+            "amount_cents": -1,
+            "case_id": "dn04",
+            "correction_version": 0,
+            "customer_id": 30,
+            "event_id": "e000028"
+          }
+        },
+        {
+          "offset": 28,
+          "partition": 0,
+          "payload": {
+            "amount_cents": -1,
+            "case_id": "dn05",
+            "correction_version": 0,
+            "customer_id": 30,
+            "event_id": "e000029"
+          }
+        },
+        {
+          "offset": 29,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 100,
+            "case_id": "du00",
+            "correction_version": 0,
+            "customer_id": 101,
+            "event_id": "e000030"
+          }
+        },
+        {
+          "offset": 30,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 100,
+            "case_id": "du01",
+            "correction_version": 0,
+            "customer_id": 101,
+            "event_id": "e000031"
+          }
+        },
+        {
+          "offset": 31,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 100,
+            "case_id": "du02",
+            "correction_version": 0,
+            "customer_id": 101,
+            "event_id": "e000032"
+          }
+        },
+        {
+          "offset": 32,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 100,
+            "case_id": "du03",
+            "correction_version": 0,
+            "customer_id": 101,
+            "event_id": "e000033"
+          }
+        },
+        {
+          "offset": 33,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 100,
+            "case_id": "du04",
+            "correction_version": 0,
+            "customer_id": 101,
+            "event_id": "e000034"
+          }
+        },
+        {
+          "offset": 34,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 100,
+            "case_id": "du05",
+            "correction_version": 0,
+            "customer_id": 101,
+            "event_id": "e000035"
+          }
+        },
+        {
+          "offset": 35,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 100,
+            "case_id": "ddupA",
+            "correction_version": 0,
+            "customer_id": 40,
+            "event_id": "e900101",
+            "identity_tag": "conflict"
+          }
+        },
+        {
+          "offset": 36,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 150,
+            "case_id": "ddupB",
+            "correction_version": 0,
+            "customer_id": 40,
+            "event_id": "e900101",
+            "identity_tag": "conflict"
+          }
+        },
+        {
+          "offset": 37,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 10,
+            "case_id": "dgrpA",
+            "correction_version": 0,
+            "customer_id": 50,
+            "event_id": "e900102",
+            "group_total": 100,
+            "transaction_group": "G1"
+          }
+        },
+        {
+          "offset": 38,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 20,
+            "case_id": "dgrpB",
+            "correction_version": 0,
+            "customer_id": 51,
+            "event_id": "e900103",
+            "group_total": 100,
+            "transaction_group": "G1"
+          }
+        },
+        {
+          "offset": 39,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 300,
+            "case_id": "dgrpC",
+            "correction_version": 0,
+            "customer_id": 52,
+            "event_id": "e900104",
+            "group_total": 300,
+            "transaction_group": "G2"
+          }
+        }
+      ],
+      "output_sha256": {
+        "clickhouse": "b74ac5fed23e352d257a13275ab34ab4c1c4e2787da9a83f4ba3a5b577ad7661",
+        "trino": "b74ac5fed23e352d257a13275ab34ab4c1c4e2787da9a83f4ba3a5b577ad7661"
+      },
+      "phase": "main",
+      "run_id": "s54a1205050509"
+    },
+    {
+      "all_checks_pass": true,
+      "ceph_referenced_data_objects": [
+        "lake-iceberg/warehouse/s54b_s54a1205050538_c2/events/data/00000-1-d7543fed-c55c-4b6b-8aaa-ba0368b18973-0-00001.parquet",
+        "lake-iceberg/warehouse/s54b_s54a1205050538_c2/events/data/00001-2-d7543fed-c55c-4b6b-8aaa-ba0368b18973-0-00001.parquet"
+      ],
+      "ceph_referenced_metadata_objects": [
+        "lake-iceberg/warehouse/s54b_s54a1205050538_c2/events/metadata/00000-a8e84470-3b4e-4126-9c87-9918ffb5dd8d.metadata.json",
+        "lake-iceberg/warehouse/s54b_s54a1205050538_c2/events/metadata/a9ff2dac-12b2-4edc-9781-c966f7a49fe2-m0.avro",
+        "lake-iceberg/warehouse/s54b_s54a1205050538_c2/events/metadata/snap-6165580080664061615-1-a9ff2dac-12b2-4edc-9781-c966f7a49fe2.avro"
+      ],
+      "checks": {
+        "all_cases_accounted": true,
+        "ceph_metadata_objects_verified": true,
+        "dispositions_match_independent_oracle": true,
+        "final_values_and_multiplicities_match": true,
+        "iceberg_clickhouse_trino_outputs_identical": true,
+        "kafka_partition_offset_captured": true,
+        "snapshots_recorded_in_spark_and_trino": true
+      },
+      "configuration": "C2",
+      "full_normalized_clickhouse_output": [
+        [
+          "e000001",
+          "d000",
+          1,
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          "e000002",
+          "d001",
+          2,
+          101,
+          0,
+          0,
+          1
+        ],
+        [
+          "e000003",
+          "d002",
+          3,
+          102,
+          0,
+          0,
+          2
+        ],
+        [
+          "e000004",
+          "d003",
+          4,
+          103,
+          0,
+          0,
+          3
+        ],
+        [
+          "e000005",
+          "d004",
+          5,
+          104,
+          0,
+          0,
+          4
+        ],
+        [
+          "e000006",
+          "d005",
+          6,
+          105,
+          0,
+          0,
+          5
+        ],
+        [
+          "e000007",
+          "d006",
+          7,
+          106,
+          0,
+          0,
+          6
+        ],
+        [
+          "e000008",
+          "d007",
+          8,
+          107,
+          0,
+          0,
+          7
+        ],
+        [
+          "e000009",
+          "d008",
+          9,
+          108,
+          0,
+          0,
+          8
+        ],
+        [
+          "e000010",
+          "d009",
+          10,
+          109,
+          0,
+          0,
+          9
+        ],
+        [
+          "e000011",
+          "d010",
+          11,
+          110,
+          0,
+          0,
+          10
+        ],
+        [
+          "e900101",
+          "ddupB",
+          40,
+          150,
+          0,
+          0,
+          36
+        ],
+        [
+          "e900104",
+          "dgrpC",
+          52,
+          300,
+          0,
+          0,
+          39
+        ]
+      ],
+      "full_normalized_iceberg_output": [
+        [
+          "e000001",
+          "d000",
+          1,
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          "e000002",
+          "d001",
+          2,
+          101,
+          0,
+          0,
+          1
+        ],
+        [
+          "e000003",
+          "d002",
+          3,
+          102,
+          0,
+          0,
+          2
+        ],
+        [
+          "e000004",
+          "d003",
+          4,
+          103,
+          0,
+          0,
+          3
+        ],
+        [
+          "e000005",
+          "d004",
+          5,
+          104,
+          0,
+          0,
+          4
+        ],
+        [
+          "e000006",
+          "d005",
+          6,
+          105,
+          0,
+          0,
+          5
+        ],
+        [
+          "e000007",
+          "d006",
+          7,
+          106,
+          0,
+          0,
+          6
+        ],
+        [
+          "e000008",
+          "d007",
+          8,
+          107,
+          0,
+          0,
+          7
+        ],
+        [
+          "e000009",
+          "d008",
+          9,
+          108,
+          0,
+          0,
+          8
+        ],
+        [
+          "e000010",
+          "d009",
+          10,
+          109,
+          0,
+          0,
+          9
+        ],
+        [
+          "e000011",
+          "d010",
+          11,
+          110,
+          0,
+          0,
+          10
+        ],
+        [
+          "e900101",
+          "ddupB",
+          40,
+          150,
+          0,
+          0,
+          36
+        ],
+        [
+          "e900104",
+          "dgrpC",
+          52,
+          300,
+          0,
+          0,
+          39
+        ]
+      ],
+      "group": "diagnostic",
+      "iceberg_snapshot_ids_spark": [
+        "6165580080664061615",
+        "5403677041567389015",
+        "6485416664039280322",
+        "7870126767079390021"
+      ],
+      "iceberg_snapshot_ids_trino": [
+        "6165580080664061615"
+      ],
+      "kafka_partition_offset_records": [
+        {
+          "offset": 0,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 100,
+            "case_id": "d000",
+            "correction_version": 0,
+            "customer_id": 1,
+            "event_id": "e000001"
+          }
+        },
+        {
+          "offset": 1,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 101,
+            "case_id": "d001",
+            "correction_version": 0,
+            "customer_id": 2,
+            "event_id": "e000002"
+          }
+        },
+        {
+          "offset": 2,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 102,
+            "case_id": "d002",
+            "correction_version": 0,
+            "customer_id": 3,
+            "event_id": "e000003"
+          }
+        },
+        {
+          "offset": 3,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 103,
+            "case_id": "d003",
+            "correction_version": 0,
+            "customer_id": 4,
+            "event_id": "e000004"
+          }
+        },
+        {
+          "offset": 4,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 104,
+            "case_id": "d004",
+            "correction_version": 0,
+            "customer_id": 5,
+            "event_id": "e000005"
+          }
+        },
+        {
+          "offset": 5,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 105,
+            "case_id": "d005",
+            "correction_version": 0,
+            "customer_id": 6,
+            "event_id": "e000006"
+          }
+        },
+        {
+          "offset": 6,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 106,
+            "case_id": "d006",
+            "correction_version": 0,
+            "customer_id": 7,
+            "event_id": "e000007"
+          }
+        },
+        {
+          "offset": 7,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 107,
+            "case_id": "d007",
+            "correction_version": 0,
+            "customer_id": 8,
+            "event_id": "e000008"
+          }
+        },
+        {
+          "offset": 8,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 108,
+            "case_id": "d008",
+            "correction_version": 0,
+            "customer_id": 9,
+            "event_id": "e000009"
+          }
+        },
+        {
+          "offset": 9,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 109,
+            "case_id": "d009",
+            "correction_version": 0,
+            "customer_id": 10,
+            "event_id": "e000010"
+          }
+        },
+        {
+          "offset": 10,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 110,
+            "case_id": "d010",
+            "correction_version": 0,
+            "customer_id": 11,
+            "event_id": "e000011"
+          }
+        },
+        {
+          "offset": 11,
+          "partition": 0,
+          "payload": {
+            "case_id": "dm00",
+            "correction_version": 0,
+            "customer_id": 10,
+            "event_id": "e000012"
+          }
+        },
+        {
+          "offset": 12,
+          "partition": 0,
+          "payload": {
+            "case_id": "dm01",
+            "correction_version": 0,
+            "customer_id": 10,
+            "event_id": "e000013"
+          }
+        },
+        {
+          "offset": 13,
+          "partition": 0,
+          "payload": {
+            "case_id": "dm02",
+            "correction_version": 0,
+            "customer_id": 10,
+            "event_id": "e000014"
+          }
+        },
+        {
+          "offset": 14,
+          "partition": 0,
+          "payload": {
+            "case_id": "dm03",
+            "correction_version": 0,
+            "customer_id": 10,
+            "event_id": "e000015"
+          }
+        },
+        {
+          "offset": 15,
+          "partition": 0,
+          "payload": {
+            "case_id": "dm04",
+            "correction_version": 0,
+            "customer_id": 10,
+            "event_id": "e000016"
+          }
+        },
+        {
+          "offset": 16,
+          "partition": 0,
+          "payload": {
+            "case_id": "dm05",
+            "correction_version": 0,
+            "customer_id": 10,
+            "event_id": "e000017"
+          }
+        },
+        {
+          "offset": 17,
+          "partition": 0,
+          "payload": {
+            "amount_cents": "not-an-integer",
+            "case_id": "dw00",
+            "correction_version": 0,
+            "customer_id": 20,
+            "event_id": "e000018"
+          }
+        },
+        {
+          "offset": 18,
+          "partition": 0,
+          "payload": {
+            "amount_cents": "not-an-integer",
+            "case_id": "dw01",
+            "correction_version": 0,
+            "customer_id": 20,
+            "event_id": "e000019"
+          }
+        },
+        {
+          "offset": 19,
+          "partition": 0,
+          "payload": {
+            "amount_cents": "not-an-integer",
+            "case_id": "dw02",
+            "correction_version": 0,
+            "customer_id": 20,
+            "event_id": "e000020"
+          }
+        },
+        {
+          "offset": 20,
+          "partition": 0,
+          "payload": {
+            "amount_cents": "not-an-integer",
+            "case_id": "dw03",
+            "correction_version": 0,
+            "customer_id": 20,
+            "event_id": "e000021"
+          }
+        },
+        {
+          "offset": 21,
+          "partition": 0,
+          "payload": {
+            "amount_cents": "not-an-integer",
+            "case_id": "dw04",
+            "correction_version": 0,
+            "customer_id": 20,
+            "event_id": "e000022"
+          }
+        },
+        {
+          "offset": 22,
+          "partition": 0,
+          "payload": {
+            "amount_cents": "not-an-integer",
+            "case_id": "dw05",
+            "correction_version": 0,
+            "customer_id": 20,
+            "event_id": "e000023"
+          }
+        },
+        {
+          "offset": 23,
+          "partition": 0,
+          "payload": {
+            "amount_cents": -1,
+            "case_id": "dn00",
+            "correction_version": 0,
+            "customer_id": 30,
+            "event_id": "e000024"
+          }
+        },
+        {
+          "offset": 24,
+          "partition": 0,
+          "payload": {
+            "amount_cents": -1,
+            "case_id": "dn01",
+            "correction_version": 0,
+            "customer_id": 30,
+            "event_id": "e000025"
+          }
+        },
+        {
+          "offset": 25,
+          "partition": 0,
+          "payload": {
+            "amount_cents": -1,
+            "case_id": "dn02",
+            "correction_version": 0,
+            "customer_id": 30,
+            "event_id": "e000026"
+          }
+        },
+        {
+          "offset": 26,
+          "partition": 0,
+          "payload": {
+            "amount_cents": -1,
+            "case_id": "dn03",
+            "correction_version": 0,
+            "customer_id": 30,
+            "event_id": "e000027"
+          }
+        },
+        {
+          "offset": 27,
+          "partition": 0,
+          "payload": {
+            "amount_cents": -1,
+            "case_id": "dn04",
+            "correction_version": 0,
+            "customer_id": 30,
+            "event_id": "e000028"
+          }
+        },
+        {
+          "offset": 28,
+          "partition": 0,
+          "payload": {
+            "amount_cents": -1,
+            "case_id": "dn05",
+            "correction_version": 0,
+            "customer_id": 30,
+            "event_id": "e000029"
+          }
+        },
+        {
+          "offset": 29,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 100,
+            "case_id": "du00",
+            "correction_version": 0,
+            "customer_id": 101,
+            "event_id": "e000030"
+          }
+        },
+        {
+          "offset": 30,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 100,
+            "case_id": "du01",
+            "correction_version": 0,
+            "customer_id": 101,
+            "event_id": "e000031"
+          }
+        },
+        {
+          "offset": 31,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 100,
+            "case_id": "du02",
+            "correction_version": 0,
+            "customer_id": 101,
+            "event_id": "e000032"
+          }
+        },
+        {
+          "offset": 32,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 100,
+            "case_id": "du03",
+            "correction_version": 0,
+            "customer_id": 101,
+            "event_id": "e000033"
+          }
+        },
+        {
+          "offset": 33,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 100,
+            "case_id": "du04",
+            "correction_version": 0,
+            "customer_id": 101,
+            "event_id": "e000034"
+          }
+        },
+        {
+          "offset": 34,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 100,
+            "case_id": "du05",
+            "correction_version": 0,
+            "customer_id": 101,
+            "event_id": "e000035"
+          }
+        },
+        {
+          "offset": 35,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 100,
+            "case_id": "ddupA",
+            "correction_version": 0,
+            "customer_id": 40,
+            "event_id": "e900101",
+            "identity_tag": "conflict"
+          }
+        },
+        {
+          "offset": 36,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 150,
+            "case_id": "ddupB",
+            "correction_version": 0,
+            "customer_id": 40,
+            "event_id": "e900101",
+            "identity_tag": "conflict"
+          }
+        },
+        {
+          "offset": 37,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 10,
+            "case_id": "dgrpA",
+            "correction_version": 0,
+            "customer_id": 50,
+            "event_id": "e900102",
+            "group_total": 100,
+            "transaction_group": "G1"
+          }
+        },
+        {
+          "offset": 38,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 20,
+            "case_id": "dgrpB",
+            "correction_version": 0,
+            "customer_id": 51,
+            "event_id": "e900103",
+            "group_total": 100,
+            "transaction_group": "G1"
+          }
+        },
+        {
+          "offset": 39,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 300,
+            "case_id": "dgrpC",
+            "correction_version": 0,
+            "customer_id": 52,
+            "event_id": "e900104",
+            "group_total": 300,
+            "transaction_group": "G2"
+          }
+        }
+      ],
+      "output_sha256": {
+        "clickhouse": "8bc629d0ff1f89ce44ea07ac6c18536609290485dd6908358bab4123df43c278",
+        "trino": "8bc629d0ff1f89ce44ea07ac6c18536609290485dd6908358bab4123df43c278"
+      },
+      "phase": "main",
+      "run_id": "s54a1205050538"
+    },
+    {
+      "all_checks_pass": true,
+      "ceph_referenced_data_objects": [],
+      "ceph_referenced_metadata_objects": [
+        "lake-iceberg/warehouse/s54b_s54a1205050607_q0/events/metadata/00000-8f635de8-8e42-4084-ba08-87a4b727426a.metadata.json",
+        "lake-iceberg/warehouse/s54b_s54a1205050607_q0/events/metadata/snap-5755872164326678994-1-ee86fe20-8c7b-4df8-9779-1265a4c5b97f.avro"
+      ],
+      "checks": {
+        "all_cases_accounted": true,
+        "ceph_metadata_objects_verified": true,
+        "dispositions_match_independent_oracle": true,
+        "final_values_and_multiplicities_match": true,
+        "iceberg_clickhouse_trino_outputs_identical": true,
+        "kafka_partition_offset_captured": true,
+        "snapshots_recorded_in_spark_and_trino": true
+      },
+      "configuration": "Q0",
+      "full_normalized_clickhouse_output": [],
+      "full_normalized_iceberg_output": [],
+      "group": "integrity",
+      "iceberg_snapshot_ids_spark": [
+        "5755872164326678994",
+        "2098013328232868169",
+        "2103108474619214907",
+        "1468955006065545773"
+      ],
+      "iceberg_snapshot_ids_trino": [
+        "5755872164326678994"
+      ],
+      "kafka_partition_offset_records": [
+        {
+          "offset": 0,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 100,
+            "case_id": "i00",
+            "correction_version": 0,
+            "customer_id": 1,
+            "event_id": "e000200"
+          }
+        },
+        {
+          "offset": 1,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 101,
+            "case_id": "i01",
+            "correction_version": 0,
+            "customer_id": 2,
+            "event_id": "e000201"
+          }
+        },
+        {
+          "offset": 2,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 102,
+            "case_id": "i02",
+            "correction_version": 0,
+            "customer_id": 3,
+            "event_id": "e000202"
+          }
+        },
+        {
+          "offset": 3,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 103,
+            "case_id": "i03",
+            "correction_version": 0,
+            "customer_id": 4,
+            "event_id": "e000203"
+          }
+        },
+        {
+          "offset": 4,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 104,
+            "case_id": "i04",
+            "correction_version": 0,
+            "customer_id": 5,
+            "event_id": "e000204"
+          }
+        },
+        {
+          "offset": 5,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 10,
+            "case_id": "igrpA",
+            "correction_version": 0,
+            "customer_id": 60,
+            "event_id": "e900201",
+            "group_total": 100,
+            "transaction_group": "G1"
+          }
+        },
+        {
+          "offset": 6,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 20,
+            "case_id": "igrpB",
+            "correction_version": 0,
+            "customer_id": 61,
+            "event_id": "e900202",
+            "group_total": 100,
+            "transaction_group": "G1"
+          }
+        },
+        {
+          "offset": 7,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 300,
+            "case_id": "igrpC",
+            "correction_version": 0,
+            "customer_id": 62,
+            "event_id": "e900203",
+            "group_total": 300,
+            "transaction_group": "G2"
+          }
+        },
+        {
+          "offset": 8,
+          "partition": 0,
+          "payload": {
+            "amount_cents": -5,
+            "case_id": "inegA",
+            "correction_version": 0,
+            "customer_id": 63,
+            "event_id": "e900204"
+          }
+        },
+        {
+          "offset": 9,
+          "partition": 0,
+          "payload": {
+            "amount_cents": -9,
+            "case_id": "inegB",
+            "correction_version": 0,
+            "customer_id": 64,
+            "event_id": "e900205"
+          }
+        }
+      ],
+      "output_sha256": {
+        "clickhouse": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "trino": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "phase": "main",
+      "run_id": "s54a1205050607"
+    },
+    {
+      "all_checks_pass": true,
+      "ceph_referenced_data_objects": [
+        "lake-iceberg/warehouse/s54b_s54a1205050634_q1/events/data/00000-1-607d03a1-b0f3-4c6e-afc9-766d85eb7641-0-00001.parquet",
+        "lake-iceberg/warehouse/s54b_s54a1205050634_q1/events/data/00001-2-607d03a1-b0f3-4c6e-afc9-766d85eb7641-0-00001.parquet"
+      ],
+      "ceph_referenced_metadata_objects": [
+        "lake-iceberg/warehouse/s54b_s54a1205050634_q1/events/metadata/00000-24c73d3d-3339-4dab-b231-5c6dab35d252.metadata.json",
+        "lake-iceberg/warehouse/s54b_s54a1205050634_q1/events/metadata/524fa9b0-7e39-4193-943f-3365919de692-m0.avro",
+        "lake-iceberg/warehouse/s54b_s54a1205050634_q1/events/metadata/snap-1649888510456031010-1-524fa9b0-7e39-4193-943f-3365919de692.avro"
+      ],
+      "checks": {
+        "all_cases_accounted": true,
+        "ceph_metadata_objects_verified": true,
+        "dispositions_match_independent_oracle": true,
+        "final_values_and_multiplicities_match": true,
+        "iceberg_clickhouse_trino_outputs_identical": true,
+        "kafka_partition_offset_captured": true,
+        "snapshots_recorded_in_spark_and_trino": true
+      },
+      "configuration": "Q1",
+      "full_normalized_clickhouse_output": [
+        [
+          "e000200",
+          "i00",
+          1,
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          "e000201",
+          "i01",
+          2,
+          101,
+          0,
+          0,
+          1
+        ],
+        [
+          "e000202",
+          "i02",
+          3,
+          102,
+          0,
+          0,
+          2
+        ],
+        [
+          "e000203",
+          "i03",
+          4,
+          103,
+          0,
+          0,
+          3
+        ],
+        [
+          "e000204",
+          "i04",
+          5,
+          104,
+          0,
+          0,
+          4
+        ],
+        [
+          "e900203",
+          "igrpC",
+          62,
+          300,
+          0,
+          0,
+          7
+        ]
+      ],
+      "full_normalized_iceberg_output": [
+        [
+          "e000200",
+          "i00",
+          1,
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          "e000201",
+          "i01",
+          2,
+          101,
+          0,
+          0,
+          1
+        ],
+        [
+          "e000202",
+          "i02",
+          3,
+          102,
+          0,
+          0,
+          2
+        ],
+        [
+          "e000203",
+          "i03",
+          4,
+          103,
+          0,
+          0,
+          3
+        ],
+        [
+          "e000204",
+          "i04",
+          5,
+          104,
+          0,
+          0,
+          4
+        ],
+        [
+          "e900203",
+          "igrpC",
+          62,
+          300,
+          0,
+          0,
+          7
+        ]
+      ],
+      "group": "integrity",
+      "iceberg_snapshot_ids_spark": [
+        "1649888510456031010",
+        "5047712621083492707",
+        "640896891488930038",
+        "5193809069371905663"
+      ],
+      "iceberg_snapshot_ids_trino": [
+        "1649888510456031010"
+      ],
+      "kafka_partition_offset_records": [
+        {
+          "offset": 0,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 100,
+            "case_id": "i00",
+            "correction_version": 0,
+            "customer_id": 1,
+            "event_id": "e000200"
+          }
+        },
+        {
+          "offset": 1,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 101,
+            "case_id": "i01",
+            "correction_version": 0,
+            "customer_id": 2,
+            "event_id": "e000201"
+          }
+        },
+        {
+          "offset": 2,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 102,
+            "case_id": "i02",
+            "correction_version": 0,
+            "customer_id": 3,
+            "event_id": "e000202"
+          }
+        },
+        {
+          "offset": 3,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 103,
+            "case_id": "i03",
+            "correction_version": 0,
+            "customer_id": 4,
+            "event_id": "e000203"
+          }
+        },
+        {
+          "offset": 4,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 104,
+            "case_id": "i04",
+            "correction_version": 0,
+            "customer_id": 5,
+            "event_id": "e000204"
+          }
+        },
+        {
+          "offset": 5,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 10,
+            "case_id": "igrpA",
+            "correction_version": 0,
+            "customer_id": 60,
+            "event_id": "e900201",
+            "group_total": 100,
+            "transaction_group": "G1"
+          }
+        },
+        {
+          "offset": 6,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 20,
+            "case_id": "igrpB",
+            "correction_version": 0,
+            "customer_id": 61,
+            "event_id": "e900202",
+            "group_total": 100,
+            "transaction_group": "G1"
+          }
+        },
+        {
+          "offset": 7,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 300,
+            "case_id": "igrpC",
+            "correction_version": 0,
+            "customer_id": 62,
+            "event_id": "e900203",
+            "group_total": 300,
+            "transaction_group": "G2"
+          }
+        },
+        {
+          "offset": 8,
+          "partition": 0,
+          "payload": {
+            "amount_cents": -5,
+            "case_id": "inegA",
+            "correction_version": 0,
+            "customer_id": 63,
+            "event_id": "e900204"
+          }
+        },
+        {
+          "offset": 9,
+          "partition": 0,
+          "payload": {
+            "amount_cents": -9,
+            "case_id": "inegB",
+            "correction_version": 0,
+            "customer_id": 64,
+            "event_id": "e900205"
+          }
+        }
+      ],
+      "output_sha256": {
+        "clickhouse": "59f70026e8b313e1383953731955b317e43e2ebbacbd5b2a491195fa87a03b68",
+        "trino": "59f70026e8b313e1383953731955b317e43e2ebbacbd5b2a491195fa87a03b68"
+      },
+      "phase": "main",
+      "run_id": "s54a1205050634"
+    },
+    {
+      "all_checks_pass": true,
+      "ceph_referenced_data_objects": [
+        "lake-iceberg/warehouse/s54b_s54a1205050703_c2/events/data/00000-1-a4b51301-6765-4afc-b7f4-575341d5eab7-0-00001.parquet",
+        "lake-iceberg/warehouse/s54b_s54a1205050703_c2/events/data/00001-2-a4b51301-6765-4afc-b7f4-575341d5eab7-0-00001.parquet"
+      ],
+      "ceph_referenced_metadata_objects": [
+        "lake-iceberg/warehouse/s54b_s54a1205050703_c2/events/metadata/00000-34007aa4-8722-4b55-9ffc-80727c76cd9a.metadata.json",
+        "lake-iceberg/warehouse/s54b_s54a1205050703_c2/events/metadata/0ab7dc1a-8223-4c5d-a7f4-b7c0263255b5-m0.avro",
+        "lake-iceberg/warehouse/s54b_s54a1205050703_c2/events/metadata/snap-2613998872355126713-1-0ab7dc1a-8223-4c5d-a7f4-b7c0263255b5.avro"
+      ],
+      "checks": {
+        "all_cases_accounted": true,
+        "ceph_metadata_objects_verified": true,
+        "dispositions_match_independent_oracle": true,
+        "final_values_and_multiplicities_match": true,
+        "iceberg_clickhouse_trino_outputs_identical": true,
+        "kafka_partition_offset_captured": true,
+        "snapshots_recorded_in_spark_and_trino": true
+      },
+      "configuration": "C2",
+      "full_normalized_clickhouse_output": [
+        [
+          "e900301",
+          "r01",
+          1,
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          "e900304",
+          "r04",
+          4,
+          200,
+          0,
+          0,
+          3
+        ],
+        [
+          "e900306",
+          "r06",
+          6,
+          300,
+          0,
+          0,
+          5
+        ]
+      ],
+      "full_normalized_iceberg_output": [
+        [
+          "e900301",
+          "r01",
+          1,
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          "e900304",
+          "r04",
+          4,
+          200,
+          0,
+          0,
+          3
+        ],
+        [
+          "e900306",
+          "r06",
+          6,
+          300,
+          0,
+          0,
+          5
+        ]
+      ],
+      "group": "replay",
+      "iceberg_snapshot_ids_spark": [
+        "2613998872355126713",
+        "6286108175767202611",
+        "6728287426413308933",
+        "6156107790753354222"
+      ],
+      "iceberg_snapshot_ids_trino": [
+        "2613998872355126713"
+      ],
+      "kafka_partition_offset_records": [
+        {
+          "offset": 0,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 100,
+            "case_id": "r01",
+            "correction_version": 0,
+            "customer_id": 1,
+            "event_id": "e900301"
+          }
+        },
+        {
+          "offset": 1,
+          "partition": 0,
+          "payload": {
+            "amount_cents": -1,
+            "case_id": "r02",
+            "correction_version": 0,
+            "customer_id": 2,
+            "event_id": "e900302"
+          }
+        },
+        {
+          "offset": 2,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 100,
+            "case_id": "r03",
+            "correction_version": 0,
+            "customer_id": 101,
+            "event_id": "e900303"
+          }
+        },
+        {
+          "offset": 3,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 200,
+            "case_id": "r04",
+            "correction_version": 0,
+            "customer_id": 4,
+            "event_id": "e900304"
+          }
+        },
+        {
+          "offset": 4,
+          "partition": 0,
+          "payload": {
+            "amount_cents": -5,
+            "case_id": "r05",
+            "correction_version": 0,
+            "customer_id": 5,
+            "event_id": "e900305"
+          }
+        },
+        {
+          "offset": 5,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 300,
+            "case_id": "r06",
+            "correction_version": 0,
+            "customer_id": 6,
+            "event_id": "e900306"
+          }
+        }
+      ],
+      "output_sha256": {
+        "clickhouse": "c6dafac95d8e0d3efc8d32f4435b41bf12bdb172133c795b22739dd625eccd62",
+        "trino": "c6dafac95d8e0d3efc8d32f4435b41bf12bdb172133c795b22739dd625eccd62"
+      },
+      "phase": "initial",
+      "run_id": "s54a1205050703"
+    },
+    {
+      "all_checks_pass": true,
+      "ceph_referenced_data_objects": [
+        "lake-iceberg/warehouse/s54b_s54a1205050703_c2/events/data/00000-1-a4b51301-6765-4afc-b7f4-575341d5eab7-0-00001.parquet",
+        "lake-iceberg/warehouse/s54b_s54a1205050703_c2/events/data/00001-2-a4b51301-6765-4afc-b7f4-575341d5eab7-0-00001.parquet"
+      ],
+      "ceph_referenced_metadata_objects": [
+        "lake-iceberg/warehouse/s54b_s54a1205050703_c2/events/metadata/00000-34007aa4-8722-4b55-9ffc-80727c76cd9a.metadata.json",
+        "lake-iceberg/warehouse/s54b_s54a1205050703_c2/events/metadata/0ab7dc1a-8223-4c5d-a7f4-b7c0263255b5-m0.avro",
+        "lake-iceberg/warehouse/s54b_s54a1205050703_c2/events/metadata/snap-2613998872355126713-1-0ab7dc1a-8223-4c5d-a7f4-b7c0263255b5.avro"
+      ],
+      "checks": {
+        "all_cases_accounted": true,
+        "ceph_metadata_objects_verified": true,
+        "dispositions_match_independent_oracle": true,
+        "final_values_and_multiplicities_match": true,
+        "iceberg_clickhouse_trino_outputs_identical": true,
+        "kafka_partition_offset_captured": true,
+        "snapshots_recorded_in_spark_and_trino": true
+      },
+      "configuration": "C2",
+      "full_normalized_clickhouse_output": [
+        [
+          "e900301",
+          "r11",
+          1,
+          150,
+          1,
+          0,
+          6
+        ],
+        [
+          "e900302",
+          "r12",
+          2,
+          250,
+          1,
+          0,
+          7
+        ],
+        [
+          "e900303",
+          "r13",
+          3,
+          350,
+          1,
+          0,
+          8
+        ],
+        [
+          "e900304",
+          "r04",
+          4,
+          200,
+          0,
+          0,
+          3
+        ],
+        [
+          "e900306",
+          "r15",
+          6,
+          400,
+          1,
+          0,
+          10
+        ]
+      ],
+      "full_normalized_iceberg_output": [
+        [
+          "e900301",
+          "r11",
+          1,
+          150,
+          1,
+          0,
+          6
+        ],
+        [
+          "e900302",
+          "r12",
+          2,
+          250,
+          1,
+          0,
+          7
+        ],
+        [
+          "e900303",
+          "r13",
+          3,
+          350,
+          1,
+          0,
+          8
+        ],
+        [
+          "e900304",
+          "r04",
+          4,
+          200,
+          0,
+          0,
+          3
+        ],
+        [
+          "e900306",
+          "r15",
+          6,
+          400,
+          1,
+          0,
+          10
+        ]
+      ],
+      "group": "replay",
+      "iceberg_snapshot_ids_spark": [
+        "2613998872355126713",
+        "8032864147005318813",
+        "6286108175767202611",
+        "1751433989182804791",
+        "6728287426413308933",
+        "915874703001213110",
+        "6156107790753354222",
+        "3255590649176918291"
+      ],
+      "iceberg_snapshot_ids_trino": [
+        "2613998872355126713",
+        "8032864147005318813"
+      ],
+      "kafka_partition_offset_records": [
+        {
+          "offset": 0,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 100,
+            "case_id": "r01",
+            "correction_version": 0,
+            "customer_id": 1,
+            "event_id": "e900301"
+          }
+        },
+        {
+          "offset": 1,
+          "partition": 0,
+          "payload": {
+            "amount_cents": -1,
+            "case_id": "r02",
+            "correction_version": 0,
+            "customer_id": 2,
+            "event_id": "e900302"
+          }
+        },
+        {
+          "offset": 2,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 100,
+            "case_id": "r03",
+            "correction_version": 0,
+            "customer_id": 101,
+            "event_id": "e900303"
+          }
+        },
+        {
+          "offset": 3,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 200,
+            "case_id": "r04",
+            "correction_version": 0,
+            "customer_id": 4,
+            "event_id": "e900304"
+          }
+        },
+        {
+          "offset": 4,
+          "partition": 0,
+          "payload": {
+            "amount_cents": -5,
+            "case_id": "r05",
+            "correction_version": 0,
+            "customer_id": 5,
+            "event_id": "e900305"
+          }
+        },
+        {
+          "offset": 5,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 300,
+            "case_id": "r06",
+            "correction_version": 0,
+            "customer_id": 6,
+            "event_id": "e900306"
+          }
+        }
+      ],
+      "output_sha256": {
+        "clickhouse": "667ce300fef1ed946f6a4b45a20b426dbf9a4987a802537f59454a3b72c0c960",
+        "trino": "667ce300fef1ed946f6a4b45a20b426dbf9a4987a802537f59454a3b72c0c960"
+      },
+      "phase": "corrections",
+      "run_id": "s54a1205050703"
+    },
+    {
+      "all_checks_pass": true,
+      "ceph_referenced_data_objects": [
+        "lake-iceberg/warehouse/s54b_s54a1205050703_c2/events/data/00000-1-a4b51301-6765-4afc-b7f4-575341d5eab7-0-00001.parquet",
+        "lake-iceberg/warehouse/s54b_s54a1205050703_c2/events/data/00001-2-a4b51301-6765-4afc-b7f4-575341d5eab7-0-00001.parquet"
+      ],
+      "ceph_referenced_metadata_objects": [
+        "lake-iceberg/warehouse/s54b_s54a1205050703_c2/events/metadata/00000-34007aa4-8722-4b55-9ffc-80727c76cd9a.metadata.json",
+        "lake-iceberg/warehouse/s54b_s54a1205050703_c2/events/metadata/0ab7dc1a-8223-4c5d-a7f4-b7c0263255b5-m0.avro",
+        "lake-iceberg/warehouse/s54b_s54a1205050703_c2/events/metadata/snap-2613998872355126713-1-0ab7dc1a-8223-4c5d-a7f4-b7c0263255b5.avro"
+      ],
+      "checks": {
+        "all_cases_accounted": true,
+        "ceph_metadata_objects_verified": true,
+        "dispositions_match_independent_oracle": true,
+        "final_values_and_multiplicities_match": true,
+        "iceberg_clickhouse_trino_outputs_identical": true,
+        "kafka_partition_offset_captured": true,
+        "snapshots_recorded_in_spark_and_trino": true
+      },
+      "configuration": "C2",
+      "full_normalized_clickhouse_output": [
+        [
+          "e900301",
+          "r11",
+          1,
+          150,
+          1,
+          0,
+          6
+        ],
+        [
+          "e900302",
+          "r12",
+          2,
+          250,
+          1,
+          0,
+          7
+        ],
+        [
+          "e900303",
+          "r13",
+          3,
+          350,
+          1,
+          0,
+          8
+        ],
+        [
+          "e900304",
+          "r04",
+          4,
+          200,
+          0,
+          0,
+          3
+        ],
+        [
+          "e900306",
+          "r15",
+          6,
+          400,
+          1,
+          0,
+          10
+        ]
+      ],
+      "full_normalized_iceberg_output": [
+        [
+          "e900301",
+          "r11",
+          1,
+          150,
+          1,
+          0,
+          6
+        ],
+        [
+          "e900302",
+          "r12",
+          2,
+          250,
+          1,
+          0,
+          7
+        ],
+        [
+          "e900303",
+          "r13",
+          3,
+          350,
+          1,
+          0,
+          8
+        ],
+        [
+          "e900304",
+          "r04",
+          4,
+          200,
+          0,
+          0,
+          3
+        ],
+        [
+          "e900306",
+          "r15",
+          6,
+          400,
+          1,
+          0,
+          10
+        ]
+      ],
+      "group": "replay",
+      "iceberg_snapshot_ids_spark": [
+        "2613998872355126713",
+        "8032864147005318813",
+        "2595544401447228140",
+        "6286108175767202611",
+        "1751433989182804791",
+        "7497845957369518996",
+        "6728287426413308933",
+        "915874703001213110",
+        "8457927816537771398",
+        "6156107790753354222",
+        "3255590649176918291",
+        "3869217726038813886"
+      ],
+      "iceberg_snapshot_ids_trino": [
+        "2613998872355126713",
+        "8032864147005318813",
+        "2595544401447228140"
+      ],
+      "kafka_partition_offset_records": [
+        {
+          "offset": 0,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 100,
+            "case_id": "r01",
+            "correction_version": 0,
+            "customer_id": 1,
+            "event_id": "e900301"
+          }
+        }
+      ],
+      "output_sha256": {
+        "clickhouse": "667ce300fef1ed946f6a4b45a20b426dbf9a4987a802537f59454a3b72c0c960",
+        "trino": "667ce300fef1ed946f6a4b45a20b426dbf9a4987a802537f59454a3b72c0c960"
+      },
+      "phase": "out_of_order",
+      "run_id": "s54a1205050703"
+    },
+    {
+      "all_checks_pass": true,
+      "ceph_referenced_data_objects": [
+        "lake-iceberg/warehouse/s54b_s54a1205050703_c2/events/data/00000-1-a4b51301-6765-4afc-b7f4-575341d5eab7-0-00001.parquet",
+        "lake-iceberg/warehouse/s54b_s54a1205050703_c2/events/data/00001-2-a4b51301-6765-4afc-b7f4-575341d5eab7-0-00001.parquet"
+      ],
+      "ceph_referenced_metadata_objects": [
+        "lake-iceberg/warehouse/s54b_s54a1205050703_c2/events/metadata/00000-34007aa4-8722-4b55-9ffc-80727c76cd9a.metadata.json",
+        "lake-iceberg/warehouse/s54b_s54a1205050703_c2/events/metadata/0ab7dc1a-8223-4c5d-a7f4-b7c0263255b5-m0.avro",
+        "lake-iceberg/warehouse/s54b_s54a1205050703_c2/events/metadata/snap-2613998872355126713-1-0ab7dc1a-8223-4c5d-a7f4-b7c0263255b5.avro"
+      ],
+      "checks": {
+        "all_cases_accounted": true,
+        "ceph_metadata_objects_verified": true,
+        "dispositions_match_independent_oracle": true,
+        "final_values_and_multiplicities_match": true,
+        "iceberg_clickhouse_trino_outputs_identical": true,
+        "kafka_partition_offset_captured": true,
+        "snapshots_recorded_in_spark_and_trino": true
+      },
+      "configuration": "C2",
+      "full_normalized_clickhouse_output": [
+        [
+          "e900301",
+          "r11",
+          1,
+          150,
+          1,
+          0,
+          6
+        ],
+        [
+          "e900302",
+          "r12",
+          2,
+          250,
+          1,
+          0,
+          7
+        ],
+        [
+          "e900303",
+          "r13",
+          3,
+          350,
+          1,
+          0,
+          8
+        ],
+        [
+          "e900304",
+          "r04",
+          4,
+          200,
+          0,
+          0,
+          3
+        ],
+        [
+          "e900306",
+          "r15",
+          6,
+          400,
+          1,
+          0,
+          10
+        ]
+      ],
+      "full_normalized_iceberg_output": [
+        [
+          "e900301",
+          "r11",
+          1,
+          150,
+          1,
+          0,
+          6
+        ],
+        [
+          "e900302",
+          "r12",
+          2,
+          250,
+          1,
+          0,
+          7
+        ],
+        [
+          "e900303",
+          "r13",
+          3,
+          350,
+          1,
+          0,
+          8
+        ],
+        [
+          "e900304",
+          "r04",
+          4,
+          200,
+          0,
+          0,
+          3
+        ],
+        [
+          "e900306",
+          "r15",
+          6,
+          400,
+          1,
+          0,
+          10
+        ]
+      ],
+      "group": "replay",
+      "iceberg_snapshot_ids_spark": [
+        "2613998872355126713",
+        "8032864147005318813",
+        "2595544401447228140",
+        "9053222703443356017",
+        "6286108175767202611",
+        "1751433989182804791",
+        "7497845957369518996",
+        "7991407981615693133",
+        "6728287426413308933",
+        "915874703001213110",
+        "8457927816537771398",
+        "3582862541715685238",
+        "6156107790753354222",
+        "3255590649176918291",
+        "3869217726038813886",
+        "8209230183824372778"
+      ],
+      "iceberg_snapshot_ids_trino": [
+        "2613998872355126713",
+        "8032864147005318813",
+        "2595544401447228140",
+        "9053222703443356017"
+      ],
+      "kafka_partition_offset_records": [
+        {
+          "offset": 0,
+          "partition": 0,
+          "payload": {
+            "amount_cents": 100,
+            "case_id": "r01",
+            "correction_version": 0,
+            "customer_id": 1,
+            "event_id": "e900301"
+          }
+        }
+      ],
+      "output_sha256": {
+        "clickhouse": "667ce300fef1ed946f6a4b45a20b426dbf9a4987a802537f59454a3b72c0c960",
+        "trino": "667ce300fef1ed946f6a4b45a20b426dbf9a4987a802537f59454a3b72c0c960"
+      },
+      "phase": "invalid_correction",
+      "run_id": "s54a1205050703"
+    }
+  ]
+}

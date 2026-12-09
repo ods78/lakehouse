@@ -1,0 +1,35 @@
+{
+  "status": "not_implemented_no_observation",
+  "direct_kafka_to_clickhouse": {
+    "item": "direct_kafka_to_clickhouse",
+    "category": "publication_boundary",
+    "status": "not_currently_implemented",
+    "evidence": {
+      "kafka_engine_tables": "",
+      "benchcdc_topics_present": false,
+      "historical_script_reference": "bench.cdc_orders / benchcdc topic present only in benchmarks/phase2_cdc_ingestion.py"
+    },
+    "note": "The direct path was a temporary benchmark mechanism; no persistent Kafka-engine consumer exists now."
+  },
+  "invalid_record_visibility_during_ingestion": null,
+  "invalid_record_visibility_after_processing": null,
+  "interfaces": {
+    "clickhouse": {
+      "observed": false,
+      "reason": "no Kafka-engine table present; no fixture run"
+    },
+    "iceberg": {
+      "observed": false,
+      "reason": "no controlled input run"
+    },
+    "trino": {
+      "observed": false,
+      "reason": "no controlled input run"
+    },
+    "starrocks": {
+      "observed": false,
+      "reason": "no Iceberg external catalog and no controlled input run"
+    }
+  },
+  "note": "Absence from a final table is not treated as proof that a record was never exposed."
+}

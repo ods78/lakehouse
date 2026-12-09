@@ -1,0 +1,353 @@
+{
+  "generated_at": "2026-12-07T17:16:29+00:00",
+  "run_id": "s55t1",
+  "method": "measured from live engines and Ceph object store",
+  "warning": "storage size is not converted into economic savings",
+  "boundaries": {
+    "native_data_files": "parquet files in Ceph written by Iceberg",
+    "metadata": "Iceberg metadata JSON + manifest/statistics files",
+    "clickhouse_disk": "system.parts bytes_on_disk including primary key index",
+    "retained_snapshots": "snapshots still referenced by the Iceberg table",
+    "materialized_copy": "B3 recent replica held in ClickHouse fact_recent"
+  },
+  "sizes": {
+    "100000": {
+      "namespace": "s55_s55t1_100000",
+      "databases": {
+        "b2": "s55_s55t1_b2_100000",
+        "b3": "s55_s55t1_b3_100000"
+      },
+      "b1_iceberg": {
+        "lineorder": {
+          "table": "lakehouse.s55_s55t1_100000.lineorder",
+          "data_files_bytes": 3220875,
+          "data_files": 6,
+          "metadata_files_bytes": 47765,
+          "metadata_files": 9,
+          "native_total_bytes": 3268640,
+          "retained_snapshots": 3,
+          "retained_schema_versions": 1,
+          "current_snapshot_id": "7826940641648994744",
+          "snapshot_ids": [
+            "5556090209113769300",
+            "6492402777911530755",
+            "7826940641648994744"
+          ],
+          "metadata_location": "s3://lake-iceberg/warehouse/s55_s55t1_100000/lineorder/metadata/00002-9399e149-a8ce-4b69-9e5c-e6d50cbeaf5e.metadata.json"
+        },
+        "customer": {
+          "table": "lakehouse.s55_s55t1_100000.customer",
+          "data_files_bytes": 94149,
+          "data_files": 3,
+          "metadata_files_bytes": 45321,
+          "metadata_files": 9,
+          "native_total_bytes": 139470,
+          "retained_snapshots": 3,
+          "retained_schema_versions": 1,
+          "current_snapshot_id": "5851367162342780884",
+          "snapshot_ids": [
+            "6915253287219381801",
+            "5222345415362168438",
+            "5851367162342780884"
+          ],
+          "metadata_location": "s3://lake-iceberg/warehouse/s55_s55t1_100000/customer/metadata/00002-a5b50889-647b-42ca-a513-c21696fca405.metadata.json"
+        },
+        "product": {
+          "table": "lakehouse.s55_s55t1_100000.product",
+          "data_files_bytes": 21345,
+          "data_files": 3,
+          "metadata_files_bytes": 45147,
+          "metadata_files": 9,
+          "native_total_bytes": 66492,
+          "retained_snapshots": 3,
+          "retained_schema_versions": 1,
+          "current_snapshot_id": "542276230428745988",
+          "snapshot_ids": [
+            "7401090069838491476",
+            "1392955342237846047",
+            "542276230428745988"
+          ],
+          "metadata_location": "s3://lake-iceberg/warehouse/s55_s55t1_100000/product/metadata/00002-45fd5749-d4a4-4053-8295-96353fb3f481.metadata.json"
+        },
+        "total_native_bytes": 3474602
+      },
+      "temporary_storage": {
+        "clickhouse_tmp_bytes": 4096,
+        "trino_tmp_bytes": 2145824,
+        "note": "scratch directories at measurement time; Trino spill is not configured and ClickHouse temporary parts are transient"
+      },
+      "b2_clickhouse": {
+        "database": "s55_s55t1_b2_100000",
+        "tables": {
+          "customer": {
+            "bytes_on_disk": 83202,
+            "rows": 10000,
+            "parts": 1,
+            "uncompressed_bytes": 466400,
+            "primary_key_bytes_in_memory": 8,
+            "compression_ratio": 5.606
+          },
+          "lineorder": {
+            "bytes_on_disk": 2658723,
+            "rows": 100000,
+            "parts": 1,
+            "uncompressed_bytes": 4425475,
+            "primary_key_bytes_in_memory": 104,
+            "compression_ratio": 1.665
+          },
+          "product": {
+            "bytes_on_disk": 17224,
+            "rows": 2000,
+            "parts": 1,
+            "uncompressed_bytes": 78800,
+            "primary_key_bytes_in_memory": 8,
+            "compression_ratio": 4.575
+          }
+        },
+        "total_bytes": 2759149,
+        "tables_present": [
+          "customer",
+          "lineorder",
+          "product"
+        ]
+      },
+      "b3_clickhouse": {
+        "database": "s55_s55t1_b3_100000",
+        "tables": {
+          "customer": {
+            "bytes_on_disk": 83202,
+            "rows": 10000,
+            "parts": 1,
+            "uncompressed_bytes": 466400,
+            "primary_key_bytes_in_memory": 8,
+            "compression_ratio": 5.606
+          },
+          "fact_recent": {
+            "bytes_on_disk": 314855,
+            "rows": 12854,
+            "parts": 1,
+            "uncompressed_bytes": 568782,
+            "primary_key_bytes_in_memory": 24,
+            "compression_ratio": 1.806
+          },
+          "product": {
+            "bytes_on_disk": 17224,
+            "rows": 2000,
+            "parts": 1,
+            "uncompressed_bytes": 78800,
+            "primary_key_bytes_in_memory": 8,
+            "compression_ratio": 4.575
+          }
+        },
+        "total_bytes": 415281,
+        "tables_present": [
+          "customer",
+          "fact_recent",
+          "product"
+        ]
+      },
+      "b3_sync": {
+        "database": "s55_s55t1_b3_100000",
+        "namespace": "s55_s55t1_100000",
+        "rows": 12854,
+        "inserted": 12854,
+        "retrieval_s": 0.222,
+        "insert_s": 0.038,
+        "sync_s": 0.289,
+        "source": "lakehouse.s55_s55t1_100000.lineorder WHERE lo_orderdate >= DATE '2024-07-01'",
+        "freshness": {
+          "checked": "immediately after synchronous publication",
+          "authoritative_recent_rows": 12854,
+          "replica_rows": 12854,
+          "equal": true,
+          "continuous_change_freshness_measured": false,
+          "note": "one-shot publication, not a continuously running CDC pipeline"
+        }
+      },
+      "b3_post_sync_check": {
+        "size": 100000,
+        "classes": {
+          "W1": true,
+          "W3": true,
+          "W5": true
+        },
+        "all_match": true
+      },
+      "comparison": {
+        "b1_native_bytes": 3474602,
+        "b2_clickhouse_bytes": 2759149,
+        "b3_clickhouse_bytes": 415281,
+        "b3_total_bytes_sharing_b1_history": 3889883,
+        "b3_over_b1_duplication_ratio": 1.1195,
+        "b2_over_b1_ratio": 0.7941,
+        "note": "B3 shares the authoritative Iceberg history with B1; only the recent replica is duplicated.  No economic inference is drawn."
+      }
+    },
+    "2000000": {
+      "namespace": "s55_s55t1_2000000",
+      "databases": {
+        "b2": "s55_s55t1_b2_2000000",
+        "b3": "s55_s55t1_b3_2000000"
+      },
+      "b1_iceberg": {
+        "lineorder": {
+          "table": "lakehouse.s55_s55t1_2000000.lineorder",
+          "data_files_bytes": 20227317,
+          "data_files": 8,
+          "metadata_files_bytes": 15225,
+          "metadata_files": 3,
+          "native_total_bytes": 20242542,
+          "retained_snapshots": 1,
+          "retained_schema_versions": 1,
+          "current_snapshot_id": "4403493231828542724",
+          "snapshot_ids": [
+            "4403493231828542724"
+          ],
+          "metadata_location": "s3://lake-iceberg/warehouse/s55_s55t1_2000000/lineorder/metadata/00000-284b63fb-b855-4d01-8cc2-6b7c88a2fe5d.metadata.json"
+        },
+        "customer": {
+          "table": "lakehouse.s55_s55t1_2000000.customer",
+          "data_files_bytes": 31383,
+          "data_files": 1,
+          "metadata_files_bytes": 13978,
+          "metadata_files": 3,
+          "native_total_bytes": 45361,
+          "retained_snapshots": 1,
+          "retained_schema_versions": 1,
+          "current_snapshot_id": "4116150761431052555",
+          "snapshot_ids": [
+            "4116150761431052555"
+          ],
+          "metadata_location": "s3://lake-iceberg/warehouse/s55_s55t1_2000000/customer/metadata/00000-a964a391-e0f4-47d7-8822-713d226cc703.metadata.json"
+        },
+        "product": {
+          "table": "lakehouse.s55_s55t1_2000000.product",
+          "data_files_bytes": 7115,
+          "data_files": 1,
+          "metadata_files_bytes": 13928,
+          "metadata_files": 3,
+          "native_total_bytes": 21043,
+          "retained_snapshots": 1,
+          "retained_schema_versions": 1,
+          "current_snapshot_id": "3015848447642949552",
+          "snapshot_ids": [
+            "3015848447642949552"
+          ],
+          "metadata_location": "s3://lake-iceberg/warehouse/s55_s55t1_2000000/product/metadata/00000-a79c9161-9cf6-4596-96c5-2b34dc9a8ff4.metadata.json"
+        },
+        "total_native_bytes": 20308946
+      },
+      "temporary_storage": {
+        "clickhouse_tmp_bytes": 4096,
+        "trino_tmp_bytes": 2145824,
+        "note": "scratch directories at measurement time; Trino spill is not configured and ClickHouse temporary parts are transient"
+      },
+      "b2_clickhouse": {
+        "database": "s55_s55t1_b2_2000000",
+        "tables": {
+          "customer": {
+            "bytes_on_disk": 83202,
+            "rows": 10000,
+            "parts": 1,
+            "uncompressed_bytes": 466400,
+            "primary_key_bytes_in_memory": 8,
+            "compression_ratio": 5.606
+          },
+          "lineorder": {
+            "bytes_on_disk": 52061395,
+            "rows": 2000000,
+            "parts": 2,
+            "uncompressed_bytes": 88498442,
+            "primary_key_bytes_in_memory": 1976,
+            "compression_ratio": 1.7
+          },
+          "product": {
+            "bytes_on_disk": 17224,
+            "rows": 2000,
+            "parts": 1,
+            "uncompressed_bytes": 78800,
+            "primary_key_bytes_in_memory": 8,
+            "compression_ratio": 4.575
+          }
+        },
+        "total_bytes": 52161821,
+        "tables_present": [
+          "customer",
+          "lineorder",
+          "product"
+        ]
+      },
+      "b3_clickhouse": {
+        "database": "s55_s55t1_b3_2000000",
+        "tables": {
+          "customer": {
+            "bytes_on_disk": 83202,
+            "rows": 10000,
+            "parts": 1,
+            "uncompressed_bytes": 466400,
+            "primary_key_bytes_in_memory": 8,
+            "compression_ratio": 5.606
+          },
+          "fact_recent": {
+            "bytes_on_disk": 6128256,
+            "rows": 251648,
+            "parts": 6,
+            "uncompressed_bytes": 11134200,
+            "primary_key_bytes_in_memory": 304,
+            "compression_ratio": 1.817
+          },
+          "product": {
+            "bytes_on_disk": 17224,
+            "rows": 2000,
+            "parts": 1,
+            "uncompressed_bytes": 78800,
+            "primary_key_bytes_in_memory": 8,
+            "compression_ratio": 4.575
+          }
+        },
+        "total_bytes": 6228682,
+        "tables_present": [
+          "customer",
+          "fact_recent",
+          "product"
+        ]
+      },
+      "b3_sync": {
+        "database": "s55_s55t1_b3_2000000",
+        "namespace": "s55_s55t1_2000000",
+        "rows": 251648,
+        "inserted": 251648,
+        "retrieval_s": 3.467,
+        "insert_s": 1.279,
+        "sync_s": 4.779,
+        "source": "lakehouse.s55_s55t1_2000000.lineorder WHERE lo_orderdate >= DATE '2024-07-01'",
+        "freshness": {
+          "checked": "immediately after synchronous publication",
+          "authoritative_recent_rows": 251648,
+          "replica_rows": 251648,
+          "equal": true,
+          "continuous_change_freshness_measured": false,
+          "note": "one-shot publication, not a continuously running CDC pipeline"
+        }
+      },
+      "b3_post_sync_check": {
+        "size": 2000000,
+        "classes": {
+          "W1": true,
+          "W3": true,
+          "W5": true
+        },
+        "all_match": true
+      },
+      "comparison": {
+        "b1_native_bytes": 20308946,
+        "b2_clickhouse_bytes": 52161821,
+        "b3_clickhouse_bytes": 6228682,
+        "b3_total_bytes_sharing_b1_history": 26537628,
+        "b3_over_b1_duplication_ratio": 1.3067,
+        "b2_over_b1_ratio": 2.5684,
+        "note": "B3 shares the authoritative Iceberg history with B1; only the recent replica is duplicated.  No economic inference is drawn."
+      }
+    }
+  }
+}

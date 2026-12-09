@@ -1,0 +1,48 @@
+{
+  "duration_s": 17.972881,
+  "error": null,
+  "evidence": {
+    "committed_rows": 8,
+    "namespace": "stage54a_s54a1202074809",
+    "sample_rows": [
+      [
+        "e000010",
+        30,
+        66238
+      ],
+      [
+        "e000155",
+        32,
+        9881
+      ],
+      [
+        "e000550",
+        10,
+        7817
+      ],
+      [
+        "e000660",
+        5,
+        80932
+      ],
+      [
+        "e000685",
+        59,
+        33467
+      ]
+    ],
+    "service": "iceberg_rest_catalog_via_spark",
+    "snapshot_count": 1,
+    "snapshots": [
+      [
+        2316939444948780692,
+        "2026-12-02 07:48:32.617000"
+      ]
+    ],
+    "table": "lakehouse.stage54a_s54a1202074809.events",
+    "verification": "SELECT count(*) and <table>.snapshots read back from the committed Iceberg table"
+  },
+  "started_at": "2026-12-02T07:48:35.576557+00:00",
+  "status": "passed",
+  "test_id": "SM-04"
+}

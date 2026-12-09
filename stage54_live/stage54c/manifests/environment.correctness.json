@@ -1,0 +1,21 @@
+{
+  "authorization": "lakehouse-dq read identity for Trino; no policy changes",
+  "generated_at": "2026-12-05T07:27:29.773442+00:00",
+  "host": {
+    "cpu_count_logical": 32,
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "python_version": "3.10.12"
+  },
+  "isolation": "run-specific topics, namespaces, buckets and databases with strict allowlist cleanup",
+  "no_production_modification": true,
+  "readiness": "ready_for_reconciliation_and_retention",
+  "services": [
+    "kafka",
+    "spark",
+    "iceberg_rest",
+    "ceph_rgw",
+    "clickhouse",
+    "trino"
+  ],
+  "synthetic_data_only": true
+}

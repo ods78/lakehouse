@@ -1,0 +1,167 @@
+{
+  "all_checks_pass": true,
+  "checks": {
+    "all_cases_accounted": true,
+    "ceph_metadata_objects_verified": true,
+    "dispositions_match_independent_oracle": true,
+    "final_values_and_multiplicities_match": true,
+    "iceberg_clickhouse_trino_outputs_identical": true,
+    "kafka_partition_offset_captured": true,
+    "snapshots_recorded_in_spark_and_trino": true
+  },
+  "configuration": "C2",
+  "expected": {
+    "final_values": {
+      "e900301": 150,
+      "e900302": 250,
+      "e900303": 350,
+      "e900304": 200,
+      "e900306": 400
+    },
+    "multiplicity": {
+      "e900301": 1,
+      "e900302": 1,
+      "e900303": 1,
+      "e900304": 1,
+      "e900306": 1
+    },
+    "state_expectations": {
+      "r01": "superseded",
+      "r02": "quarantined",
+      "r03": "quarantined",
+      "r04": "accepted",
+      "r05": "quarantined",
+      "r06": "superseded",
+      "r11": "accepted",
+      "r12": "accepted",
+      "r13": "accepted",
+      "r14": "quarantined",
+      "r15": "accepted",
+      "r16": "superseded",
+      "r21": "superseded"
+    }
+  },
+  "group": "replay",
+  "observed": {
+    "actual_multiplicity": {
+      "e900301": 1,
+      "e900302": 1,
+      "e900303": 1,
+      "e900304": 1,
+      "e900306": 1
+    },
+    "actual_values": {
+      "e900301": 150,
+      "e900302": 250,
+      "e900303": 350,
+      "e900304": 200,
+      "e900306": 400
+    },
+    "clickhouse_rows": 5,
+    "dispositions": {
+      "r01": "superseded",
+      "r02": "quarantined",
+      "r03": "quarantined",
+      "r04": "accepted",
+      "r05": "quarantined",
+      "r06": "superseded",
+      "r11": "accepted",
+      "r12": "accepted",
+      "r13": "accepted",
+      "r14": "quarantined",
+      "r15": "accepted",
+      "r16": "superseded",
+      "r21": "superseded"
+    },
+    "iceberg_rows": 5,
+    "iceberg_snapshots_spark": [
+      {
+        "committed_at": "2026-12-05 05:07:25.934000",
+        "snapshot_id": "2613998872355126713",
+        "table": "events"
+      },
+      {
+        "committed_at": "2026-12-05 05:07:52.161000",
+        "snapshot_id": "8032864147005318813",
+        "table": "events"
+      },
+      {
+        "committed_at": "2026-12-05 05:08:18.536000",
+        "snapshot_id": "2595544401447228140",
+        "table": "events"
+      },
+      {
+        "committed_at": "2026-12-05 05:07:26.414000",
+        "snapshot_id": "6286108175767202611",
+        "table": "quarantine"
+      },
+      {
+        "committed_at": "2026-12-05 05:07:52.686000",
+        "snapshot_id": "1751433989182804791",
+        "table": "quarantine"
+      },
+      {
+        "committed_at": "2026-12-05 05:08:19.055000",
+        "snapshot_id": "7497845957369518996",
+        "table": "quarantine"
+      },
+      {
+        "committed_at": "2026-12-05 05:07:26.786000",
+        "snapshot_id": "6728287426413308933",
+        "table": "replay_ledger"
+      },
+      {
+        "committed_at": "2026-12-05 05:07:53.038000",
+        "snapshot_id": "915874703001213110",
+        "table": "replay_ledger"
+      },
+      {
+        "committed_at": "2026-12-05 05:08:19.405000",
+        "snapshot_id": "8457927816537771398",
+        "table": "replay_ledger"
+      },
+      {
+        "committed_at": "2026-12-05 05:07:27.167000",
+        "snapshot_id": "6156107790753354222",
+        "table": "case_dispositions"
+      },
+      {
+        "committed_at": "2026-12-05 05:07:53.376000",
+        "snapshot_id": "3255590649176918291",
+        "table": "case_dispositions"
+      },
+      {
+        "committed_at": "2026-12-05 05:08:19.782000",
+        "snapshot_id": "3869217726038813886",
+        "table": "case_dispositions"
+      }
+    ],
+    "iceberg_snapshots_trino": [
+      {
+        "committed_at": "2026-12-05 06:07:25.934000+01:00",
+        "snapshot_id": "2613998872355126713"
+      },
+      {
+        "committed_at": "2026-12-05 06:07:52.161000+01:00",
+        "snapshot_id": "8032864147005318813"
+      },
+      {
+        "committed_at": "2026-12-05 06:08:18.536000+01:00",
+        "snapshot_id": "2595544401447228140"
+      }
+    ],
+    "trino_rows": 5
+  },
+  "phase": "out_of_order",
+  "run_id": "s54a1205050703",
+  "timings_s": {
+    "kafka_produce_consume": 7.088716,
+    "kafka_read": 6.11551519,
+    "persistent_write": 5.187194151,
+    "query_verification": 2.099930842,
+    "serving_write_and_read": 0.03655,
+    "spark_startup": 1.606386385,
+    "trino_query_verification": 0.156715,
+    "validation": 0.000906348
+  }
+}

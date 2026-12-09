@@ -1,0 +1,18 @@
+{
+  "scope": "local inspection only; these rendered files are NOT exported",
+  "files": [
+    {
+      "file": "storage/clickhouse/config.d/storage.xml",
+      "secret_keyword_matches": 6
+    },
+    {
+      "file": "serving/trino/etc/catalog/lakehouse.properties",
+      "secret_keyword_matches": 1
+    },
+    {
+      "file": "ops/opa/policies/trino.rego",
+      "secret_keyword_matches": 0
+    }
+  ],
+  "decision": "Rendered configs excluded from archive; only their SHA-256 hashes were recorded previously and are not referenced as packaged artifacts."
+}

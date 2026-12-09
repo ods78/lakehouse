@@ -1,0 +1,25 @@
+{
+  "duration_s": 7.223787,
+  "error": null,
+  "evidence": {
+    "consumed_count": 40,
+    "consumer_returncode": 0,
+    "note": "Console consumer output parsed from real Kafka; no local file was used as a substitute.",
+    "operation": "kafka-topics --create + console-producer + console-consumer --from-beginning",
+    "payloads_match": true,
+    "produced_count": 40,
+    "producer_returncode": 0,
+    "sample_consumed_payload": {
+      "amount_cents": 21300,
+      "case_id": "c000249",
+      "customer_id": 101,
+      "event_id": "e000249"
+    },
+    "service": "kafka",
+    "topic": "stage54a.s54a1202074809.events",
+    "topic_create_returncode": 0
+  },
+  "started_at": "2026-12-02T07:48:17.174101+00:00",
+  "status": "passed",
+  "test_id": "SM-01"
+}

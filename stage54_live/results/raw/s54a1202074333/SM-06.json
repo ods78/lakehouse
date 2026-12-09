@@ -1,0 +1,33 @@
+{
+  "duration_s": 0.061981,
+  "error": null,
+  "evidence": {
+    "database": "stage54a_s54a1202074333",
+    "inserted_rows": 8,
+    "operation": "CREATE DATABASE/TABLE + insert + independent SELECT + drop isolated DB",
+    "retrieved_rows": 8,
+    "rows_match": true,
+    "sample_retrieved": [
+      [
+        "e000010",
+        30,
+        66238
+      ],
+      [
+        "e000155",
+        32,
+        9881
+      ],
+      [
+        "e000550",
+        10,
+        7817
+      ]
+    ],
+    "service": "clickhouse",
+    "table": "stage54a_s54a1202074333.events"
+  },
+  "started_at": "2026-12-02T07:44:22.948216+00:00",
+  "status": "passed",
+  "test_id": "SM-06"
+}

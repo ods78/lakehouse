@@ -1,0 +1,137 @@
+{
+  "adapters": [
+    {
+      "operation": "isolated topic create + console producer + console consumer",
+      "service": "kafka",
+      "source": "adapters/kafka_adapter.py",
+      "test_id": "SM-01"
+    },
+    {
+      "operation": "isolated subject register + BACKWARD compatibility checks (compatible and incompatible)",
+      "service": "confluent_schema_registry",
+      "source": "adapters/registry_adapter.py",
+      "test_id": "SM-02"
+    },
+    {
+      "operation": "spark-submit reads real Kafka topic and applies reused contract validation",
+      "service": "spark",
+      "source": "adapters/spark_adapter.py + scripts/spark_job.py",
+      "test_id": "SM-03"
+    },
+    {
+      "operation": "Iceberg table commit and snapshot readback",
+      "service": "iceberg_rest_catalog",
+      "source": "adapters/spark_adapter.py",
+      "test_id": "SM-04"
+    },
+    {
+      "operation": "isolated bucket put/exists/get/compare/delete",
+      "service": "ceph_rgw_s3",
+      "source": "adapters/ceph_adapter.py",
+      "test_id": "SM-05"
+    },
+    {
+      "operation": "isolated database insert and independent SELECT",
+      "service": "clickhouse",
+      "source": "adapters/clickhouse_adapter.py",
+      "test_id": "SM-06"
+    },
+    {
+      "operation": "read-only SELECT of committed Iceberg table and snapshot metadata",
+      "service": "trino",
+      "source": "adapters/trino_adapter.py",
+      "test_id": "SM-07"
+    },
+    {
+      "operation": "read-only catalog discovery; external catalog query only where supported",
+      "service": "starrocks",
+      "source": "adapters/starrocks_adapter.py",
+      "test_id": "SM-08"
+    }
+  ],
+  "credential_handling": "Credentials are read from the repository .env at runtime and passed transiently to docker exec; no credential value is written to any artifact.",
+  "generated_at": "2026-12-02T07:51:06.253774+00:00",
+  "implementation": "stage54a-live-v1.0.0",
+  "isolation_policy": {
+    "ceph_bucket": "stage54a-<run_id> (removed after the run)",
+    "clickhouse_database": "stage54a_<run_id> (dropped after the run)",
+    "iceberg_namespace": "stage54a_<run_id> (table and namespace deleted after the run)",
+    "kafka_topics": "stage54a.<run_id>.events (deleted after the run)",
+    "production_modification": "none; no container restarted or reconfigured",
+    "schema_registry_subject": "stage54a.<run_id>.value (deleted after the run)",
+    "trino": "read-only SELECT only"
+  },
+  "phase": "Stage 5.4.A live integration smoke tests",
+  "reused_existing_components": [
+    "contract_stage53b/contract.py and contract_specification.json (validation logic inside Spark job)",
+    "contract_stage53b/workloads.py (supplied synthetic fixture loader)",
+    "contract_benchmark_kit/fixtures/oracle.jsonl (independent expected labels, never used for validation)",
+    "contract_stage53b/common.py (hashes, JSON writing, timestamps)"
+  ],
+  "run_id": "s54a1202074809",
+  "scope": "Real service adapters; isolated synthetic resources; no subsequent benchmark phase executed.",
+  "source_files": [
+    {
+      "path": "config.py",
+      "sha256": "bdb8a4ae86fd0eb5f3bb58a280d76c3311d50b2bfee30e19f7a730edb5ca05cc"
+    },
+    {
+      "path": "adapters/__init__.py",
+      "sha256": "43a11acb222c9202749009644ff1f3ebc181ac7e164e6375de074923d1a9b3b5"
+    },
+    {
+      "path": "adapters/ceph_adapter.py",
+      "sha256": "de6b013b789270f5d75f85a190ff7c73704d4423c4b54184d8017d31767c7f6a"
+    },
+    {
+      "path": "adapters/clickhouse_adapter.py",
+      "sha256": "36478be6578933022ff82f934c66635fa3e016f86a626994f21f875209fa4161"
+    },
+    {
+      "path": "adapters/kafka_adapter.py",
+      "sha256": "11734e5bfe990afa698b1591df0a7eb336037e3c443971499e2f63ff4a1a25f5"
+    },
+    {
+      "path": "adapters/registry_adapter.py",
+      "sha256": "e47b4bfc0adc755fed929a6b4e483415c3973dc051d761a53cba4a1eadc4e3e8"
+    },
+    {
+      "path": "adapters/spark_adapter.py",
+      "sha256": "f553846086c52bf65e589c0fd9c89295f8c9957969e1303b3d109ca1a069e04c"
+    },
+    {
+      "path": "adapters/starrocks_adapter.py",
+      "sha256": "0d8a5cdac5ff63b1afabfbb65e8c5b07042d0a9aa22cdc5feba847bda5fa0380"
+    },
+    {
+      "path": "adapters/trino_adapter.py",
+      "sha256": "7dd57e26cff715f8f46323959dbea5400e0f4fdad78dbfe55bffbebcf5a03136"
+    },
+    {
+      "path": "scripts/build_reports.py",
+      "sha256": "c1c19cfa4938d324530010fa2a77d53da02cc50bdbbc41e1caa4b25cc9926d57"
+    },
+    {
+      "path": "scripts/run_smoke.py",
+      "sha256": "f7846874eb75b032a74b8cf589d22e8f2dad6f6afa614a36238cfb76a08d3141"
+    },
+    {
+      "path": "scripts/spark_job.py",
+      "sha256": "7c88f1f13a9e20556de0561adebba452ee29dcfe47ca2553339be790c0013948"
+    },
+    {
+      "path": "tests/test_adapters.py",
+      "sha256": "5ff61f026e8a3c0dec68808bdd90d41a3249aa3cf9e02eaa395cc9ab897d6bb8"
+    }
+  ],
+  "statuses": {
+    "SM-01": "passed",
+    "SM-02": "passed",
+    "SM-03": "passed",
+    "SM-04": "passed",
+    "SM-05": "passed",
+    "SM-06": "passed",
+    "SM-07": "passed",
+    "SM-08": "unsupported"
+  }
+}

@@ -1,0 +1,379 @@
+{
+  "checks": {
+    "blocked": [],
+    "failed": [],
+    "passed": [
+      {
+        "expected_generation": "g2",
+        "expected_rows": 6,
+        "injected_failure": null,
+        "observed_generation": "g2",
+        "observed_rows": 6,
+        "recoveries": [],
+        "scenario": "REC-01",
+        "status": "PUBLISHED"
+      },
+      {
+        "expected_generation": "g1",
+        "expected_rows": 6,
+        "injected_failure": "before_iceberg",
+        "observed_generation": "g1",
+        "observed_rows": 6,
+        "recoveries": [],
+        "scenario": "REC-02",
+        "status": "BLOCKED"
+      },
+      {
+        "expected_generation": "g2",
+        "expected_rows": 6,
+        "injected_failure": "after_iceberg_before_serving",
+        "observed_generation": "g2",
+        "observed_rows": 6,
+        "recoveries": [
+          {
+            "action": "recovered",
+            "actions": [
+              "rewrote_complete_staging_generation",
+              "reconciled",
+              "released_visibility"
+            ],
+            "published_generation": "g2",
+            "states": [
+              "BLOCKED",
+              "PERSISTED",
+              "VALIDATED",
+              "PUBLISHED"
+            ]
+          },
+          {
+            "action": "no_op_already_published",
+            "published_generation": "g2",
+            "states": [
+              "VALIDATED",
+              "PERSISTED",
+              "BLOCKED",
+              "RECONCILED",
+              "PUBLISHED"
+            ]
+          }
+        ],
+        "scenario": "REC-03",
+        "status": "PUBLISHED"
+      },
+      {
+        "expected_generation": "g2",
+        "expected_rows": 6,
+        "injected_failure": "partial_serving",
+        "observed_generation": "g2",
+        "observed_rows": 6,
+        "recoveries": [
+          {
+            "action": "recovered",
+            "actions": [
+              "rewrote_complete_staging_generation",
+              "reconciled",
+              "released_visibility"
+            ],
+            "published_generation": "g2",
+            "states": [
+              "BLOCKED",
+              "STAGED",
+              "PERSISTED",
+              "VALIDATED",
+              "PUBLISHED"
+            ]
+          },
+          {
+            "action": "no_op_already_published",
+            "published_generation": "g2",
+            "states": [
+              "PUBLISHED",
+              "VALIDATED",
+              "PERSISTED",
+              "STAGED",
+              "BLOCKED",
+              "RECONCILED"
+            ]
+          }
+        ],
+        "scenario": "REC-04",
+        "status": "PUBLISHED"
+      },
+      {
+        "expected_generation": "g2",
+        "expected_rows": 6,
+        "injected_failure": "after_serving_before_visibility",
+        "observed_generation": "g2",
+        "observed_rows": 6,
+        "recoveries": [
+          {
+            "action": "recovered",
+            "actions": [
+              "reconciled",
+              "released_visibility"
+            ],
+            "published_generation": "g2",
+            "states": [
+              "BLOCKED",
+              "RECONCILED",
+              "STAGED",
+              "PERSISTED",
+              "VALIDATED",
+              "PUBLISHED"
+            ]
+          },
+          {
+            "action": "no_op_already_published",
+            "published_generation": "g2",
+            "states": [
+              "PUBLISHED",
+              "RECONCILED",
+              "VALIDATED",
+              "PERSISTED",
+              "STAGED",
+              "RECONCILED",
+              "BLOCKED"
+            ]
+          }
+        ],
+        "scenario": "REC-05",
+        "status": "PUBLISHED"
+      },
+      {
+        "expected_generation": "g1",
+        "expected_rows": 6,
+        "injected_failure": "obsolete_writer",
+        "observed_generation": "g1",
+        "observed_rows": 6,
+        "recoveries": [],
+        "scenario": "REC-06",
+        "status": "BLOCKED"
+      },
+      {
+        "expected_generation": "g2",
+        "expected_rows": 6,
+        "injected_failure": null,
+        "observed_generation": "g2",
+        "observed_rows": 6,
+        "recoveries": [],
+        "scenario": "REC-07",
+        "status": "PUBLISHED"
+      },
+      {
+        "expected": {
+          "accepted": [
+            "d3v0",
+            "d3v1"
+          ],
+          "blocked": false,
+          "final_values": {
+            "e930001": 100,
+            "e930002": 200
+          }
+        },
+        "observed": {
+          "accepted": [
+            "d3v0",
+            "d3v1"
+          ],
+          "blocked": false,
+          "final_values": {
+            "e930001": 100,
+            "e930002": 200
+          }
+        },
+        "scenario": "DSET_003-valid"
+      },
+      {
+        "expected": {
+          "accepted": [],
+          "blocked": true,
+          "final_values": {}
+        },
+        "observed": {
+          "accepted": [],
+          "blocked": true,
+          "final_values": {}
+        },
+        "scenario": "DSET_003-invalid"
+      },
+      {
+        "expected": {
+          "accepted": [
+            "d3c1",
+            "d3c2"
+          ],
+          "blocked": false,
+          "final_values": {
+            "e930005": 250,
+            "e930006": 200
+          }
+        },
+        "observed": {
+          "accepted": [
+            "d3c1",
+            "d3c2"
+          ],
+          "blocked": false,
+          "final_values": {
+            "e930005": 250,
+            "e930006": 200
+          }
+        },
+        "scenario": "DSET_003-corrected"
+      },
+      {
+        "expected": {
+          "accepted": [],
+          "blocked": true,
+          "final_values": {},
+          "note": "Whole batch must be blocked; no subset may be published."
+        },
+        "observed": {
+          "accepted": [],
+          "blocked": true,
+          "final_values": {}
+        },
+        "scenario": "DSET_003-unsafe_partial"
+      },
+      {
+        "expected": {
+          "decision": "remove",
+          "persistent_reconstructable": true,
+          "serving_after": 0
+        },
+        "observed": {
+          "conditions": {
+            "authoritative_version_consistent": true,
+            "decision_valid_at_removal": true,
+            "persistent_committed": true,
+            "retention_policy_permits": true,
+            "snapshot_files_recoverable": true
+          },
+          "decision": "remove",
+          "serving_after": 0
+        },
+        "scenario": "RET-01"
+      },
+      {
+        "expected": {
+          "decision": "defer",
+          "persistent_reconstructable": null,
+          "serving_after": 5
+        },
+        "observed": {
+          "conditions": {
+            "authoritative_version_consistent": true,
+            "decision_valid_at_removal": true,
+            "persistent_committed": false,
+            "retention_policy_permits": true,
+            "snapshot_files_recoverable": false
+          },
+          "decision": "defer",
+          "serving_after": 5
+        },
+        "scenario": "RET-02"
+      },
+      {
+        "expected": {
+          "decision": "defer",
+          "persistent_reconstructable": null,
+          "serving_after": 5
+        },
+        "observed": {
+          "conditions": {
+            "authoritative_version_consistent": true,
+            "decision_valid_at_removal": true,
+            "persistent_committed": true,
+            "retention_policy_permits": true,
+            "snapshot_files_recoverable": false
+          },
+          "decision": "defer",
+          "serving_after": 5
+        },
+        "scenario": "RET-03"
+      },
+      {
+        "expected": {
+          "decision": "defer",
+          "persistent_reconstructable": null,
+          "serving_after": 5
+        },
+        "observed": {
+          "conditions": {
+            "authoritative_version_consistent": true,
+            "decision_valid_at_removal": false,
+            "persistent_committed": true,
+            "retention_policy_permits": true,
+            "snapshot_files_recoverable": true
+          },
+          "decision": "defer",
+          "serving_after": 5
+        },
+        "scenario": "RET-04"
+      },
+      {
+        "expected": {
+          "decision": "defer",
+          "persistent_reconstructable": null,
+          "serving_after": 5
+        },
+        "observed": {
+          "conditions": {
+            "authoritative_version_consistent": false,
+            "decision_valid_at_removal": true,
+            "persistent_committed": true,
+            "retention_policy_permits": true,
+            "snapshot_files_recoverable": true
+          },
+          "decision": "defer",
+          "serving_after": 5
+        },
+        "scenario": "RET-05"
+      },
+      {
+        "expected": {
+          "decision": "remove",
+          "persistent_reconstructable": true,
+          "reconstructed_rows": 5,
+          "serving_after": 0
+        },
+        "observed": {
+          "conditions": {
+            "authoritative_version_consistent": true,
+            "decision_valid_at_removal": true,
+            "persistent_committed": true,
+            "retention_policy_permits": true,
+            "snapshot_files_recoverable": true
+          },
+          "decision": "remove",
+          "serving_after": 0
+        },
+        "scenario": "RET-06"
+      }
+    ],
+    "unexecuted": [
+      {
+        "reason": "stop condition",
+        "scenario": "large-scale performance suite"
+      },
+      {
+        "reason": "stop condition",
+        "scenario": "B1-B3 benchmark matrix"
+      },
+      {
+        "reason": "stop condition",
+        "scenario": "StarRocks interoperability extension"
+      }
+    ],
+    "unsupported": []
+  },
+  "generated_at": "2026-12-05T07:27:29.696419+00:00",
+  "summary": {
+    "blocked": 0,
+    "failed": 0,
+    "passed": 17,
+    "unexecuted": 3,
+    "unsupported": 0
+  }
+}

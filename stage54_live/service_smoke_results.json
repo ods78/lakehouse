@@ -1,0 +1,256 @@
+{
+  "blocked": 0,
+  "cleanup": {
+    "ceph_bucket": 0,
+    "iceberg_namespace_delete": 200,
+    "iceberg_table_delete": 200,
+    "kafka_topic": 0,
+    "spark_tmp_files": 0
+  },
+  "expected_valid_count": 8,
+  "failed": 0,
+  "generated_at": "2026-12-02T07:48:38.419680+00:00",
+  "implementation": "stage54a-live-v1.0.0",
+  "note": "All operations used real services; local files only staged inputs and captured observations.",
+  "passed": 7,
+  "raw_evidence_dir": "results/raw/s54a1202074809",
+  "run_id": "s54a1202074809",
+  "sample_case_count": 40,
+  "scope": "Stage 5.4.A live integration smoke tests; isolated synthetic resources only",
+  "summary": {
+    "SM-01": "passed",
+    "SM-02": "passed",
+    "SM-03": "passed",
+    "SM-04": "passed",
+    "SM-05": "passed",
+    "SM-06": "passed",
+    "SM-07": "passed",
+    "SM-08": "unsupported"
+  },
+  "tests": [
+    {
+      "duration_s": 7.223787,
+      "error": null,
+      "evidence": {
+        "consumed_count": 40,
+        "consumer_returncode": 0,
+        "note": "Console consumer output parsed from real Kafka; no local file was used as a substitute.",
+        "operation": "kafka-topics --create + console-producer + console-consumer --from-beginning",
+        "payloads_match": true,
+        "produced_count": 40,
+        "producer_returncode": 0,
+        "sample_consumed_payload": {
+          "amount_cents": 21300,
+          "case_id": "c000249",
+          "customer_id": 101,
+          "event_id": "e000249"
+        },
+        "service": "kafka",
+        "topic": "stage54a.s54a1202074809.events",
+        "topic_create_returncode": 0
+      },
+      "started_at": "2026-12-02T07:48:17.174101+00:00",
+      "status": "passed",
+      "test_id": "SM-01"
+    },
+    {
+      "duration_s": 0.075513,
+      "error": null,
+      "evidence": {
+        "cleanup_delete_status": 200,
+        "compatible_evolution_is_compatible": true,
+        "endpoint": "http://127.0.0.1:18081",
+        "global_compatibility": "BACKWARD",
+        "incompatible_evolution_is_compatible": false,
+        "note": "The deployed Confluent registry was used directly; no Apicurio component was introduced.",
+        "registered_schema_id": 1,
+        "registry": "confluent_schema_registry",
+        "subject": "stage54a.s54a1202074809.value"
+      },
+      "started_at": "2026-12-02T07:48:17.249673+00:00",
+      "status": "passed",
+      "test_id": "SM-02"
+    },
+    {
+      "duration_s": 17.972848,
+      "error": null,
+      "evidence": {
+        "expected_valid_rows": 8,
+        "kafka_topic": "stage54a.s54a1202074809.events",
+        "operation": "spark-submit reading real Kafka topic and applying reused contract validation",
+        "service": "spark",
+        "spark_returncode": 0,
+        "stdout_marker_present": true,
+        "validated_rows_written": 8,
+        "validation_logic_reused_from": "contract_stage53b/contract.py"
+      },
+      "started_at": "2026-12-02T07:48:35.576490+00:00",
+      "status": "passed",
+      "test_id": "SM-03"
+    },
+    {
+      "duration_s": 17.972881,
+      "error": null,
+      "evidence": {
+        "committed_rows": 8,
+        "namespace": "stage54a_s54a1202074809",
+        "sample_rows": [
+          [
+            "e000010",
+            30,
+            66238
+          ],
+          [
+            "e000155",
+            32,
+            9881
+          ],
+          [
+            "e000550",
+            10,
+            7817
+          ],
+          [
+            "e000660",
+            5,
+            80932
+          ],
+          [
+            "e000685",
+            59,
+            33467
+          ]
+        ],
+        "service": "iceberg_rest_catalog_via_spark",
+        "snapshot_count": 1,
+        "snapshots": [
+          [
+            2316939444948780692,
+            "2026-12-02 07:48:32.617000"
+          ]
+        ],
+        "table": "lakehouse.stage54a_s54a1202074809.events",
+        "verification": "SELECT count(*) and <table>.snapshots read back from the committed Iceberg table"
+      },
+      "started_at": "2026-12-02T07:48:35.576557+00:00",
+      "status": "passed",
+      "test_id": "SM-04"
+    },
+    {
+      "duration_s": 0.142075,
+      "error": null,
+      "evidence": {
+        "bucket": "stage54a-s54a1202074809",
+        "bytes_match": true,
+        "endpoint": "http://127.0.0.1:18800",
+        "key": "stage54a-s54a1202074809/smoke/event.json",
+        "note": "The bucket is isolated to this run; no production bucket was modified.",
+        "object_size_bytes": 113,
+        "operation": "put -> exists -> get -> compare -> delete",
+        "service": "ceph_rgw_s3"
+      },
+      "started_at": "2026-12-02T07:48:35.718616+00:00",
+      "status": "passed",
+      "test_id": "SM-05"
+    },
+    {
+      "duration_s": 0.052159,
+      "error": null,
+      "evidence": {
+        "database": "stage54a_s54a1202074809",
+        "inserted_rows": 8,
+        "operation": "CREATE DATABASE/TABLE + insert + independent SELECT + drop isolated DB",
+        "retrieved_rows": 8,
+        "rows_match": true,
+        "sample_retrieved": [
+          [
+            "e000010",
+            30,
+            66238
+          ],
+          [
+            "e000155",
+            32,
+            9881
+          ],
+          [
+            "e000550",
+            10,
+            7817
+          ]
+        ],
+        "service": "clickhouse",
+        "table": "stage54a_s54a1202074809.events"
+      },
+      "started_at": "2026-12-02T07:48:35.770826+00:00",
+      "status": "passed",
+      "test_id": "SM-06"
+    },
+    {
+      "duration_s": 0.256853,
+      "error": null,
+      "evidence": {
+        "catalog": "lakehouse",
+        "expected_count": 8,
+        "operation": "SELECT count/rows/snapshots through the Iceberg REST catalog",
+        "retrieved_count": 8,
+        "sample_rows": [
+          [
+            "e000010",
+            30,
+            66238
+          ],
+          [
+            "e000155",
+            32,
+            9881
+          ],
+          [
+            "e000550",
+            10,
+            7817
+          ],
+          [
+            "e000660",
+            5,
+            80932
+          ],
+          [
+            "e000685",
+            59,
+            33467
+          ]
+        ],
+        "service": "trino",
+        "snapshot_count_visible_in_trino": 1,
+        "table": "lakehouse.stage54a_s54a1202074809.events",
+        "trino_user": "lakehouse-dq"
+      },
+      "started_at": "2026-12-02T07:48:36.027918+00:00",
+      "status": "passed",
+      "test_id": "SM-07"
+    },
+    {
+      "duration_s": 0.141361,
+      "error": null,
+      "evidence": {
+        "action_taken": "No catalog was created; production FE configuration was not modified.",
+        "catalogs_observed": [
+          {
+            "catalog": "default_catalog",
+            "type": "Internal"
+          }
+        ],
+        "iceberg_catalogs": [],
+        "operation": "read-only SHOW CATALOGS; external Iceberg catalog access attempted only if registered",
+        "reason": "No Iceberg external catalog is registered in the deployed StarRocks FE.",
+        "service": "starrocks"
+      },
+      "started_at": "2026-12-02T07:48:36.169273+00:00",
+      "status": "unsupported",
+      "test_id": "SM-08"
+    }
+  ],
+  "total_duration_s": 28.469397,
+  "unsupported": 1
+}

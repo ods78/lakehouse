@@ -1,0 +1,19 @@
+{
+  "generated_at": "2026-12-07T17:16:29+00:00",
+  "run_id": "s55t1",
+  "notes": [
+    "Warm-up traffic (5 s before each measured window) is not part of any reported metric.",
+    "In-flight requests were allowed to finish after the 60 s window; actual elapsed time therefore slightly exceeds 60 s for some runs.",
+    "No host cache was cleared and no TTL or retention setting was changed.",
+    "Microbenchmarks were executed once for this run id before the pilot and reused; pilot runs are independent 60 s runs.",
+    "Part 0 was executed as a separate mandatory step before the benchmark pilot.",
+    "37 pilot cells were re-executed because their first raw file was stale or incomplete; only the re-executed 60 s observations are retained.",
+    "Reasons: the resource sampler was corrected to integrate CPU over actual sample timestamps and to report network/block counters as per-run deltas; runs produced before that correction were replaced with identical seeded workloads."
+  ],
+  "observed": {
+    "runs": 90,
+    "min_actual_elapsed_s": 60.0,
+    "max_actual_elapsed_s": 79.651174,
+    "runs_with_failed_requests": 0
+  }
+}

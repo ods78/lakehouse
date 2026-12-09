@@ -1,0 +1,89 @@
+{
+  "all_checks_pass": true,
+  "checks": {
+    "all_cases_accounted": true,
+    "ceph_metadata_objects_verified": true,
+    "dispositions_match_independent_oracle": true,
+    "final_values_and_multiplicities_match": true,
+    "iceberg_clickhouse_trino_outputs_identical": true,
+    "kafka_partition_offset_captured": true,
+    "snapshots_recorded_in_spark_and_trino": true
+  },
+  "configuration": "Q0",
+  "expected": {
+    "final_values": {},
+    "multiplicity": {},
+    "state_expectations": {
+      "i00": "rejected",
+      "i01": "rejected",
+      "i02": "rejected",
+      "i03": "rejected",
+      "i04": "rejected",
+      "igrpA": "rejected",
+      "igrpB": "rejected",
+      "igrpC": "rejected",
+      "inegA": "rejected",
+      "inegB": "rejected"
+    }
+  },
+  "group": "integrity",
+  "observed": {
+    "actual_multiplicity": {},
+    "actual_values": {},
+    "clickhouse_rows": 0,
+    "dispositions": {
+      "i00": "rejected",
+      "i01": "rejected",
+      "i02": "rejected",
+      "i03": "rejected",
+      "i04": "rejected",
+      "igrpA": "rejected",
+      "igrpB": "rejected",
+      "igrpC": "rejected",
+      "inegA": "rejected",
+      "inegB": "rejected"
+    },
+    "iceberg_rows": 0,
+    "iceberg_snapshots_spark": [
+      {
+        "committed_at": "2026-12-05 05:06:28.714000",
+        "snapshot_id": "5755872164326678994",
+        "table": "events"
+      },
+      {
+        "committed_at": "2026-12-05 05:06:29.576000",
+        "snapshot_id": "2098013328232868169",
+        "table": "quarantine"
+      },
+      {
+        "committed_at": "2026-12-05 05:06:29.899000",
+        "snapshot_id": "2103108474619214907",
+        "table": "replay_ledger"
+      },
+      {
+        "committed_at": "2026-12-05 05:06:30.237000",
+        "snapshot_id": "1468955006065545773",
+        "table": "case_dispositions"
+      }
+    ],
+    "iceberg_snapshots_trino": [
+      {
+        "committed_at": "2026-12-05 06:06:28.714000+01:00",
+        "snapshot_id": "5755872164326678994"
+      }
+    ],
+    "trino_rows": 0
+  },
+  "phase": "main",
+  "run_id": "s54a1205050607",
+  "timings_s": {
+    "kafka_produce_consume": 7.117666,
+    "kafka_read": 5.86470334,
+    "persistent_write": 4.89835959,
+    "query_verification": 1.376520286,
+    "serving_write_and_read": 0.044151,
+    "spark_startup": 1.543593231,
+    "trino_query_verification": 0.140513,
+    "validation": 0.000573485
+  }
+}

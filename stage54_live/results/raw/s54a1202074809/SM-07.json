@@ -1,0 +1,44 @@
+{
+  "duration_s": 0.256853,
+  "error": null,
+  "evidence": {
+    "catalog": "lakehouse",
+    "expected_count": 8,
+    "operation": "SELECT count/rows/snapshots through the Iceberg REST catalog",
+    "retrieved_count": 8,
+    "sample_rows": [
+      [
+        "e000010",
+        30,
+        66238
+      ],
+      [
+        "e000155",
+        32,
+        9881
+      ],
+      [
+        "e000550",
+        10,
+        7817
+      ],
+      [
+        "e000660",
+        5,
+        80932
+      ],
+      [
+        "e000685",
+        59,
+        33467
+      ]
+    ],
+    "service": "trino",
+    "snapshot_count_visible_in_trino": 1,
+    "table": "lakehouse.stage54a_s54a1202074809.events",
+    "trino_user": "lakehouse-dq"
+  },
+  "started_at": "2026-12-02T07:48:36.027918+00:00",
+  "status": "passed",
+  "test_id": "SM-07"
+}

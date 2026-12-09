@@ -1,0 +1,83 @@
+{
+  "configurations_recorded_per_run": true,
+  "deviations_from_actual_deployment": [
+    "Workloads use the supplied synthetic event fixture (event_id, customer_id, amount_cents) instead of production dbo.customers CDC fields.",
+    "Kafka, Spark, Iceberg and ClickHouse are represented by isolated durable local files; no live service was contacted or modified.",
+    "Confluent Schema Registry is not engaged by A0, matching the deployed CDC path (JsonConverter bypasses it).",
+    "Post-write quality checking mirrors the deployed Great Expectations gate but uses the synthetic fields.",
+    "Existing Silver dedup key is customer_id; A1 contract dedup key is event_id. This is an architectural difference and a confound for publication-rate comparisons; detection metrics are unaffected."
+  ],
+  "implementation": "A0",
+  "implementation_version": "stage53b-impl-v1.0.0",
+  "mechanisms_explicitly_absent": [
+    "versioned_contract",
+    "runtime_structural_validation",
+    "semantic_validation",
+    "dataset_level_integrity",
+    "pre_publication_boundary",
+    "quarantine_routing",
+    "corrected_event_replay",
+    "idempotent_publication",
+    "explicit_visibility_control",
+    "cross_tier_reconciliation"
+  ],
+  "mechanisms_reproduced": [
+    "kafka_connect_json_serialization_with_schemas_enable",
+    "permissive_spark_style_parsing_missing_fields_to_null",
+    "existing_silver_dedup_latest_row_per_customer_id_by_source_offset",
+    "post_write_quality_check_observes_findings_without_retraction",
+    "analytical_publication_derived_from_silver"
+  ],
+  "role": "Preserved existing architecture baseline, reimplemented in an isolated namespace.",
+  "source_files": [
+    {
+      "path": "build_reports.py",
+      "sha256": "ef4de579f72d4c7afb6c6f8ef35bf55af33a8ec84aa40e1ba77d75855ff9226e"
+    },
+    {
+      "path": "common.py",
+      "sha256": "b138513082d6abbb4d0cc74eef141315172670f228fc6dcd75ac31e2772a9ebf"
+    },
+    {
+      "path": "contract.py",
+      "sha256": "d5e94f4d7ca826f4f9c3860ce22d4302105637ac4d1b67ab68c1cb84fa771716"
+    },
+    {
+      "path": "impl_a0.py",
+      "sha256": "8062e2604512e8495dcb0ad696885d03f0f4425fd137b2b7e7b5efe1ce720717"
+    },
+    {
+      "path": "impl_a1.py",
+      "sha256": "550c49261272ec1c81edd173071e79986135dbc68a9432ca9c886323b312a1c5"
+    },
+    {
+      "path": "oracle_build.py",
+      "sha256": "41cce7326f10cd5ab7042a7414de58c65b10c88c27e90bec83b3ca012f1de29e"
+    },
+    {
+      "path": "runner.py",
+      "sha256": "2ecf5b5ebd89e76f193f1a562dd1b6fe26786aabaf00dfbf6a05af04d30757a3"
+    },
+    {
+      "path": "store.py",
+      "sha256": "688a5e02db879b739cad990f137493a18b746b28c107ac6dc395d69d0c028ee3"
+    },
+    {
+      "path": "test_experiment.py",
+      "sha256": "4154b8f3482fb0f64fb9a7cf02187da5010c2ba8b63f3f085334cbfcefbb7fc6"
+    },
+    {
+      "path": "wire.py",
+      "sha256": "7b982921af2b37f90c5b03d81fe3ac91a171dcf0c1bd88bef6db01be58eed623"
+    },
+    {
+      "path": "workloads.py",
+      "sha256": "1cea73ea6efd52f9344b0a0f3d52bb8f80c1ffbba683f553438afaa11f53b597"
+    },
+    {
+      "path": "write_docs.py",
+      "sha256": "7e186a7cd91ee5f0fbf24d08e81f324f50fba776be0844479b125f696b1cda94"
+    }
+  ],
+  "warning": "A0 results must not be interpreted as contract validation results."
+}

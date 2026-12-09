@@ -1,0 +1,1590 @@
+{
+  "failed": 0,
+  "generated_at": "2026-12-05T05:08:51.690872+00:00",
+  "passed": 9,
+  "phase": "stage54b",
+  "runs": [
+    {
+      "cleanup": {
+        "ceph_bucket": 0,
+        "iceberg_namespace": 400,
+        "iceberg_table": 200,
+        "kafka_topic": 0,
+        "spark_tmp": 0
+      },
+      "configuration": "C0",
+      "group": "diagnostic",
+      "outcomes": [
+        {
+          "all_checks_pass": true,
+          "checks": {
+            "all_cases_accounted": true,
+            "ceph_metadata_objects_verified": true,
+            "dispositions_match_independent_oracle": true,
+            "final_values_and_multiplicities_match": true,
+            "iceberg_clickhouse_trino_outputs_identical": true,
+            "kafka_partition_offset_captured": true,
+            "snapshots_recorded_in_spark_and_trino": true
+          },
+          "configuration": "C0",
+          "expected": {
+            "final_values": {
+              "e000001": 100,
+              "e000002": 101,
+              "e000003": 102,
+              "e000004": 103,
+              "e000005": 104,
+              "e000006": 105,
+              "e000007": 106,
+              "e000008": 107,
+              "e000009": 108,
+              "e000010": 109,
+              "e000011": 110,
+              "e000012": 0,
+              "e000013": 0,
+              "e000014": 0,
+              "e000015": 0,
+              "e000016": 0,
+              "e000017": 0,
+              "e000018": 0,
+              "e000019": 0,
+              "e000020": 0,
+              "e000021": 0,
+              "e000022": 0,
+              "e000023": 0,
+              "e000024": -1,
+              "e000025": -1,
+              "e000026": -1,
+              "e000027": -1,
+              "e000028": -1,
+              "e000029": -1,
+              "e000030": 100,
+              "e000031": 100,
+              "e000032": 100,
+              "e000033": 100,
+              "e000034": 100,
+              "e000035": 100,
+              "e900101": 150,
+              "e900102": 10,
+              "e900103": 20,
+              "e900104": 300
+            },
+            "multiplicity": {
+              "e900101": 2
+            },
+            "state_expectations": {
+              "d000": "accepted",
+              "d001": "accepted",
+              "d002": "accepted",
+              "d003": "accepted",
+              "d004": "accepted",
+              "d005": "accepted",
+              "d006": "accepted",
+              "d007": "accepted",
+              "d008": "accepted",
+              "d009": "accepted",
+              "d010": "accepted",
+              "ddupA": "accepted",
+              "ddupB": "accepted",
+              "dgrpA": "accepted",
+              "dgrpB": "accepted",
+              "dgrpC": "accepted",
+              "dm00": "accepted",
+              "dm01": "accepted",
+              "dm02": "accepted",
+              "dm03": "accepted",
+              "dm04": "accepted",
+              "dm05": "accepted",
+              "dn00": "accepted",
+              "dn01": "accepted",
+              "dn02": "accepted",
+              "dn03": "accepted",
+              "dn04": "accepted",
+              "dn05": "accepted",
+              "du00": "accepted",
+              "du01": "accepted",
+              "du02": "accepted",
+              "du03": "accepted",
+              "du04": "accepted",
+              "du05": "accepted",
+              "dw00": "accepted",
+              "dw01": "accepted",
+              "dw02": "accepted",
+              "dw03": "accepted",
+              "dw04": "accepted",
+              "dw05": "accepted"
+            }
+          },
+          "group": "diagnostic",
+          "observed": {
+            "actual_multiplicity": {
+              "e000001": 1,
+              "e000002": 1,
+              "e000003": 1,
+              "e000004": 1,
+              "e000005": 1,
+              "e000006": 1,
+              "e000007": 1,
+              "e000008": 1,
+              "e000009": 1,
+              "e000010": 1,
+              "e000011": 1,
+              "e000012": 1,
+              "e000013": 1,
+              "e000014": 1,
+              "e000015": 1,
+              "e000016": 1,
+              "e000017": 1,
+              "e000018": 1,
+              "e000019": 1,
+              "e000020": 1,
+              "e000021": 1,
+              "e000022": 1,
+              "e000023": 1,
+              "e000024": 1,
+              "e000025": 1,
+              "e000026": 1,
+              "e000027": 1,
+              "e000028": 1,
+              "e000029": 1,
+              "e000030": 1,
+              "e000031": 1,
+              "e000032": 1,
+              "e000033": 1,
+              "e000034": 1,
+              "e000035": 1,
+              "e900101": 2,
+              "e900102": 1,
+              "e900103": 1,
+              "e900104": 1
+            },
+            "actual_values": {
+              "e000001": 100,
+              "e000002": 101,
+              "e000003": 102,
+              "e000004": 103,
+              "e000005": 104,
+              "e000006": 105,
+              "e000007": 106,
+              "e000008": 107,
+              "e000009": 108,
+              "e000010": 109,
+              "e000011": 110,
+              "e000012": 0,
+              "e000013": 0,
+              "e000014": 0,
+              "e000015": 0,
+              "e000016": 0,
+              "e000017": 0,
+              "e000018": 0,
+              "e000019": 0,
+              "e000020": 0,
+              "e000021": 0,
+              "e000022": 0,
+              "e000023": 0,
+              "e000024": -1,
+              "e000025": -1,
+              "e000026": -1,
+              "e000027": -1,
+              "e000028": -1,
+              "e000029": -1,
+              "e000030": 100,
+              "e000031": 100,
+              "e000032": 100,
+              "e000033": 100,
+              "e000034": 100,
+              "e000035": 100,
+              "e900101": 150,
+              "e900102": 10,
+              "e900103": 20,
+              "e900104": 300
+            },
+            "clickhouse_rows": 40,
+            "dispositions": {
+              "d000": "accepted",
+              "d001": "accepted",
+              "d002": "accepted",
+              "d003": "accepted",
+              "d004": "accepted",
+              "d005": "accepted",
+              "d006": "accepted",
+              "d007": "accepted",
+              "d008": "accepted",
+              "d009": "accepted",
+              "d010": "accepted",
+              "ddupA": "accepted",
+              "ddupB": "accepted",
+              "dgrpA": "accepted",
+              "dgrpB": "accepted",
+              "dgrpC": "accepted",
+              "dm00": "accepted",
+              "dm01": "accepted",
+              "dm02": "accepted",
+              "dm03": "accepted",
+              "dm04": "accepted",
+              "dm05": "accepted",
+              "dn00": "accepted",
+              "dn01": "accepted",
+              "dn02": "accepted",
+              "dn03": "accepted",
+              "dn04": "accepted",
+              "dn05": "accepted",
+              "du00": "accepted",
+              "du01": "accepted",
+              "du02": "accepted",
+              "du03": "accepted",
+              "du04": "accepted",
+              "du05": "accepted",
+              "dw00": "accepted",
+              "dw01": "accepted",
+              "dw02": "accepted",
+              "dw03": "accepted",
+              "dw04": "accepted",
+              "dw05": "accepted"
+            },
+            "iceberg_rows": 40,
+            "iceberg_snapshots_spark": [
+              {
+                "committed_at": "2026-12-05 05:05:02.564000",
+                "snapshot_id": "6288068688089926652",
+                "table": "events"
+              },
+              {
+                "committed_at": "2026-12-05 05:05:02.997000",
+                "snapshot_id": "8881948872812069430",
+                "table": "quarantine"
+              },
+              {
+                "committed_at": "2026-12-05 05:05:03.357000",
+                "snapshot_id": "666376169773576819",
+                "table": "replay_ledger"
+              },
+              {
+                "committed_at": "2026-12-05 05:05:03.732000",
+                "snapshot_id": "1166737493121484968",
+                "table": "case_dispositions"
+              }
+            ],
+            "iceberg_snapshots_trino": [
+              {
+                "committed_at": "2026-12-05 06:05:02.564000+01:00",
+                "snapshot_id": "6288068688089926652"
+              }
+            ],
+            "trino_rows": 40
+          },
+          "phase": "main",
+          "run_id": "s54a1205050440",
+          "timings_s": {
+            "kafka_produce_consume": 7.062098,
+            "kafka_read": 6.122253304,
+            "persistent_write": 5.277642315,
+            "query_verification": 2.163858635,
+            "serving_write_and_read": 0.066147,
+            "spark_startup": 1.59023679,
+            "trino_query_verification": 0.148685,
+            "validation": 0.000432521
+          }
+        }
+      ],
+      "raw_dir": "results/raw/s54a1205050440",
+      "run_id": "s54a1205050440"
+    },
+    {
+      "cleanup": {
+        "ceph_bucket": 0,
+        "iceberg_namespace": 400,
+        "iceberg_table": 200,
+        "kafka_topic": 0,
+        "spark_tmp": 0
+      },
+      "configuration": "C1",
+      "group": "diagnostic",
+      "outcomes": [
+        {
+          "all_checks_pass": true,
+          "checks": {
+            "all_cases_accounted": true,
+            "ceph_metadata_objects_verified": true,
+            "dispositions_match_independent_oracle": true,
+            "final_values_and_multiplicities_match": true,
+            "iceberg_clickhouse_trino_outputs_identical": true,
+            "kafka_partition_offset_captured": true,
+            "snapshots_recorded_in_spark_and_trino": true
+          },
+          "configuration": "C1",
+          "expected": {
+            "final_values": {
+              "e000001": 100,
+              "e000002": 101,
+              "e000003": 102,
+              "e000004": 103,
+              "e000005": 104,
+              "e000006": 105,
+              "e000007": 106,
+              "e000008": 107,
+              "e000009": 108,
+              "e000010": 109,
+              "e000011": 110,
+              "e000024": -1,
+              "e000025": -1,
+              "e000026": -1,
+              "e000027": -1,
+              "e000028": -1,
+              "e000029": -1,
+              "e000030": 100,
+              "e000031": 100,
+              "e000032": 100,
+              "e000033": 100,
+              "e000034": 100,
+              "e000035": 100,
+              "e900101": 150,
+              "e900102": 10,
+              "e900103": 20,
+              "e900104": 300
+            },
+            "multiplicity": {},
+            "state_expectations": {
+              "d000": "accepted",
+              "d001": "accepted",
+              "d002": "accepted",
+              "d003": "accepted",
+              "d004": "accepted",
+              "d005": "accepted",
+              "d006": "accepted",
+              "d007": "accepted",
+              "d008": "accepted",
+              "d009": "accepted",
+              "d010": "accepted",
+              "ddupA": "superseded",
+              "ddupB": "accepted",
+              "dgrpA": "accepted",
+              "dgrpB": "accepted",
+              "dgrpC": "accepted",
+              "dm00": "quarantined",
+              "dm01": "quarantined",
+              "dm02": "quarantined",
+              "dm03": "quarantined",
+              "dm04": "quarantined",
+              "dm05": "quarantined",
+              "dn00": "accepted",
+              "dn01": "accepted",
+              "dn02": "accepted",
+              "dn03": "accepted",
+              "dn04": "accepted",
+              "dn05": "accepted",
+              "du00": "accepted",
+              "du01": "accepted",
+              "du02": "accepted",
+              "du03": "accepted",
+              "du04": "accepted",
+              "du05": "accepted",
+              "dw00": "quarantined",
+              "dw01": "quarantined",
+              "dw02": "quarantined",
+              "dw03": "quarantined",
+              "dw04": "quarantined",
+              "dw05": "quarantined"
+            }
+          },
+          "group": "diagnostic",
+          "observed": {
+            "actual_multiplicity": {
+              "e000001": 1,
+              "e000002": 1,
+              "e000003": 1,
+              "e000004": 1,
+              "e000005": 1,
+              "e000006": 1,
+              "e000007": 1,
+              "e000008": 1,
+              "e000009": 1,
+              "e000010": 1,
+              "e000011": 1,
+              "e000024": 1,
+              "e000025": 1,
+              "e000026": 1,
+              "e000027": 1,
+              "e000028": 1,
+              "e000029": 1,
+              "e000030": 1,
+              "e000031": 1,
+              "e000032": 1,
+              "e000033": 1,
+              "e000034": 1,
+              "e000035": 1,
+              "e900101": 1,
+              "e900102": 1,
+              "e900103": 1,
+              "e900104": 1
+            },
+            "actual_values": {
+              "e000001": 100,
+              "e000002": 101,
+              "e000003": 102,
+              "e000004": 103,
+              "e000005": 104,
+              "e000006": 105,
+              "e000007": 106,
+              "e000008": 107,
+              "e000009": 108,
+              "e000010": 109,
+              "e000011": 110,
+              "e000024": -1,
+              "e000025": -1,
+              "e000026": -1,
+              "e000027": -1,
+              "e000028": -1,
+              "e000029": -1,
+              "e000030": 100,
+              "e000031": 100,
+              "e000032": 100,
+              "e000033": 100,
+              "e000034": 100,
+              "e000035": 100,
+              "e900101": 150,
+              "e900102": 10,
+              "e900103": 20,
+              "e900104": 300
+            },
+            "clickhouse_rows": 27,
+            "dispositions": {
+              "d000": "accepted",
+              "d001": "accepted",
+              "d002": "accepted",
+              "d003": "accepted",
+              "d004": "accepted",
+              "d005": "accepted",
+              "d006": "accepted",
+              "d007": "accepted",
+              "d008": "accepted",
+              "d009": "accepted",
+              "d010": "accepted",
+              "ddupA": "superseded",
+              "ddupB": "accepted",
+              "dgrpA": "accepted",
+              "dgrpB": "accepted",
+              "dgrpC": "accepted",
+              "dm00": "quarantined",
+              "dm01": "quarantined",
+              "dm02": "quarantined",
+              "dm03": "quarantined",
+              "dm04": "quarantined",
+              "dm05": "quarantined",
+              "dn00": "accepted",
+              "dn01": "accepted",
+              "dn02": "accepted",
+              "dn03": "accepted",
+              "dn04": "accepted",
+              "dn05": "accepted",
+              "du00": "accepted",
+              "du01": "accepted",
+              "du02": "accepted",
+              "du03": "accepted",
+              "du04": "accepted",
+              "du05": "accepted",
+              "dw00": "quarantined",
+              "dw01": "quarantined",
+              "dw02": "quarantined",
+              "dw03": "quarantined",
+              "dw04": "quarantined",
+              "dw05": "quarantined"
+            },
+            "iceberg_rows": 27,
+            "iceberg_snapshots_spark": [
+              {
+                "committed_at": "2026-12-05 05:05:31.526000",
+                "snapshot_id": "741377617681224758",
+                "table": "events"
+              },
+              {
+                "committed_at": "2026-12-05 05:05:32.032000",
+                "snapshot_id": "2600313308158239256",
+                "table": "quarantine"
+              },
+              {
+                "committed_at": "2026-12-05 05:05:32.392000",
+                "snapshot_id": "2160058698925451047",
+                "table": "replay_ledger"
+              },
+              {
+                "committed_at": "2026-12-05 05:05:32.783000",
+                "snapshot_id": "2761754562222876583",
+                "table": "case_dispositions"
+              }
+            ],
+            "iceberg_snapshots_trino": [
+              {
+                "committed_at": "2026-12-05 06:05:31.526000+01:00",
+                "snapshot_id": "741377617681224758"
+              }
+            ],
+            "trino_rows": 27
+          },
+          "phase": "main",
+          "run_id": "s54a1205050509",
+          "timings_s": {
+            "kafka_produce_consume": 6.997936,
+            "kafka_read": 6.087067646,
+            "persistent_write": 5.145092814,
+            "query_verification": 2.11177547,
+            "serving_write_and_read": 0.041746,
+            "spark_startup": 1.644906084,
+            "trino_query_verification": 0.168719,
+            "validation": 0.001838274
+          }
+        }
+      ],
+      "raw_dir": "results/raw/s54a1205050509",
+      "run_id": "s54a1205050509"
+    },
+    {
+      "cleanup": {
+        "ceph_bucket": 0,
+        "iceberg_namespace": 400,
+        "iceberg_table": 200,
+        "kafka_topic": 0,
+        "spark_tmp": 0
+      },
+      "configuration": "C2",
+      "group": "diagnostic",
+      "outcomes": [
+        {
+          "all_checks_pass": true,
+          "checks": {
+            "all_cases_accounted": true,
+            "ceph_metadata_objects_verified": true,
+            "dispositions_match_independent_oracle": true,
+            "final_values_and_multiplicities_match": true,
+            "iceberg_clickhouse_trino_outputs_identical": true,
+            "kafka_partition_offset_captured": true,
+            "snapshots_recorded_in_spark_and_trino": true
+          },
+          "configuration": "C2",
+          "expected": {
+            "final_values": {
+              "e000001": 100,
+              "e000002": 101,
+              "e000003": 102,
+              "e000004": 103,
+              "e000005": 104,
+              "e000006": 105,
+              "e000007": 106,
+              "e000008": 107,
+              "e000009": 108,
+              "e000010": 109,
+              "e000011": 110,
+              "e900101": 150,
+              "e900104": 300
+            },
+            "multiplicity": {},
+            "state_expectations": {
+              "d000": "accepted",
+              "d001": "accepted",
+              "d002": "accepted",
+              "d003": "accepted",
+              "d004": "accepted",
+              "d005": "accepted",
+              "d006": "accepted",
+              "d007": "accepted",
+              "d008": "accepted",
+              "d009": "accepted",
+              "d010": "accepted",
+              "ddupA": "quarantined",
+              "ddupB": "accepted",
+              "dgrpA": "quarantined",
+              "dgrpB": "quarantined",
+              "dgrpC": "accepted",
+              "dm00": "quarantined",
+              "dm01": "quarantined",
+              "dm02": "quarantined",
+              "dm03": "quarantined",
+              "dm04": "quarantined",
+              "dm05": "quarantined",
+              "dn00": "quarantined",
+              "dn01": "quarantined",
+              "dn02": "quarantined",
+              "dn03": "quarantined",
+              "dn04": "quarantined",
+              "dn05": "quarantined",
+              "du00": "quarantined",
+              "du01": "quarantined",
+              "du02": "quarantined",
+              "du03": "quarantined",
+              "du04": "quarantined",
+              "du05": "quarantined",
+              "dw00": "quarantined",
+              "dw01": "quarantined",
+              "dw02": "quarantined",
+              "dw03": "quarantined",
+              "dw04": "quarantined",
+              "dw05": "quarantined"
+            }
+          },
+          "group": "diagnostic",
+          "observed": {
+            "actual_multiplicity": {
+              "e000001": 1,
+              "e000002": 1,
+              "e000003": 1,
+              "e000004": 1,
+              "e000005": 1,
+              "e000006": 1,
+              "e000007": 1,
+              "e000008": 1,
+              "e000009": 1,
+              "e000010": 1,
+              "e000011": 1,
+              "e900101": 1,
+              "e900104": 1
+            },
+            "actual_values": {
+              "e000001": 100,
+              "e000002": 101,
+              "e000003": 102,
+              "e000004": 103,
+              "e000005": 104,
+              "e000006": 105,
+              "e000007": 106,
+              "e000008": 107,
+              "e000009": 108,
+              "e000010": 109,
+              "e000011": 110,
+              "e900101": 150,
+              "e900104": 300
+            },
+            "clickhouse_rows": 13,
+            "dispositions": {
+              "d000": "accepted",
+              "d001": "accepted",
+              "d002": "accepted",
+              "d003": "accepted",
+              "d004": "accepted",
+              "d005": "accepted",
+              "d006": "accepted",
+              "d007": "accepted",
+              "d008": "accepted",
+              "d009": "accepted",
+              "d010": "accepted",
+              "ddupA": "quarantined",
+              "ddupB": "accepted",
+              "dgrpA": "quarantined",
+              "dgrpB": "quarantined",
+              "dgrpC": "accepted",
+              "dm00": "quarantined",
+              "dm01": "quarantined",
+              "dm02": "quarantined",
+              "dm03": "quarantined",
+              "dm04": "quarantined",
+              "dm05": "quarantined",
+              "dn00": "quarantined",
+              "dn01": "quarantined",
+              "dn02": "quarantined",
+              "dn03": "quarantined",
+              "dn04": "quarantined",
+              "dn05": "quarantined",
+              "du00": "quarantined",
+              "du01": "quarantined",
+              "du02": "quarantined",
+              "du03": "quarantined",
+              "du04": "quarantined",
+              "du05": "quarantined",
+              "dw00": "quarantined",
+              "dw01": "quarantined",
+              "dw02": "quarantined",
+              "dw03": "quarantined",
+              "dw04": "quarantined",
+              "dw05": "quarantined"
+            },
+            "iceberg_rows": 13,
+            "iceberg_snapshots_spark": [
+              {
+                "committed_at": "2026-12-05 05:06:00.736000",
+                "snapshot_id": "6165580080664061615",
+                "table": "events"
+              },
+              {
+                "committed_at": "2026-12-05 05:06:01.220000",
+                "snapshot_id": "5403677041567389015",
+                "table": "quarantine"
+              },
+              {
+                "committed_at": "2026-12-05 05:06:01.558000",
+                "snapshot_id": "6485416664039280322",
+                "table": "replay_ledger"
+              },
+              {
+                "committed_at": "2026-12-05 05:06:01.934000",
+                "snapshot_id": "7870126767079390021",
+                "table": "case_dispositions"
+              }
+            ],
+            "iceberg_snapshots_trino": [
+              {
+                "committed_at": "2026-12-05 06:06:00.736000+01:00",
+                "snapshot_id": "6165580080664061615"
+              }
+            ],
+            "trino_rows": 13
+          },
+          "phase": "main",
+          "run_id": "s54a1205050538",
+          "timings_s": {
+            "kafka_produce_consume": 7.085325,
+            "kafka_read": 6.170657958,
+            "persistent_write": 5.290322867,
+            "query_verification": 2.096317499,
+            "serving_write_and_read": 0.049778,
+            "spark_startup": 1.650560056,
+            "trino_query_verification": 0.145079,
+            "validation": 0.000776103
+          }
+        }
+      ],
+      "raw_dir": "results/raw/s54a1205050538",
+      "run_id": "s54a1205050538"
+    },
+    {
+      "cleanup": {
+        "ceph_bucket": 0,
+        "iceberg_namespace": 400,
+        "iceberg_table": 200,
+        "kafka_topic": 0,
+        "spark_tmp": 0
+      },
+      "configuration": "Q0",
+      "group": "integrity",
+      "outcomes": [
+        {
+          "all_checks_pass": true,
+          "checks": {
+            "all_cases_accounted": true,
+            "ceph_metadata_objects_verified": true,
+            "dispositions_match_independent_oracle": true,
+            "final_values_and_multiplicities_match": true,
+            "iceberg_clickhouse_trino_outputs_identical": true,
+            "kafka_partition_offset_captured": true,
+            "snapshots_recorded_in_spark_and_trino": true
+          },
+          "configuration": "Q0",
+          "expected": {
+            "final_values": {},
+            "multiplicity": {},
+            "state_expectations": {
+              "i00": "rejected",
+              "i01": "rejected",
+              "i02": "rejected",
+              "i03": "rejected",
+              "i04": "rejected",
+              "igrpA": "rejected",
+              "igrpB": "rejected",
+              "igrpC": "rejected",
+              "inegA": "rejected",
+              "inegB": "rejected"
+            }
+          },
+          "group": "integrity",
+          "observed": {
+            "actual_multiplicity": {},
+            "actual_values": {},
+            "clickhouse_rows": 0,
+            "dispositions": {
+              "i00": "rejected",
+              "i01": "rejected",
+              "i02": "rejected",
+              "i03": "rejected",
+              "i04": "rejected",
+              "igrpA": "rejected",
+              "igrpB": "rejected",
+              "igrpC": "rejected",
+              "inegA": "rejected",
+              "inegB": "rejected"
+            },
+            "iceberg_rows": 0,
+            "iceberg_snapshots_spark": [
+              {
+                "committed_at": "2026-12-05 05:06:28.714000",
+                "snapshot_id": "5755872164326678994",
+                "table": "events"
+              },
+              {
+                "committed_at": "2026-12-05 05:06:29.576000",
+                "snapshot_id": "2098013328232868169",
+                "table": "quarantine"
+              },
+              {
+                "committed_at": "2026-12-05 05:06:29.899000",
+                "snapshot_id": "2103108474619214907",
+                "table": "replay_ledger"
+              },
+              {
+                "committed_at": "2026-12-05 05:06:30.237000",
+                "snapshot_id": "1468955006065545773",
+                "table": "case_dispositions"
+              }
+            ],
+            "iceberg_snapshots_trino": [
+              {
+                "committed_at": "2026-12-05 06:06:28.714000+01:00",
+                "snapshot_id": "5755872164326678994"
+              }
+            ],
+            "trino_rows": 0
+          },
+          "phase": "main",
+          "run_id": "s54a1205050607",
+          "timings_s": {
+            "kafka_produce_consume": 7.117666,
+            "kafka_read": 5.86470334,
+            "persistent_write": 4.89835959,
+            "query_verification": 1.376520286,
+            "serving_write_and_read": 0.044151,
+            "spark_startup": 1.543593231,
+            "trino_query_verification": 0.140513,
+            "validation": 0.000573485
+          }
+        }
+      ],
+      "raw_dir": "results/raw/s54a1205050607",
+      "run_id": "s54a1205050607"
+    },
+    {
+      "cleanup": {
+        "ceph_bucket": 0,
+        "iceberg_namespace": 400,
+        "iceberg_table": 200,
+        "kafka_topic": 0,
+        "spark_tmp": 0
+      },
+      "configuration": "Q1",
+      "group": "integrity",
+      "outcomes": [
+        {
+          "all_checks_pass": true,
+          "checks": {
+            "all_cases_accounted": true,
+            "ceph_metadata_objects_verified": true,
+            "dispositions_match_independent_oracle": true,
+            "final_values_and_multiplicities_match": true,
+            "iceberg_clickhouse_trino_outputs_identical": true,
+            "kafka_partition_offset_captured": true,
+            "snapshots_recorded_in_spark_and_trino": true
+          },
+          "configuration": "Q1",
+          "expected": {
+            "final_values": {
+              "e000200": 100,
+              "e000201": 101,
+              "e000202": 102,
+              "e000203": 103,
+              "e000204": 104,
+              "e900203": 300
+            },
+            "multiplicity": {},
+            "state_expectations": {
+              "i00": "accepted",
+              "i01": "accepted",
+              "i02": "accepted",
+              "i03": "accepted",
+              "i04": "accepted",
+              "igrpA": "quarantined",
+              "igrpB": "quarantined",
+              "igrpC": "accepted",
+              "inegA": "quarantined",
+              "inegB": "quarantined"
+            }
+          },
+          "group": "integrity",
+          "observed": {
+            "actual_multiplicity": {
+              "e000200": 1,
+              "e000201": 1,
+              "e000202": 1,
+              "e000203": 1,
+              "e000204": 1,
+              "e900203": 1
+            },
+            "actual_values": {
+              "e000200": 100,
+              "e000201": 101,
+              "e000202": 102,
+              "e000203": 103,
+              "e000204": 104,
+              "e900203": 300
+            },
+            "clickhouse_rows": 6,
+            "dispositions": {
+              "i00": "accepted",
+              "i01": "accepted",
+              "i02": "accepted",
+              "i03": "accepted",
+              "i04": "accepted",
+              "igrpA": "quarantined",
+              "igrpB": "quarantined",
+              "igrpC": "accepted",
+              "inegA": "quarantined",
+              "inegB": "quarantined"
+            },
+            "iceberg_rows": 6,
+            "iceberg_snapshots_spark": [
+              {
+                "committed_at": "2026-12-05 05:06:56.611000",
+                "snapshot_id": "1649888510456031010",
+                "table": "events"
+              },
+              {
+                "committed_at": "2026-12-05 05:06:57.098000",
+                "snapshot_id": "5047712621083492707",
+                "table": "quarantine"
+              },
+              {
+                "committed_at": "2026-12-05 05:06:57.440000",
+                "snapshot_id": "640896891488930038",
+                "table": "replay_ledger"
+              },
+              {
+                "committed_at": "2026-12-05 05:06:57.751000",
+                "snapshot_id": "5193809069371905663",
+                "table": "case_dispositions"
+              }
+            ],
+            "iceberg_snapshots_trino": [
+              {
+                "committed_at": "2026-12-05 06:06:56.611000+01:00",
+                "snapshot_id": "1649888510456031010"
+              }
+            ],
+            "trino_rows": 6
+          },
+          "phase": "main",
+          "run_id": "s54a1205050634",
+          "timings_s": {
+            "kafka_produce_consume": 6.927153,
+            "kafka_read": 6.075458132,
+            "persistent_write": 4.877131951,
+            "query_verification": 2.195465371,
+            "serving_write_and_read": 0.062101,
+            "spark_startup": 1.665265934,
+            "trino_query_verification": 0.153994,
+            "validation": 0.00066838
+          }
+        }
+      ],
+      "raw_dir": "results/raw/s54a1205050634",
+      "run_id": "s54a1205050634"
+    },
+    {
+      "cleanup": {
+        "ceph_bucket": 0,
+        "iceberg_namespace": 400,
+        "iceberg_table": 200,
+        "kafka_topic": 0,
+        "spark_tmp": 0
+      },
+      "configuration": "C2",
+      "group": "replay",
+      "outcomes": [
+        {
+          "all_checks_pass": true,
+          "checks": {
+            "all_cases_accounted": true,
+            "ceph_metadata_objects_verified": true,
+            "dispositions_match_independent_oracle": true,
+            "final_values_and_multiplicities_match": true,
+            "iceberg_clickhouse_trino_outputs_identical": true,
+            "kafka_partition_offset_captured": true,
+            "snapshots_recorded_in_spark_and_trino": true
+          },
+          "configuration": "C2",
+          "expected": {
+            "final_values": {
+              "e900301": 100,
+              "e900304": 200,
+              "e900306": 300
+            },
+            "multiplicity": {
+              "e900301": 1,
+              "e900304": 1,
+              "e900306": 1
+            },
+            "state_expectations": {
+              "r01": "accepted",
+              "r02": "quarantined",
+              "r03": "quarantined",
+              "r04": "accepted",
+              "r05": "quarantined",
+              "r06": "accepted"
+            }
+          },
+          "group": "replay",
+          "observed": {
+            "actual_multiplicity": {
+              "e900301": 1,
+              "e900304": 1,
+              "e900306": 1
+            },
+            "actual_values": {
+              "e900301": 100,
+              "e900304": 200,
+              "e900306": 300
+            },
+            "clickhouse_rows": 3,
+            "dispositions": {
+              "r01": "accepted",
+              "r02": "quarantined",
+              "r03": "quarantined",
+              "r04": "accepted",
+              "r05": "quarantined",
+              "r06": "accepted"
+            },
+            "iceberg_rows": 3,
+            "iceberg_snapshots_spark": [
+              {
+                "committed_at": "2026-12-05 05:07:25.934000",
+                "snapshot_id": "2613998872355126713",
+                "table": "events"
+              },
+              {
+                "committed_at": "2026-12-05 05:07:26.414000",
+                "snapshot_id": "6286108175767202611",
+                "table": "quarantine"
+              },
+              {
+                "committed_at": "2026-12-05 05:07:26.786000",
+                "snapshot_id": "6728287426413308933",
+                "table": "replay_ledger"
+              },
+              {
+                "committed_at": "2026-12-05 05:07:27.167000",
+                "snapshot_id": "6156107790753354222",
+                "table": "case_dispositions"
+              }
+            ],
+            "iceberg_snapshots_trino": [
+              {
+                "committed_at": "2026-12-05 06:07:25.934000+01:00",
+                "snapshot_id": "2613998872355126713"
+              }
+            ],
+            "trino_rows": 3
+          },
+          "phase": "initial",
+          "run_id": "s54a1205050703",
+          "timings_s": {
+            "kafka_produce_consume": 7.167988,
+            "kafka_read": 6.158670844,
+            "persistent_write": 5.352121762,
+            "query_verification": 2.095688462,
+            "serving_write_and_read": 0.057048,
+            "spark_startup": 1.721080205,
+            "trino_query_verification": 0.146319,
+            "validation": 0.000323486
+          }
+        },
+        {
+          "all_checks_pass": true,
+          "checks": {
+            "all_cases_accounted": true,
+            "ceph_metadata_objects_verified": true,
+            "dispositions_match_independent_oracle": true,
+            "final_values_and_multiplicities_match": true,
+            "iceberg_clickhouse_trino_outputs_identical": true,
+            "kafka_partition_offset_captured": true,
+            "snapshots_recorded_in_spark_and_trino": true
+          },
+          "configuration": "C2",
+          "expected": {
+            "final_values": {
+              "e900301": 150,
+              "e900302": 250,
+              "e900303": 350,
+              "e900304": 200,
+              "e900306": 400
+            },
+            "multiplicity": {
+              "e900301": 1,
+              "e900302": 1,
+              "e900303": 1,
+              "e900304": 1,
+              "e900306": 1
+            },
+            "state_expectations": {
+              "r01": "superseded",
+              "r02": "quarantined",
+              "r03": "quarantined",
+              "r04": "accepted",
+              "r05": "quarantined",
+              "r06": "superseded",
+              "r11": "accepted",
+              "r12": "accepted",
+              "r13": "accepted",
+              "r14": "quarantined",
+              "r15": "accepted",
+              "r16": "superseded"
+            }
+          },
+          "group": "replay",
+          "observed": {
+            "actual_multiplicity": {
+              "e900301": 1,
+              "e900302": 1,
+              "e900303": 1,
+              "e900304": 1,
+              "e900306": 1
+            },
+            "actual_values": {
+              "e900301": 150,
+              "e900302": 250,
+              "e900303": 350,
+              "e900304": 200,
+              "e900306": 400
+            },
+            "clickhouse_rows": 5,
+            "dispositions": {
+              "r01": "superseded",
+              "r02": "quarantined",
+              "r03": "quarantined",
+              "r04": "accepted",
+              "r05": "quarantined",
+              "r06": "superseded",
+              "r11": "accepted",
+              "r12": "accepted",
+              "r13": "accepted",
+              "r14": "quarantined",
+              "r15": "accepted",
+              "r16": "superseded"
+            },
+            "iceberg_rows": 5,
+            "iceberg_snapshots_spark": [
+              {
+                "committed_at": "2026-12-05 05:07:25.934000",
+                "snapshot_id": "2613998872355126713",
+                "table": "events"
+              },
+              {
+                "committed_at": "2026-12-05 05:07:52.161000",
+                "snapshot_id": "8032864147005318813",
+                "table": "events"
+              },
+              {
+                "committed_at": "2026-12-05 05:07:26.414000",
+                "snapshot_id": "6286108175767202611",
+                "table": "quarantine"
+              },
+              {
+                "committed_at": "2026-12-05 05:07:52.686000",
+                "snapshot_id": "1751433989182804791",
+                "table": "quarantine"
+              },
+              {
+                "committed_at": "2026-12-05 05:07:26.786000",
+                "snapshot_id": "6728287426413308933",
+                "table": "replay_ledger"
+              },
+              {
+                "committed_at": "2026-12-05 05:07:53.038000",
+                "snapshot_id": "915874703001213110",
+                "table": "replay_ledger"
+              },
+              {
+                "committed_at": "2026-12-05 05:07:27.167000",
+                "snapshot_id": "6156107790753354222",
+                "table": "case_dispositions"
+              },
+              {
+                "committed_at": "2026-12-05 05:07:53.376000",
+                "snapshot_id": "3255590649176918291",
+                "table": "case_dispositions"
+              }
+            ],
+            "iceberg_snapshots_trino": [
+              {
+                "committed_at": "2026-12-05 06:07:25.934000+01:00",
+                "snapshot_id": "2613998872355126713"
+              },
+              {
+                "committed_at": "2026-12-05 06:07:52.161000+01:00",
+                "snapshot_id": "8032864147005318813"
+              }
+            ],
+            "trino_rows": 5
+          },
+          "phase": "corrections",
+          "run_id": "s54a1205050703",
+          "timings_s": {
+            "kafka_produce_consume": 6.949807,
+            "kafka_read": 6.028906845,
+            "persistent_write": 5.146538404,
+            "query_verification": 2.186608655,
+            "serving_write_and_read": 0.041669,
+            "spark_startup": 1.650834962,
+            "trino_query_verification": 0.143504,
+            "validation": 0.000733954
+          }
+        },
+        {
+          "all_checks_pass": true,
+          "checks": {
+            "all_cases_accounted": true,
+            "ceph_metadata_objects_verified": true,
+            "dispositions_match_independent_oracle": true,
+            "final_values_and_multiplicities_match": true,
+            "iceberg_clickhouse_trino_outputs_identical": true,
+            "kafka_partition_offset_captured": true,
+            "snapshots_recorded_in_spark_and_trino": true
+          },
+          "configuration": "C2",
+          "expected": {
+            "final_values": {
+              "e900301": 150,
+              "e900302": 250,
+              "e900303": 350,
+              "e900304": 200,
+              "e900306": 400
+            },
+            "multiplicity": {
+              "e900301": 1,
+              "e900302": 1,
+              "e900303": 1,
+              "e900304": 1,
+              "e900306": 1
+            },
+            "state_expectations": {
+              "r01": "superseded",
+              "r02": "quarantined",
+              "r03": "quarantined",
+              "r04": "accepted",
+              "r05": "quarantined",
+              "r06": "superseded",
+              "r11": "accepted",
+              "r12": "accepted",
+              "r13": "accepted",
+              "r14": "quarantined",
+              "r15": "accepted",
+              "r16": "superseded",
+              "r21": "superseded"
+            }
+          },
+          "group": "replay",
+          "observed": {
+            "actual_multiplicity": {
+              "e900301": 1,
+              "e900302": 1,
+              "e900303": 1,
+              "e900304": 1,
+              "e900306": 1
+            },
+            "actual_values": {
+              "e900301": 150,
+              "e900302": 250,
+              "e900303": 350,
+              "e900304": 200,
+              "e900306": 400
+            },
+            "clickhouse_rows": 5,
+            "dispositions": {
+              "r01": "superseded",
+              "r02": "quarantined",
+              "r03": "quarantined",
+              "r04": "accepted",
+              "r05": "quarantined",
+              "r06": "superseded",
+              "r11": "accepted",
+              "r12": "accepted",
+              "r13": "accepted",
+              "r14": "quarantined",
+              "r15": "accepted",
+              "r16": "superseded",
+              "r21": "superseded"
+            },
+            "iceberg_rows": 5,
+            "iceberg_snapshots_spark": [
+              {
+                "committed_at": "2026-12-05 05:07:25.934000",
+                "snapshot_id": "2613998872355126713",
+                "table": "events"
+              },
+              {
+                "committed_at": "2026-12-05 05:07:52.161000",
+                "snapshot_id": "8032864147005318813",
+                "table": "events"
+              },
+              {
+                "committed_at": "2026-12-05 05:08:18.536000",
+                "snapshot_id": "2595544401447228140",
+                "table": "events"
+              },
+              {
+                "committed_at": "2026-12-05 05:07:26.414000",
+                "snapshot_id": "6286108175767202611",
+                "table": "quarantine"
+              },
+              {
+                "committed_at": "2026-12-05 05:07:52.686000",
+                "snapshot_id": "1751433989182804791",
+                "table": "quarantine"
+              },
+              {
+                "committed_at": "2026-12-05 05:08:19.055000",
+                "snapshot_id": "7497845957369518996",
+                "table": "quarantine"
+              },
+              {
+                "committed_at": "2026-12-05 05:07:26.786000",
+                "snapshot_id": "6728287426413308933",
+                "table": "replay_ledger"
+              },
+              {
+                "committed_at": "2026-12-05 05:07:53.038000",
+                "snapshot_id": "915874703001213110",
+                "table": "replay_ledger"
+              },
+              {
+                "committed_at": "2026-12-05 05:08:19.405000",
+                "snapshot_id": "8457927816537771398",
+                "table": "replay_ledger"
+              },
+              {
+                "committed_at": "2026-12-05 05:07:27.167000",
+                "snapshot_id": "6156107790753354222",
+                "table": "case_dispositions"
+              },
+              {
+                "committed_at": "2026-12-05 05:07:53.376000",
+                "snapshot_id": "3255590649176918291",
+                "table": "case_dispositions"
+              },
+              {
+                "committed_at": "2026-12-05 05:08:19.782000",
+                "snapshot_id": "3869217726038813886",
+                "table": "case_dispositions"
+              }
+            ],
+            "iceberg_snapshots_trino": [
+              {
+                "committed_at": "2026-12-05 06:07:25.934000+01:00",
+                "snapshot_id": "2613998872355126713"
+              },
+              {
+                "committed_at": "2026-12-05 06:07:52.161000+01:00",
+                "snapshot_id": "8032864147005318813"
+              },
+              {
+                "committed_at": "2026-12-05 06:08:18.536000+01:00",
+                "snapshot_id": "2595544401447228140"
+              }
+            ],
+            "trino_rows": 5
+          },
+          "phase": "out_of_order",
+          "run_id": "s54a1205050703",
+          "timings_s": {
+            "kafka_produce_consume": 7.088716,
+            "kafka_read": 6.11551519,
+            "persistent_write": 5.187194151,
+            "query_verification": 2.099930842,
+            "serving_write_and_read": 0.03655,
+            "spark_startup": 1.606386385,
+            "trino_query_verification": 0.156715,
+            "validation": 0.000906348
+          }
+        },
+        {
+          "all_checks_pass": true,
+          "checks": {
+            "all_cases_accounted": true,
+            "ceph_metadata_objects_verified": true,
+            "dispositions_match_independent_oracle": true,
+            "final_values_and_multiplicities_match": true,
+            "iceberg_clickhouse_trino_outputs_identical": true,
+            "kafka_partition_offset_captured": true,
+            "snapshots_recorded_in_spark_and_trino": true
+          },
+          "configuration": "C2",
+          "expected": {
+            "final_values": {
+              "e900301": 150,
+              "e900302": 250,
+              "e900303": 350,
+              "e900304": 200,
+              "e900306": 400
+            },
+            "multiplicity": {
+              "e900301": 1,
+              "e900302": 1,
+              "e900303": 1,
+              "e900304": 1,
+              "e900306": 1
+            },
+            "state_expectations": {
+              "r01": "superseded",
+              "r02": "quarantined",
+              "r03": "quarantined",
+              "r04": "accepted",
+              "r05": "quarantined",
+              "r06": "superseded",
+              "r11": "accepted",
+              "r12": "accepted",
+              "r13": "accepted",
+              "r14": "quarantined",
+              "r15": "accepted",
+              "r16": "superseded",
+              "r21": "superseded",
+              "r31": "quarantined"
+            }
+          },
+          "group": "replay",
+          "observed": {
+            "actual_multiplicity": {
+              "e900301": 1,
+              "e900302": 1,
+              "e900303": 1,
+              "e900304": 1,
+              "e900306": 1
+            },
+            "actual_values": {
+              "e900301": 150,
+              "e900302": 250,
+              "e900303": 350,
+              "e900304": 200,
+              "e900306": 400
+            },
+            "clickhouse_rows": 5,
+            "dispositions": {
+              "r01": "superseded",
+              "r02": "quarantined",
+              "r03": "quarantined",
+              "r04": "accepted",
+              "r05": "quarantined",
+              "r06": "superseded",
+              "r11": "accepted",
+              "r12": "accepted",
+              "r13": "accepted",
+              "r14": "quarantined",
+              "r15": "accepted",
+              "r16": "superseded",
+              "r21": "superseded",
+              "r31": "quarantined"
+            },
+            "iceberg_rows": 5,
+            "iceberg_snapshots_spark": [
+              {
+                "committed_at": "2026-12-05 05:07:25.934000",
+                "snapshot_id": "2613998872355126713",
+                "table": "events"
+              },
+              {
+                "committed_at": "2026-12-05 05:07:52.161000",
+                "snapshot_id": "8032864147005318813",
+                "table": "events"
+              },
+              {
+                "committed_at": "2026-12-05 05:08:18.536000",
+                "snapshot_id": "2595544401447228140",
+                "table": "events"
+              },
+              {
+                "committed_at": "2026-12-05 05:08:44.785000",
+                "snapshot_id": "9053222703443356017",
+                "table": "events"
+              },
+              {
+                "committed_at": "2026-12-05 05:07:26.414000",
+                "snapshot_id": "6286108175767202611",
+                "table": "quarantine"
+              },
+              {
+                "committed_at": "2026-12-05 05:07:52.686000",
+                "snapshot_id": "1751433989182804791",
+                "table": "quarantine"
+              },
+              {
+                "committed_at": "2026-12-05 05:08:19.055000",
+                "snapshot_id": "7497845957369518996",
+                "table": "quarantine"
+              },
+              {
+                "committed_at": "2026-12-05 05:08:45.299000",
+                "snapshot_id": "7991407981615693133",
+                "table": "quarantine"
+              },
+              {
+                "committed_at": "2026-12-05 05:07:26.786000",
+                "snapshot_id": "6728287426413308933",
+                "table": "replay_ledger"
+              },
+              {
+                "committed_at": "2026-12-05 05:07:53.038000",
+                "snapshot_id": "915874703001213110",
+                "table": "replay_ledger"
+              },
+              {
+                "committed_at": "2026-12-05 05:08:19.405000",
+                "snapshot_id": "8457927816537771398",
+                "table": "replay_ledger"
+              },
+              {
+                "committed_at": "2026-12-05 05:08:45.654000",
+                "snapshot_id": "3582862541715685238",
+                "table": "replay_ledger"
+              },
+              {
+                "committed_at": "2026-12-05 05:07:27.167000",
+                "snapshot_id": "6156107790753354222",
+                "table": "case_dispositions"
+              },
+              {
+                "committed_at": "2026-12-05 05:07:53.376000",
+                "snapshot_id": "3255590649176918291",
+                "table": "case_dispositions"
+              },
+              {
+                "committed_at": "2026-12-05 05:08:19.782000",
+                "snapshot_id": "3869217726038813886",
+                "table": "case_dispositions"
+              },
+              {
+                "committed_at": "2026-12-05 05:08:45.986000",
+                "snapshot_id": "8209230183824372778",
+                "table": "case_dispositions"
+              }
+            ],
+            "iceberg_snapshots_trino": [
+              {
+                "committed_at": "2026-12-05 06:07:25.934000+01:00",
+                "snapshot_id": "2613998872355126713"
+              },
+              {
+                "committed_at": "2026-12-05 06:07:52.161000+01:00",
+                "snapshot_id": "8032864147005318813"
+              },
+              {
+                "committed_at": "2026-12-05 06:08:18.536000+01:00",
+                "snapshot_id": "2595544401447228140"
+              },
+              {
+                "committed_at": "2026-12-05 06:08:44.785000+01:00",
+                "snapshot_id": "9053222703443356017"
+              }
+            ],
+            "trino_rows": 5
+          },
+          "phase": "invalid_correction",
+          "run_id": "s54a1205050703",
+          "timings_s": {
+            "kafka_produce_consume": 7.068371,
+            "kafka_read": 6.053608185,
+            "persistent_write": 5.145728316,
+            "query_verification": 2.154415528,
+            "serving_write_and_read": 0.042121,
+            "spark_startup": 1.517325764,
+            "trino_query_verification": 0.137619,
+            "validation": 0.000906449
+          }
+        }
+      ],
+      "raw_dir": "results/raw/s54a1205050703",
+      "run_id": "s54a1205050703"
+    }
+  ]
+}

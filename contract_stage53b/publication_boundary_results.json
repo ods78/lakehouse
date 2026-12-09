@@ -1,0 +1,76 @@
+{
+  "atomicity_claim": "none - writes are independent; cross-tier consistency is eventual via explicit reconciliation",
+  "generated_at": "2026-12-02T06:33:07.892609+00:00",
+  "per_configuration": {
+    "C0": {
+      "invalid_exposure_during_processing_observed_any": {
+        "clickhouse": true,
+        "iceberg": true,
+        "starrocks": true,
+        "trino": true
+      },
+      "mean_invalid_exposure_after_processing": {
+        "clickhouse": 437.5,
+        "iceberg": 437.5,
+        "starrocks": 437.5,
+        "trino": 437.5
+      },
+      "mean_valid_data_continuity": {
+        "clickhouse": 0.565,
+        "iceberg": 0.565,
+        "starrocks": 0.565,
+        "trino": 0.565
+      },
+      "note": "A0 and C0 expose invalid records because no pre-publication validation exists; A1 serving visibility is gated, but silver-tier exposure is measured separately and is not hidden by serving gating."
+    },
+    "C1": {
+      "invalid_exposure_during_processing_observed_any": {
+        "clickhouse": false,
+        "iceberg": true,
+        "starrocks": true,
+        "trino": true
+      },
+      "mean_invalid_exposure_after_processing": {
+        "clickhouse": 400,
+        "iceberg": 400,
+        "starrocks": 400,
+        "trino": 400
+      },
+      "mean_valid_data_continuity": {
+        "clickhouse": 1.0,
+        "iceberg": 1.0,
+        "starrocks": 1.0,
+        "trino": 1.0
+      },
+      "note": "A0 and C0 expose invalid records because no pre-publication validation exists; A1 serving visibility is gated, but silver-tier exposure is measured separately and is not hidden by serving gating."
+    },
+    "C2": {
+      "invalid_exposure_during_processing_observed_any": {
+        "clickhouse": false,
+        "iceberg": false,
+        "starrocks": false,
+        "trino": false
+      },
+      "mean_invalid_exposure_after_processing": {
+        "clickhouse": 0,
+        "iceberg": 0,
+        "starrocks": 0,
+        "trino": 0
+      },
+      "mean_valid_data_continuity": {
+        "clickhouse": 1.0,
+        "iceberg": 1.0,
+        "starrocks": 1.0,
+        "trino": 1.0
+      },
+      "note": "A0 and C0 expose invalid records because no pre-publication validation exists; A1 serving visibility is gated, but silver-tier exposure is measured separately and is not hidden by serving gating."
+    }
+  },
+  "representations": {
+    "bronze": "Raw Kafka Connect JSON envelope; never queried as analytical data.",
+    "clickhouse_serving": "Derived validated serving representation; visibility gated until reconciliation.",
+    "quarantine": "Rejected records with provenance; never queried as analytical data.",
+    "silver": "Committed validated current state; analytical via iceberg/trino/starrocks projections.",
+    "staging": "Decoded records with decisions; not published."
+  }
+}

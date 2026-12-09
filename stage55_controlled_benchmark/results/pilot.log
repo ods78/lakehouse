@@ -1,0 +1,199 @@
+4/90 completed
+12/90 completed
+16/90 completed
+22/90 completed
+25/90 completed
+29/90 completed
+39/90 completed
+43/90 completed
+49/90 completed
+52/90 completed
+55/90 completed
+58/90 completed
+60/90 completed
+{
+  "completed": 60,
+  "total": 90,
+  "failures": [
+    {
+      "key": "100000_B1_c50_r4",
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "mpl.py\", line 23, in <module>\n    import apt\n  File \"/usr/lib/python3/dist-packages/apt/__init__.py\", line 26, in <module>\n    from apt.package import Package as Package, Version as Version\n  File \"<frozen importlib._bootstrap>\", line 1027, in _find_and_load\n  File \"<frozen importlib._bootstrap>\", line 1006, in _find_and_load_unlocked\n  File \"<frozen importlib._bootstrap>\", line 688, in _load_unlocked\n  File \"<frozen importlib._bootstrap_external>\", line 879, in exec_module\n  File \"<frozen importlib._bootstrap_external>\", line 1012, in get_code\n  File \"<frozen importlib._bootstrap_external>\", line 672, in _compile_bytecode\nMemoryError\n\nOriginal exception was:\nTraceback (most recent call last):\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 200, in <module>\n    main()\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 193, in main\n    s = run(a)\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 129, in run\n    t.start()\n  File \"/usr/lib/python3.10/threading.py\", line 935, in start\n    _start_new_thread(self._bootstrap, ())\nRuntimeError: can't start new thread\n"
+    },
+    {
+      "key": "100000_B3_c50_r4",
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "/etc/timezone is deprecated on Debian, and no longer reliable. Ignoring.\nTraceback (most recent call last):\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 200, in <module>\n    main()\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 193, in main\n    s = run(a)\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 129, in run\n    t.start()\n  File \"/usr/lib/python3.10/threading.py\", line 935, in start\n    _start_new_thread(self._bootstrap, ())\nRuntimeError: can't start new thread\n"
+    },
+    {
+      "key": "100000_B1_c50_r3",
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "/etc/timezone is deprecated on Debian, and no longer reliable. Ignoring.\nTraceback (most recent call last):\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 200, in <module>\n    main()\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 193, in main\n    s = run(a)\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 129, in run\n    t.start()\n  File \"/usr/lib/python3.10/threading.py\", line 935, in start\n    _start_new_thread(self._bootstrap, ())\nRuntimeError: can't start new thread\n"
+    },
+    {
+      "key": "2000000_B3_c50_r2",
+      "returncode": -6,
+      "stdout": "",
+      "stderr": "s._libs.tslibs.nattype, pandas._libs.tslibs.timezones, pandas._libs.tslibs.fields, pandas._libs.tslibs.timedeltas, pandas._libs.tslibs.tzconversion, pandas._libs.tslibs.timestamps, pandas._libs.properties, pandas._libs.tslibs.offsets, pandas._libs.tslibs.strptime, pandas._libs.tslibs.parsing, pandas._libs.tslibs.conversion, pandas._libs.tslibs.period, pandas._libs.tslibs.vectorized, pandas._libs.ops_dispatch, pandas._libs.missing, pandas._libs.hashtable, pandas._libs.algos, pandas._libs.interval, pandas._libs.lib, pyarrow._compute, pandas._libs.ops, pandas._libs.hashing, pandas._libs.arrays, pandas._libs.tslib, pandas._libs.sparse, pandas._libs.internals, pandas._libs.indexing, pandas._libs.index, pandas._libs.writers, pandas._libs.join, pandas._libs.window.aggregations, pandas._libs.window.indexers, pandas._libs.reshape, pandas._libs.groupby, pandas._libs.json, pandas._libs.parsers, pandas._libs.testing, _brotli, zstandard.backend_c, lz4._version, lz4.frame._frame, charset_normalizer.md, multidict._multidict, yarl._quoting_c, propcache._helpers_c, aiohttp._helpers, aiohttp._http_writer, aiohttp._http_parser, aiohttp._websocket, frozenlist._frozenlist, lz4.block._block (total: 69)\n"
+    },
+    {
+      "key": "2000000_B1_c50_r5",
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "/etc/timezone is deprecated on Debian, and no longer reliable. Ignoring.\nTraceback (most recent call last):\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 200, in <module>\n    main()\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 193, in main\n    s = run(a)\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 129, in run\n    t.start()\n  File \"/usr/lib/python3.10/threading.py\", line 935, in start\n    _start_new_thread(self._bootstrap, ())\nRuntimeError: can't start new thread\n"
+    },
+    {
+      "key": "2000000_B3_c50_r1",
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "/etc/timezone is deprecated on Debian, and no longer reliable. Ignoring.\nTraceback (most recent call last):\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 200, in <module>\n    main()\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 193, in main\n    s = run(a)\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 129, in run\n    t.start()\n  File \"/usr/lib/python3.10/threading.py\", line 935, in start\n    _start_new_thread(self._bootstrap, ())\nRuntimeError: can't start new thread\n"
+    },
+    {
+      "key": "100000_B2_c50_r1",
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "/etc/timezone is deprecated on Debian, and no longer reliable. Ignoring.\nTraceback (most recent call last):\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 200, in <module>\n    main()\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 193, in main\n    s = run(a)\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 129, in run\n    t.start()\n  File \"/usr/lib/python3.10/threading.py\", line 935, in start\n    _start_new_thread(self._bootstrap, ())\nRuntimeError: can't start new thread\n"
+    },
+    {
+      "key": "100000_B1_c50_r1",
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "/etc/timezone is deprecated on Debian, and no longer reliable. Ignoring.\nTraceback (most recent call last):\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 200, in <module>\n    main()\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 193, in main\n    s = run(a)\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 129, in run\n    t.start()\n  File \"/usr/lib/python3.10/threading.py\", line 935, in start\n    _start_new_thread(self._bootstrap, ())\nRuntimeError: can't start new thread\n"
+    },
+    {
+      "key": "100000_B3_c50_r3",
+      "returncode": -6,
+      "stdout": "",
+      "stderr": "s._libs.tslibs.nattype, pandas._libs.tslibs.timezones, pandas._libs.tslibs.fields, pandas._libs.tslibs.timedeltas, pandas._libs.tslibs.tzconversion, pandas._libs.tslibs.timestamps, pandas._libs.properties, pandas._libs.tslibs.offsets, pandas._libs.tslibs.strptime, pandas._libs.tslibs.parsing, pandas._libs.tslibs.conversion, pandas._libs.tslibs.period, pandas._libs.tslibs.vectorized, pandas._libs.ops_dispatch, pandas._libs.missing, pandas._libs.hashtable, pandas._libs.algos, pandas._libs.interval, pandas._libs.lib, pyarrow._compute, pandas._libs.ops, pandas._libs.hashing, pandas._libs.arrays, pandas._libs.tslib, pandas._libs.sparse, pandas._libs.internals, pandas._libs.indexing, pandas._libs.index, pandas._libs.writers, pandas._libs.join, pandas._libs.window.aggregations, pandas._libs.window.indexers, pandas._libs.reshape, pandas._libs.groupby, pandas._libs.json, pandas._libs.parsers, pandas._libs.testing, _brotli, zstandard.backend_c, lz4._version, lz4.frame._frame, charset_normalizer.md, multidict._multidict, yarl._quoting_c, propcache._helpers_c, aiohttp._helpers, aiohttp._http_writer, aiohttp._http_parser, aiohttp._websocket, frozenlist._frozenlist, lz4.block._block (total: 69)\n"
+    },
+    {
+      "key": "2000000_B1_c50_r3",
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "/etc/timezone is deprecated on Debian, and no longer reliable. Ignoring.\nTraceback (most recent call last):\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 200, in <module>\n    main()\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 193, in main\n    s = run(a)\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 129, in run\n    t.start()\n  File \"/usr/lib/python3.10/threading.py\", line 935, in start\n    _start_new_thread(self._bootstrap, ())\nRuntimeError: can't start new thread\n"
+    },
+    {
+      "key": "2000000_B2_c50_r1",
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "/etc/timezone is deprecated on Debian, and no longer reliable. Ignoring.\nTraceback (most recent call last):\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 200, in <module>\n    main()\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 193, in main\n    s = run(a)\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 129, in run\n    t.start()\n  File \"/usr/lib/python3.10/threading.py\", line 935, in start\n    _start_new_thread(self._bootstrap, ())\nRuntimeError: can't start new thread\n"
+    },
+    {
+      "key": "100000_B3_c50_r2",
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "/etc/timezone is deprecated on Debian, and no longer reliable. Ignoring.\nTraceback (most recent call last):\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 200, in <module>\n    main()\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 193, in main\n    s = run(a)\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 129, in run\n    t.start()\n  File \"/usr/lib/python3.10/threading.py\", line 935, in start\n    _start_new_thread(self._bootstrap, ())\nRuntimeError: can't start new thread\n"
+    },
+    {
+      "key": "2000000_B2_c50_r2",
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "/etc/timezone is deprecated on Debian, and no longer reliable. Ignoring.\nTraceback (most recent call last):\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 200, in <module>\n    main()\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 193, in main\n    s = run(a)\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 129, in run\n    t.start()\n  File \"/usr/lib/python3.10/threading.py\", line 935, in start\n    _start_new_thread(self._bootstrap, ())\nRuntimeError: can't start new thread\n"
+    },
+    {
+      "key": "2000000_B2_c50_r5",
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "/etc/timezone is deprecated on Debian, and no longer reliable. Ignoring.\nTraceback (most recent call last):\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 200, in <module>\n    main()\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 193, in main\n    s = run(a)\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 129, in run\n    t.start()\n  File \"/usr/lib/python3.10/threading.py\", line 935, in start\n    _start_new_thread(self._bootstrap, ())\nRuntimeError: can't start new thread\n"
+    },
+    {
+      "key": "2000000_B1_c50_r4",
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "/etc/timezone is deprecated on Debian, and no longer reliable. Ignoring.\nTraceback (most recent call last):\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 200, in <module>\n    main()\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 193, in main\n    s = run(a)\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 129, in run\n    t.start()\n  File \"/usr/lib/python3.10/threading.py\", line 935, in start\n    _start_new_thread(self._bootstrap, ())\nRuntimeError: can't start new thread\n"
+    },
+    {
+      "key": "2000000_B3_c50_r5",
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "/etc/timezone is deprecated on Debian, and no longer reliable. Ignoring.\nTraceback (most recent call last):\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 200, in <module>\n    main()\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 193, in main\n    s = run(a)\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 129, in run\n    t.start()\n  File \"/usr/lib/python3.10/threading.py\", line 935, in start\n    _start_new_thread(self._bootstrap, ())\nRuntimeError: can't start new thread\n"
+    },
+    {
+      "key": "2000000_B1_c50_r1",
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "/etc/timezone is deprecated on Debian, and no longer reliable. Ignoring.\nTraceback (most recent call last):\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 200, in <module>\n    main()\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 193, in main\n    s = run(a)\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 129, in run\n    t.start()\n  File \"/usr/lib/python3.10/threading.py\", line 935, in start\n    _start_new_thread(self._bootstrap, ())\nRuntimeError: can't start new thread\n"
+    },
+    {
+      "key": "2000000_B2_c50_r3",
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "/etc/timezone is deprecated on Debian, and no longer reliable. Ignoring.\nTraceback (most recent call last):\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 200, in <module>\n    main()\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 193, in main\n    s = run(a)\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 129, in run\n    t.start()\n  File \"/usr/lib/python3.10/threading.py\", line 935, in start\n    _start_new_thread(self._bootstrap, ())\nRuntimeError: can't start new thread\n"
+    },
+    {
+      "key": "100000_B2_c50_r4",
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "/etc/timezone is deprecated on Debian, and no longer reliable. Ignoring.\nTraceback (most recent call last):\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 200, in <module>\n    main()\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 193, in main\n    s = run(a)\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 129, in run\n    t.start()\n  File \"/usr/lib/python3.10/threading.py\", line 935, in start\n    _start_new_thread(self._bootstrap, ())\nRuntimeError: can't start new thread\n"
+    },
+    {
+      "key": "2000000_B3_c50_r3",
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "/etc/timezone is deprecated on Debian, and no longer reliable. Ignoring.\nTraceback (most recent call last):\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 200, in <module>\n    main()\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 193, in main\n    s = run(a)\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 129, in run\n    t.start()\n  File \"/usr/lib/python3.10/threading.py\", line 935, in start\n    _start_new_thread(self._bootstrap, ())\nRuntimeError: can't start new thread\n"
+    },
+    {
+      "key": "100000_B2_c50_r2",
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "/etc/timezone is deprecated on Debian, and no longer reliable. Ignoring.\nTraceback (most recent call last):\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 200, in <module>\n    main()\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 193, in main\n    s = run(a)\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 129, in run\n    t.start()\n  File \"/usr/lib/python3.10/threading.py\", line 935, in start\n    _start_new_thread(self._bootstrap, ())\nRuntimeError: can't start new thread\n"
+    },
+    {
+      "key": "2000000_B3_c50_r4",
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "/etc/timezone is deprecated on Debian, and no longer reliable. Ignoring.\nTraceback (most recent call last):\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 200, in <module>\n    main()\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 193, in main\n    s = run(a)\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 129, in run\n    t.start()\n  File \"/usr/lib/python3.10/threading.py\", line 935, in start\n    _start_new_thread(self._bootstrap, ())\nRuntimeError: can't start new thread\n"
+    },
+    {
+      "key": "100000_B3_c50_r5",
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "/etc/timezone is deprecated on Debian, and no longer reliable. Ignoring.\nTraceback (most recent call last):\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 200, in <module>\n    main()\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 193, in main\n    s = run(a)\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 129, in run\n    t.start()\n  File \"/usr/lib/python3.10/threading.py\", line 935, in start\n    _start_new_thread(self._bootstrap, ())\nRuntimeError: can't start new thread\n"
+    },
+    {
+      "key": "100000_B2_c50_r5",
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "/etc/timezone is deprecated on Debian, and no longer reliable. Ignoring.\nTraceback (most recent call last):\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 200, in <module>\n    main()\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 193, in main\n    s = run(a)\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 129, in run\n    t.start()\n  File \"/usr/lib/python3.10/threading.py\", line 935, in start\n    _start_new_thread(self._bootstrap, ())\nRuntimeError: can't start new thread\n"
+    },
+    {
+      "key": "2000000_B1_c50_r2",
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "/etc/timezone is deprecated on Debian, and no longer reliable. Ignoring.\nTraceback (most recent call last):\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 200, in <module>\n    main()\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 193, in main\n    s = run(a)\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 129, in run\n    t.start()\n  File \"/usr/lib/python3.10/threading.py\", line 935, in start\n    _start_new_thread(self._bootstrap, ())\nRuntimeError: can't start new thread\n"
+    },
+    {
+      "key": "100000_B3_c50_r1",
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "/etc/timezone is deprecated on Debian, and no longer reliable. Ignoring.\nTraceback (most recent call last):\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 200, in <module>\n    main()\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 193, in main\n    s = run(a)\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 129, in run\n    t.start()\n  File \"/usr/lib/python3.10/threading.py\", line 935, in start\nException in thread Thread-36 (vu):\nTraceback (most recent call last):\n  File \"/usr/lib/python3.10/threading.py\", line 953, in run\n    _start_new_thread(self._bootstrap, ())\nRuntimeError: can't start new thread\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 85, in vu\n"
+    },
+    {
+      "key": "100000_B1_c50_r2",
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "/etc/timezone is deprecated on Debian, and no longer reliable. Ignoring.\nTraceback (most recent call last):\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 200, in <module>\n    main()\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 193, in main\n    s = run(a)\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 129, in run\n    t.start()\n  File \"/usr/lib/python3.10/threading.py\", line 935, in start\n    _start_new_thread(self._bootstrap, ())\nRuntimeError: can't start new thread\n"
+    },
+    {
+      "key": "100000_B2_c50_r3",
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "/etc/timezone is deprecated on Debian, and no longer reliable. Ignoring.\nTraceback (most recent call last):\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 200, in <module>\n    main()\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 193, in main\n    s = run(a)\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 129, in run\n    t.start()\n  File \"/usr/lib/python3.10/threading.py\", line 935, in start\n    _start_new_thread(self._bootstrap, ())\nRuntimeError: can't start new thread\n"
+    },
+    {
+      "key": "2000000_B2_c50_r4",
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "/etc/timezone is deprecated on Debian, and no longer reliable. Ignoring.\nTraceback (most recent call last):\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 200, in <module>\n    main()\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 193, in main\n    s = run(a)\n  File \"/home/darabi/Dockers/LakeHouse/stage55_controlled_benchmark/pilot_worker.py\", line 129, in run\n    t.start()\n  File \"/usr/lib/python3.10/threading.py\", line 935, in start\n    _start_new_thread(self._bootstrap, ())\nRuntimeError: can't start new thread\n"
+    },
+    {
+      "key": "100000_B1_c50_r5",
+      "returncode": -6,
+      "stdout": "",
+      "stderr": "slibs.nattype, pandas._libs.tslibs.timezones, pandas._libs.tslibs.fields, pandas._libs.tslibs.timedeltas, pandas._libs.tslibs.tzconversion, pandas._libs.tslibs.timestamps, pandas._libs.properties, pandas._libs.tslibs.offsets, pandas._libs.tslibs.strptime, pandas._libs.tslibs.parsing, pandas._libs.tslibs.conversion, pandas._libs.tslibs.period, pandas._libs.tslibs.vectorized, pandas._libs.ops_dispatch, pandas._libs.missing, pandas._libs.hashtable, pandas._libs.algos, pandas._libs.interval, pandas._libs.lib, pyarrow._compute, pandas._libs.ops, pandas._libs.hashing, pandas._libs.arrays, pandas._libs.tslib, pandas._libs.sparse, pandas._libs.internals, pandas._libs.indexing, pandas._libs.index, pandas._libs.writers, pandas._libs.join, pandas._libs.window.aggregations, pandas._libs.window.indexers, pandas._libs.reshape, pandas._libs.groupby, pandas._libs.json, pandas._libs.parsers, pandas._libs.testing, _brotli, zstandard.backend_c, lz4._version, lz4.frame._frame, charset_normalizer.md, multidict._multidict, yarl._quoting_c, propcache._helpers_c, aiohttp._helpers, aiohttp._http_writer, aiohttp._http_parser, aiohttp._websocket, frozenlist._frozenlist, lz4.block._block, apt_pkg (total: 70)\n"
+    }
+  ]
+}

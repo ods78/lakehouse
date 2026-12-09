@@ -1,0 +1,279 @@
+{
+  "manifest": "contract_stage53/manifests/environment.contract-experiment.json",
+  "classification": {
+    "manifest_class": "prospective_experiment",
+    "source": "manifest field",
+    "schema_version": 2
+  },
+  "levels": {
+    "1_structural": {
+      "status": "passed",
+      "passed": true,
+      "errors": [],
+      "note": "JSON Schema draft 2020-12 validation of required fields, types, units and evidence-status enums."
+    },
+    "2_integrity": {
+      "status": "passed",
+      "passed": true,
+      "checks": [
+        {
+          "check": "artifact evidence/current-env-01/SHA256SUMS",
+          "status": "passed",
+          "detail": "sha256 match"
+        },
+        {
+          "check": "artifact evidence/current-env-01/container-inventory.json",
+          "status": "passed",
+          "detail": "sha256 match"
+        },
+        {
+          "check": "artifact evidence/current-env-01/host.json",
+          "status": "passed",
+          "detail": "sha256 match"
+        },
+        {
+          "check": "artifact results/contract_validation_results.json",
+          "status": "passed",
+          "detail": "sha256 match"
+        },
+        {
+          "check": "artifact results/enforcement_inspection.json",
+          "status": "passed",
+          "detail": "sha256 match"
+        },
+        {
+          "check": "artifact results/fixture-status.json",
+          "status": "passed",
+          "detail": "sha256 match"
+        },
+        {
+          "check": "artifact results/preserved_baseline.sha256",
+          "status": "passed",
+          "detail": "sha256 match"
+        },
+        {
+          "check": "capture ref evidence/current-env-01/host.json",
+          "status": "passed",
+          "detail": "resolves to packaged artifact"
+        },
+        {
+          "check": "capture ref evidence/current-env-01/container-inventory.json",
+          "status": "passed",
+          "detail": "resolves to packaged artifact"
+        },
+        {
+          "check": "service[0] host_alias host-01",
+          "status": "passed",
+          "detail": "host alias resolves"
+        },
+        {
+          "check": "service[1] host_alias host-01",
+          "status": "passed",
+          "detail": "host alias resolves"
+        },
+        {
+          "check": "service[2] host_alias host-01",
+          "status": "passed",
+          "detail": "host alias resolves"
+        },
+        {
+          "check": "service[3] host_alias host-01",
+          "status": "passed",
+          "detail": "host alias resolves"
+        },
+        {
+          "check": "service[4] host_alias host-01",
+          "status": "passed",
+          "detail": "host alias resolves"
+        },
+        {
+          "check": "service[5] host_alias host-01",
+          "status": "passed",
+          "detail": "host alias resolves"
+        },
+        {
+          "check": "service[6] host_alias host-01",
+          "status": "passed",
+          "detail": "host alias resolves"
+        },
+        {
+          "check": "service[7] host_alias host-01",
+          "status": "passed",
+          "detail": "host alias resolves"
+        },
+        {
+          "check": "service[8] host_alias host-01",
+          "status": "passed",
+          "detail": "host alias resolves"
+        },
+        {
+          "check": "service[9] host_alias host-01",
+          "status": "passed",
+          "detail": "host alias resolves"
+        },
+        {
+          "check": "service[10] host_alias host-01",
+          "status": "passed",
+          "detail": "host alias resolves"
+        },
+        {
+          "check": "service[11] host_alias host-01",
+          "status": "passed",
+          "detail": "host alias resolves"
+        },
+        {
+          "check": "service[12] host_alias host-01",
+          "status": "passed",
+          "detail": "host alias resolves"
+        },
+        {
+          "check": "service[13] host_alias host-01",
+          "status": "passed",
+          "detail": "host alias resolves"
+        },
+        {
+          "check": "service[14] host_alias host-01",
+          "status": "passed",
+          "detail": "host alias resolves"
+        },
+        {
+          "check": "service[15] host_alias host-01",
+          "status": "passed",
+          "detail": "host alias resolves"
+        },
+        {
+          "check": "service[16] host_alias host-01",
+          "status": "passed",
+          "detail": "host alias resolves"
+        },
+        {
+          "check": "service[17] host_alias host-01",
+          "status": "passed",
+          "detail": "host alias resolves"
+        },
+        {
+          "check": "service[18] host_alias host-01",
+          "status": "passed",
+          "detail": "host alias resolves"
+        },
+        {
+          "check": "service[19] host_alias host-01",
+          "status": "passed",
+          "detail": "host alias resolves"
+        },
+        {
+          "check": "service[20] host_alias host-01",
+          "status": "passed",
+          "detail": "host alias resolves"
+        },
+        {
+          "check": "service[21] host_alias host-01",
+          "status": "passed",
+          "detail": "host alias resolves"
+        },
+        {
+          "check": "service[22] host_alias host-01",
+          "status": "passed",
+          "detail": "host alias resolves"
+        },
+        {
+          "check": "service[23] host_alias host-01",
+          "status": "passed",
+          "detail": "host alias resolves"
+        },
+        {
+          "check": "service[24] host_alias host-01",
+          "status": "passed",
+          "detail": "host alias resolves"
+        },
+        {
+          "check": "service[25] host_alias host-01",
+          "status": "passed",
+          "detail": "host alias resolves"
+        },
+        {
+          "check": "service[26] host_alias host-01",
+          "status": "passed",
+          "detail": "host alias resolves"
+        },
+        {
+          "check": "service[27] host_alias host-01",
+          "status": "passed",
+          "detail": "host alias resolves"
+        },
+        {
+          "check": "service[28] host_alias host-01",
+          "status": "passed",
+          "detail": "host alias resolves"
+        },
+        {
+          "check": "service[29] host_alias host-01",
+          "status": "passed",
+          "detail": "host alias resolves"
+        },
+        {
+          "check": "service[30] host_alias host-01",
+          "status": "passed",
+          "detail": "host alias resolves"
+        },
+        {
+          "check": "service[31] host_alias host-01",
+          "status": "passed",
+          "detail": "host alias resolves"
+        },
+        {
+          "check": "service[32] host_alias host-01",
+          "status": "passed",
+          "detail": "host alias resolves"
+        },
+        {
+          "check": "historical_environment_verified",
+          "status": "passed",
+          "detail": "false (no historical evidence supplied)"
+        },
+        {
+          "check": "HTTP round-trip terminology",
+          "status": "passed",
+          "detail": "explicit HTTP application round-trip field"
+        },
+        {
+          "check": "round-trip provenance",
+          "status": "passed",
+          "detail": "unit/method/samples present"
+        },
+        {
+          "check": "budget not inherited from host capacity",
+          "status": "passed",
+          "detail": "no numeric host capacity copied into budget"
+        },
+        {
+          "check": "no credential/internal-address patterns",
+          "status": "passed",
+          "detail": "clean"
+        }
+      ],
+      "note": "Packaged SHA-256 verification, cross-reference consistency, evidence classification and redaction checks."
+    },
+    "3_readiness": {
+      "status": "not_ready",
+      "ready": false,
+      "reasons": [
+        "experimental_resource_budget.status must be 'enforced' with explicit values",
+        "budget.cpu_cores must be an explicit number",
+        "budget.memory_bytes must be an explicit number",
+        "budget.persistent_storage_bytes must be an explicit number",
+        "baseline is an explicit unknown and is essential to the selected protocol",
+        "workload.cache_policy is an explicit unknown and is essential to the selected protocol",
+        "network.bandwidth_bps is an explicit unknown and is essential to the selected protocol"
+      ],
+      "note": "Experiment-specific readiness gate; unknown measurements are rejected here."
+    }
+  },
+  "overall": {
+    "structural_completeness": "passed",
+    "artifact_integrity": "passed",
+    "experiment_readiness": "not_ready",
+    "passed": true,
+    "note": "Experiment readiness is reported separately and never used as a substitute for structural completeness."
+  }
+}

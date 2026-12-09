@@ -1,0 +1,80 @@
+{
+  "conditions": {
+    "authoritative_version_consistent": false,
+    "decision_valid_at_removal": true,
+    "persistent_committed": true,
+    "retention_policy_permits": true,
+    "snapshot_files_recoverable": true
+  },
+  "db": "s54c_s54c1205064743_ret",
+  "decision": "defer",
+  "namespace": "s54c_s54c1205064743_ret",
+  "parts_after": [
+    [
+      "all_1_1_0",
+      5,
+      1231
+    ]
+  ],
+  "parts_before": [
+    [
+      "all_1_1_0",
+      5,
+      1231
+    ]
+  ],
+  "physical_storage_movement": {
+    "parts_after": [
+      [
+        "all_1_1_0",
+        5,
+        1231
+      ]
+    ],
+    "parts_before": [
+      [
+        "all_1_1_0",
+        5,
+        1231
+      ]
+    ]
+  },
+  "recoverability": {
+    "current_snapshot_id": "6085437880229582765",
+    "data_file_count": 2,
+    "manifest_count": 1,
+    "objects": [
+      {
+        "head_bytes": 64,
+        "kind": "manifest_list",
+        "path": "lake-iceberg/warehouse/s54c_s54c1205064743_ret/events/metadata/snap-6085437880229582765-1-41c50454-6a20-4c8a-a616-134844393e20.avro",
+        "readable": true
+      },
+      {
+        "head_bytes": 64,
+        "kind": "manifest",
+        "path": "lake-iceberg/warehouse/s54c_s54c1205064743_ret/events/metadata/41c50454-6a20-4c8a-a616-134844393e20-m0.avro",
+        "readable": true
+      },
+      {
+        "head_bytes": 64,
+        "kind": "data",
+        "path": "lake-iceberg/warehouse/s54c_s54c1205064743_ret/events/data/00000-1-e1a95cca-e013-4e02-a245-33a2eb91de47-0-00001.parquet",
+        "readable": true
+      },
+      {
+        "head_bytes": 64,
+        "kind": "data",
+        "path": "lake-iceberg/warehouse/s54c_s54c1205064743_ret/events/data/00001-2-e1a95cca-e013-4e02-a245-33a2eb91de47-0-00001.parquet",
+        "readable": true
+      }
+    ],
+    "snapshot_count": 1,
+    "verified": true
+  },
+  "removed": 0,
+  "run_id": "s54c1205064743",
+  "scenario": "RET-05",
+  "serving_after": 5,
+  "serving_before": 5
+}

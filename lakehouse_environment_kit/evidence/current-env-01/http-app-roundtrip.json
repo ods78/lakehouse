@@ -1,0 +1,15 @@
+{
+  "scope": "HTTP application-level round-trip measurement; intentionally not ICMP RTT",
+  "value_ms": 5.33,
+  "unit": "ms",
+  "method": "mean of three HTTP GET requests from a container on the internal Docker bridge to an internal service version endpoint",
+  "samples_s": [
+    0.005614,
+    0.004851,
+    0.005532
+  ],
+  "redactions": [
+    "internal service hostname and port omitted from exported evidence"
+  ],
+  "note": "Original measurement preserved; terminology made explicit (HTTP application round-trip, not network RTT)."
+}

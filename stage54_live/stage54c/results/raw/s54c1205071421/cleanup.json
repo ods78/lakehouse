@@ -1,0 +1,44 @@
+{
+  "absent_actions": [],
+  "actions": [
+    {
+      "kind": "kafka_topic",
+      "resource": "stage54c.s54c1205071421.events",
+      "status": 0
+    },
+    {
+      "kind": "iceberg_table",
+      "resource": "s54c_s54c1205071421_rec_03.events",
+      "response": null,
+      "status": 200
+    },
+    {
+      "kind": "iceberg_namespace",
+      "resource": "s54c_s54c1205071421_rec_03",
+      "response": null,
+      "status": 200
+    },
+    {
+      "kind": "ceph_bucket",
+      "resource": "s54c-s54c1205071421",
+      "status": "removed"
+    },
+    {
+      "kind": "clickhouse_db",
+      "resource": "s54c_s54c1205071421_rec_03",
+      "status": "dropped"
+    }
+  ],
+  "failed_actions": [],
+  "ownership": {
+    "authorized": true,
+    "bucket": "s54c-s54c1205071421",
+    "db": "s54c_s54c1205071421_rec_03",
+    "ns": "s54c_s54c1205071421_rec_03",
+    "owner": "stage54c-research",
+    "tables": [
+      "events"
+    ],
+    "topic": "stage54c.s54c1205071421.events"
+  }
+}

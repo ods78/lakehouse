@@ -1,0 +1,94 @@
+{
+  "baseline": "stage54c (preserved unchanged, including REC-06 divergence)",
+  "bounded_corrections": [
+    "recheck reconciliation before every recovery exchange",
+    "reject obsolete generation recovery",
+    "preserve full min/max source offsets per partition",
+    "complete-state reader scoring",
+    "validated Iceberg view only for published generations"
+  ],
+  "distributed_atomicity_claim": false,
+  "generated_at": "2026-12-07T14:11:20.607740+00:00",
+  "summary": {
+    "failed": 0,
+    "passed": 5
+  },
+  "tests": [
+    {
+      "expected": "repaired_then_recovered_after_recheck",
+      "observed": {
+        "action": "recovered",
+        "actions": [
+          "rewrote_staging",
+          "exchanged_after_recheck"
+        ],
+        "generation": "g2"
+      },
+      "pass": true,
+      "reconciliation_before_exchange": true,
+      "test": "REP-01"
+    },
+    {
+      "expected": "rejected",
+      "observed": {
+        "action": "rejected_obsolete",
+        "attempted": "g0",
+        "current": "g1"
+      },
+      "pass": true,
+      "test": "REP-02"
+    },
+    {
+      "expected": {
+        "note": "min/max recorded from actual Kafka offsets per partition",
+        "partitions": [
+          0,
+          1
+        ],
+        "require_two_partitions": true
+      },
+      "observed": {
+        "0": {
+          "count": 3,
+          "max": 2,
+          "min": 0
+        },
+        "1": {
+          "count": 3,
+          "max": 2,
+          "min": 0
+        }
+      },
+      "pass": true,
+      "test": "REP-03"
+    },
+    {
+      "expected": {
+        "unpublished_generation_absent": "g0",
+        "validated_interface_generations": [
+          "g1"
+        ]
+      },
+      "observed": {
+        "status": "BLOCKED",
+        "validated_generations": [
+          "g1"
+        ]
+      },
+      "pass": true,
+      "test": "REP-04"
+    },
+    {
+      "expected": "complete_state_match",
+      "observed": {
+        "cycles": 11,
+        "missing": 0,
+        "multiplicity_match_cycles": 11,
+        "state_match_cycles": 11,
+        "unexpected": 0
+      },
+      "pass": true,
+      "test": "REP-05"
+    }
+  ]
+}

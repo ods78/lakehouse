@@ -1,0 +1,980 @@
+{
+  "generated_at": "2026-12-07T17:16:29+00:00",
+  "stage": "5.5 controlled architectural benchmark pilot",
+  "environment_mode": "shared-environment observational pilot",
+  "principal_architecture_frozen": true,
+  "configurations": {
+    "B1": {
+      "description": "Trino over Iceberg with the complete dataset on Ceph",
+      "authoritative_copy": "Iceberg (all rows, all periods)",
+      "recent_serving_path": "Trino -> Iceberg scan with lo_orderdate >= boundary",
+      "historical_serving_path": "Trino -> Iceberg scan with lo_orderdate < boundary",
+      "mixed_serving_path": "single Trino query with CASE aggregates",
+      "sync": "none (single authoritative copy)",
+      "storage_duplication": "none"
+    },
+    "B2": {
+      "description": "ClickHouse-only with the complete dataset",
+      "authoritative_copy": "ClickHouse MergeTree lineorder",
+      "recent_serving_path": "ClickHouse lineorder WHERE lo_orderdate >= boundary",
+      "historical_serving_path": "ClickHouse lineorder WHERE lo_orderdate < boundary",
+      "mixed_serving_path": "single ClickHouse query with sumIf/countIf",
+      "sync": "none",
+      "storage_duplication": "none"
+    },
+    "B3": {
+      "description": "Iceberg authoritative history plus ClickHouse recent representation",
+      "authoritative_copy": "same full Iceberg table as B1 (including recent rows)",
+      "recent_serving_path": "ClickHouse fact_recent (recent-only replica)",
+      "historical_serving_path": "Trino -> Iceberg WHERE lo_orderdate < boundary",
+      "mixed_serving_path": "ClickHouse hot aggregate + Trino cold aggregate, additive client-side merge on strictly disjoint predicates",
+      "double_counting_guard": "recent predicate is lo_orderdate >= boundary; cold predicate is lo_orderdate < boundary; the predicates are complementary so a row is counted in exactly one side",
+      "sync": "actual Trino read of Iceberg recent rows followed by ClickHouse insert (truncate then batch insert), measured",
+      "storage_duplication": "recent rows duplicated; full history shared with B1"
+    }
+  },
+  "engines": {
+    "trino_version": "476",
+    "clickhouse_version": "24.8.4.13",
+    "spark_image": "lakehouse/spark:3.5.1",
+    "iceberg_rest_image": "tabulario/iceberg-rest:1.6.0",
+    "ceph_rgw_image": "quay.io/ceph/daemon:latest-reef",
+    "object_store_bucket": "lake-iceberg"
+  },
+  "host": {
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "kernel": "6.8.0-138-generic",
+    "machine": "x86_64",
+    "cpu_model": "Intel(R) Xeon(R) Platinum 8380 CPU @ 2.30GHz",
+    "logical_cpus": 32,
+    "memory_total_bytes": 135064330240,
+    "load_average_at_manifest": [
+      8.99462890625,
+      21.1044921875,
+      27.46826171875
+    ],
+    "workspace_disk": {
+      "total_bytes": 525720707072,
+      "used_bytes": 401700769792,
+      "free_bytes": 97239519232
+    }
+  },
+  "docker": {
+    "server_version": "29.10.0",
+    "cgroup_version": "2"
+  },
+  "services": {
+    "trino": {
+      "container": "lakehouse-trino",
+      "image": "trinodb/trino:476",
+      "limits": {
+        "nano_cpus": 0,
+        "memory_bytes": 0,
+        "cpu_quota": 0,
+        "cpu_period": 0,
+        "pids_limit": 0,
+        "any_enforced": false
+      }
+    },
+    "clickhouse": {
+      "container": "lakehouse-clickhouse",
+      "image": "clickhouse/clickhouse-server:24.8.4.13",
+      "limits": {
+        "nano_cpus": 0,
+        "memory_bytes": 0,
+        "cpu_quota": 0,
+        "cpu_period": 0,
+        "pids_limit": 0,
+        "any_enforced": false
+      }
+    },
+    "spark": {
+      "container": "lakehouse-spark-master",
+      "image": "lakehouse/spark:3.5.1",
+      "limits": {
+        "nano_cpus": 0,
+        "memory_bytes": 0,
+        "cpu_quota": 0,
+        "cpu_period": 0,
+        "pids_limit": 0,
+        "any_enforced": false
+      }
+    },
+    "iceberg_rest": {
+      "container": "lakehouse-iceberg-rest",
+      "image": "tabulario/iceberg-rest:1.6.0",
+      "limits": {
+        "nano_cpus": 0,
+        "memory_bytes": 0,
+        "cpu_quota": 0,
+        "cpu_period": 0,
+        "pids_limit": 0,
+        "any_enforced": false
+      }
+    },
+    "ceph_rgw": {
+      "container": "lakehouse-ceph-rgw",
+      "image": "quay.io/ceph/daemon:latest-reef",
+      "limits": {
+        "nano_cpus": 0,
+        "memory_bytes": 0,
+        "cpu_quota": 0,
+        "cpu_period": 0,
+        "pids_limit": 0,
+        "any_enforced": false
+      }
+    }
+  },
+  "credential_handling": {
+    "env_variables_present": {
+      "CEPH_RGW_HOST_PORT": true,
+      "CLICKHOUSE_HTTP_HOST_PORT": true,
+      "ICEBERG_REST_HOST_PORT": true,
+      "TRINO_HOST_PORT": true,
+      "CEPH_ACCESS_KEY_ID": true,
+      "CEPH_SECRET_ACCESS_KEY": true,
+      "S3_BUCKET_ICEBERG": true,
+      "CLICKHOUSE_USER": true,
+      "CLICKHOUSE_PASSWORD": true
+    },
+    "values_exported": false,
+    "note": "repository .env is read at runtime; no secret value is written here"
+  },
+  "resource_controls": {
+    "host_capacity": {
+      "logical_cpus": 32,
+      "memory_total_bytes": 135064330240
+    },
+    "enforced_engine_limits": false,
+    "observed_engine_limits": {
+      "trino": {
+        "container": "lakehouse-trino",
+        "image": "trinodb/trino:476",
+        "limits": {
+          "nano_cpus": 0,
+          "memory_bytes": 0,
+          "cpu_quota": 0,
+          "cpu_period": 0,
+          "pids_limit": 0,
+          "any_enforced": false
+        }
+      },
+      "clickhouse": {
+        "container": "lakehouse-clickhouse",
+        "image": "clickhouse/clickhouse-server:24.8.4.13",
+        "limits": {
+          "nano_cpus": 0,
+          "memory_bytes": 0,
+          "cpu_quota": 0,
+          "cpu_period": 0,
+          "pids_limit": 0,
+          "any_enforced": false
+        }
+      },
+      "spark": {
+        "container": "lakehouse-spark-master",
+        "image": "lakehouse/spark:3.5.1",
+        "limits": {
+          "nano_cpus": 0,
+          "memory_bytes": 0,
+          "cpu_quota": 0,
+          "cpu_period": 0,
+          "pids_limit": 0,
+          "any_enforced": false
+        }
+      },
+      "iceberg_rest": {
+        "container": "lakehouse-iceberg-rest",
+        "image": "tabulario/iceberg-rest:1.6.0",
+        "limits": {
+          "nano_cpus": 0,
+          "memory_bytes": 0,
+          "cpu_quota": 0,
+          "cpu_period": 0,
+          "pids_limit": 0,
+          "any_enforced": false
+        }
+      },
+      "ceph_rgw": {
+        "container": "lakehouse-ceph-rgw",
+        "image": "quay.io/ceph/daemon:latest-reef",
+        "limits": {
+          "nano_cpus": 0,
+          "memory_bytes": 0,
+          "cpu_quota": 0,
+          "cpu_period": 0,
+          "pids_limit": 0,
+          "any_enforced": false
+        }
+      }
+    },
+    "client_side_only_controls": {
+      "cpu_affinity_logical_cpus": 4,
+      "address_space_limit_gb": 4,
+      "think_time_ms": 50,
+      "max_virtual_users": 50
+    },
+    "claim": "shared-environment observational pilot; no equal-allocation claim"
+  },
+  "workload_policy": {
+    "classes": [
+      "W1",
+      "W2",
+      "W3",
+      "W4",
+      "W5"
+    ],
+    "mixture": {
+      "W1": 0.25,
+      "W2": 0.15,
+      "W3": 0.25,
+      "W4": 0.15,
+      "W5": 0.2
+    },
+    "mixture_seed": 5505,
+    "dataset_seed": 55,
+    "warmup_seconds_per_run": 5,
+    "measured_seconds_per_run": 60,
+    "repetitions": 5,
+    "concurrency_levels": [
+      1,
+      10,
+      50
+    ],
+    "randomization": "matrix shuffled once with seed 55055",
+    "cache_policy": "no host cache was cleared and no TTL was changed; warm-up traffic is discarded and each run starts from the previous run's steady state",
+    "microbenchmark": {
+      "warmup_executions": 1,
+      "measured_executions": 30,
+      "note": "requests within one run are not environmental replications"
+    }
+  },
+  "matrix": [
+    {
+      "size": 100000,
+      "config": "B2",
+      "concurrency": 1,
+      "repetition": 3,
+      "key": "100000_B2_c1_r3",
+      "seed": 5651
+    },
+    {
+      "size": 2000000,
+      "config": "B1",
+      "concurrency": 1,
+      "repetition": 5,
+      "key": "2000000_B1_c1_r5",
+      "seed": 7577
+    },
+    {
+      "size": 100000,
+      "config": "B1",
+      "concurrency": 50,
+      "repetition": 4,
+      "key": "100000_B1_c50_r4",
+      "seed": 6007
+    },
+    {
+      "size": 100000,
+      "config": "B3",
+      "concurrency": 10,
+      "repetition": 4,
+      "key": "100000_B3_c10_r4",
+      "seed": 5727
+    },
+    {
+      "size": 2000000,
+      "config": "B2",
+      "concurrency": 1,
+      "repetition": 2,
+      "key": "2000000_B2_c1_r2",
+      "seed": 7538
+    },
+    {
+      "size": 100000,
+      "config": "B2",
+      "concurrency": 1,
+      "repetition": 2,
+      "key": "100000_B2_c1_r2",
+      "seed": 5638
+    },
+    {
+      "size": 2000000,
+      "config": "B1",
+      "concurrency": 1,
+      "repetition": 4,
+      "key": "2000000_B1_c1_r4",
+      "seed": 7564
+    },
+    {
+      "size": 2000000,
+      "config": "B1",
+      "concurrency": 1,
+      "repetition": 3,
+      "key": "2000000_B1_c1_r3",
+      "seed": 7551
+    },
+    {
+      "size": 100000,
+      "config": "B2",
+      "concurrency": 10,
+      "repetition": 3,
+      "key": "100000_B2_c10_r3",
+      "seed": 5714
+    },
+    {
+      "size": 100000,
+      "config": "B3",
+      "concurrency": 50,
+      "repetition": 4,
+      "key": "100000_B3_c50_r4",
+      "seed": 6007
+    },
+    {
+      "size": 100000,
+      "config": "B1",
+      "concurrency": 10,
+      "repetition": 2,
+      "key": "100000_B1_c10_r2",
+      "seed": 5701
+    },
+    {
+      "size": 100000,
+      "config": "B1",
+      "concurrency": 50,
+      "repetition": 3,
+      "key": "100000_B1_c50_r3",
+      "seed": 5994
+    },
+    {
+      "size": 100000,
+      "config": "B1",
+      "concurrency": 10,
+      "repetition": 4,
+      "key": "100000_B1_c10_r4",
+      "seed": 5727
+    },
+    {
+      "size": 2000000,
+      "config": "B1",
+      "concurrency": 10,
+      "repetition": 4,
+      "key": "2000000_B1_c10_r4",
+      "seed": 7627
+    },
+    {
+      "size": 2000000,
+      "config": "B3",
+      "concurrency": 1,
+      "repetition": 2,
+      "key": "2000000_B3_c1_r2",
+      "seed": 7538
+    },
+    {
+      "size": 2000000,
+      "config": "B2",
+      "concurrency": 1,
+      "repetition": 5,
+      "key": "2000000_B2_c1_r5",
+      "seed": 7577
+    },
+    {
+      "size": 2000000,
+      "config": "B3",
+      "concurrency": 1,
+      "repetition": 4,
+      "key": "2000000_B3_c1_r4",
+      "seed": 7564
+    },
+    {
+      "size": 2000000,
+      "config": "B3",
+      "concurrency": 50,
+      "repetition": 2,
+      "key": "2000000_B3_c50_r2",
+      "seed": 7881
+    },
+    {
+      "size": 2000000,
+      "config": "B1",
+      "concurrency": 1,
+      "repetition": 2,
+      "key": "2000000_B1_c1_r2",
+      "seed": 7538
+    },
+    {
+      "size": 100000,
+      "config": "B3",
+      "concurrency": 10,
+      "repetition": 2,
+      "key": "100000_B3_c10_r2",
+      "seed": 5701
+    },
+    {
+      "size": 100000,
+      "config": "B1",
+      "concurrency": 1,
+      "repetition": 1,
+      "key": "100000_B1_c1_r1",
+      "seed": 5625
+    },
+    {
+      "size": 100000,
+      "config": "B2",
+      "concurrency": 10,
+      "repetition": 2,
+      "key": "100000_B2_c10_r2",
+      "seed": 5701
+    },
+    {
+      "size": 2000000,
+      "config": "B1",
+      "concurrency": 50,
+      "repetition": 5,
+      "key": "2000000_B1_c50_r5",
+      "seed": 7920
+    },
+    {
+      "size": 2000000,
+      "config": "B3",
+      "concurrency": 50,
+      "repetition": 1,
+      "key": "2000000_B3_c50_r1",
+      "seed": 7868
+    },
+    {
+      "size": 100000,
+      "config": "B2",
+      "concurrency": 50,
+      "repetition": 1,
+      "key": "100000_B2_c50_r1",
+      "seed": 5968
+    },
+    {
+      "size": 2000000,
+      "config": "B2",
+      "concurrency": 10,
+      "repetition": 1,
+      "key": "2000000_B2_c10_r1",
+      "seed": 7588
+    },
+    {
+      "size": 2000000,
+      "config": "B2",
+      "concurrency": 1,
+      "repetition": 3,
+      "key": "2000000_B2_c1_r3",
+      "seed": 7551
+    },
+    {
+      "size": 100000,
+      "config": "B1",
+      "concurrency": 50,
+      "repetition": 1,
+      "key": "100000_B1_c50_r1",
+      "seed": 5968
+    },
+    {
+      "size": 100000,
+      "config": "B2",
+      "concurrency": 1,
+      "repetition": 1,
+      "key": "100000_B2_c1_r1",
+      "seed": 5625
+    },
+    {
+      "size": 2000000,
+      "config": "B3",
+      "concurrency": 1,
+      "repetition": 1,
+      "key": "2000000_B3_c1_r1",
+      "seed": 7525
+    },
+    {
+      "size": 2000000,
+      "config": "B3",
+      "concurrency": 10,
+      "repetition": 4,
+      "key": "2000000_B3_c10_r4",
+      "seed": 7627
+    },
+    {
+      "size": 100000,
+      "config": "B3",
+      "concurrency": 50,
+      "repetition": 3,
+      "key": "100000_B3_c50_r3",
+      "seed": 5994
+    },
+    {
+      "size": 2000000,
+      "config": "B1",
+      "concurrency": 50,
+      "repetition": 3,
+      "key": "2000000_B1_c50_r3",
+      "seed": 7894
+    },
+    {
+      "size": 100000,
+      "config": "B1",
+      "concurrency": 1,
+      "repetition": 5,
+      "key": "100000_B1_c1_r5",
+      "seed": 5677
+    },
+    {
+      "size": 100000,
+      "config": "B2",
+      "concurrency": 10,
+      "repetition": 1,
+      "key": "100000_B2_c10_r1",
+      "seed": 5688
+    },
+    {
+      "size": 2000000,
+      "config": "B2",
+      "concurrency": 50,
+      "repetition": 1,
+      "key": "2000000_B2_c50_r1",
+      "seed": 7868
+    },
+    {
+      "size": 100000,
+      "config": "B2",
+      "concurrency": 1,
+      "repetition": 4,
+      "key": "100000_B2_c1_r4",
+      "seed": 5664
+    },
+    {
+      "size": 2000000,
+      "config": "B3",
+      "concurrency": 1,
+      "repetition": 5,
+      "key": "2000000_B3_c1_r5",
+      "seed": 7577
+    },
+    {
+      "size": 2000000,
+      "config": "B1",
+      "concurrency": 10,
+      "repetition": 1,
+      "key": "2000000_B1_c10_r1",
+      "seed": 7588
+    },
+    {
+      "size": 2000000,
+      "config": "B2",
+      "concurrency": 10,
+      "repetition": 2,
+      "key": "2000000_B2_c10_r2",
+      "seed": 7601
+    },
+    {
+      "size": 100000,
+      "config": "B2",
+      "concurrency": 10,
+      "repetition": 4,
+      "key": "100000_B2_c10_r4",
+      "seed": 5727
+    },
+    {
+      "size": 2000000,
+      "config": "B1",
+      "concurrency": 10,
+      "repetition": 5,
+      "key": "2000000_B1_c10_r5",
+      "seed": 7640
+    },
+    {
+      "size": 2000000,
+      "config": "B2",
+      "concurrency": 10,
+      "repetition": 5,
+      "key": "2000000_B2_c10_r5",
+      "seed": 7640
+    },
+    {
+      "size": 100000,
+      "config": "B3",
+      "concurrency": 50,
+      "repetition": 2,
+      "key": "100000_B3_c50_r2",
+      "seed": 5981
+    },
+    {
+      "size": 2000000,
+      "config": "B2",
+      "concurrency": 50,
+      "repetition": 2,
+      "key": "2000000_B2_c50_r2",
+      "seed": 7881
+    },
+    {
+      "size": 100000,
+      "config": "B1",
+      "concurrency": 1,
+      "repetition": 4,
+      "key": "100000_B1_c1_r4",
+      "seed": 5664
+    },
+    {
+      "size": 2000000,
+      "config": "B2",
+      "concurrency": 50,
+      "repetition": 5,
+      "key": "2000000_B2_c50_r5",
+      "seed": 7920
+    },
+    {
+      "size": 100000,
+      "config": "B3",
+      "concurrency": 10,
+      "repetition": 5,
+      "key": "100000_B3_c10_r5",
+      "seed": 5740
+    },
+    {
+      "size": 100000,
+      "config": "B1",
+      "concurrency": 10,
+      "repetition": 3,
+      "key": "100000_B1_c10_r3",
+      "seed": 5714
+    },
+    {
+      "size": 2000000,
+      "config": "B1",
+      "concurrency": 50,
+      "repetition": 4,
+      "key": "2000000_B1_c50_r4",
+      "seed": 7907
+    },
+    {
+      "size": 2000000,
+      "config": "B3",
+      "concurrency": 10,
+      "repetition": 2,
+      "key": "2000000_B3_c10_r2",
+      "seed": 7601
+    },
+    {
+      "size": 2000000,
+      "config": "B3",
+      "concurrency": 50,
+      "repetition": 5,
+      "key": "2000000_B3_c50_r5",
+      "seed": 7920
+    },
+    {
+      "size": 2000000,
+      "config": "B1",
+      "concurrency": 10,
+      "repetition": 3,
+      "key": "2000000_B1_c10_r3",
+      "seed": 7614
+    },
+    {
+      "size": 2000000,
+      "config": "B1",
+      "concurrency": 10,
+      "repetition": 2,
+      "key": "2000000_B1_c10_r2",
+      "seed": 7601
+    },
+    {
+      "size": 100000,
+      "config": "B3",
+      "concurrency": 1,
+      "repetition": 3,
+      "key": "100000_B3_c1_r3",
+      "seed": 5651
+    },
+    {
+      "size": 2000000,
+      "config": "B1",
+      "concurrency": 50,
+      "repetition": 1,
+      "key": "2000000_B1_c50_r1",
+      "seed": 7868
+    },
+    {
+      "size": 100000,
+      "config": "B3",
+      "concurrency": 1,
+      "repetition": 2,
+      "key": "100000_B3_c1_r2",
+      "seed": 5638
+    },
+    {
+      "size": 100000,
+      "config": "B3",
+      "concurrency": 10,
+      "repetition": 1,
+      "key": "100000_B3_c10_r1",
+      "seed": 5688
+    },
+    {
+      "size": 2000000,
+      "config": "B3",
+      "concurrency": 1,
+      "repetition": 3,
+      "key": "2000000_B3_c1_r3",
+      "seed": 7551
+    },
+    {
+      "size": 2000000,
+      "config": "B1",
+      "concurrency": 1,
+      "repetition": 1,
+      "key": "2000000_B1_c1_r1",
+      "seed": 7525
+    },
+    {
+      "size": 2000000,
+      "config": "B2",
+      "concurrency": 50,
+      "repetition": 3,
+      "key": "2000000_B2_c50_r3",
+      "seed": 7894
+    },
+    {
+      "size": 2000000,
+      "config": "B3",
+      "concurrency": 10,
+      "repetition": 3,
+      "key": "2000000_B3_c10_r3",
+      "seed": 7614
+    },
+    {
+      "size": 100000,
+      "config": "B2",
+      "concurrency": 50,
+      "repetition": 4,
+      "key": "100000_B2_c50_r4",
+      "seed": 6007
+    },
+    {
+      "size": 2000000,
+      "config": "B3",
+      "concurrency": 50,
+      "repetition": 3,
+      "key": "2000000_B3_c50_r3",
+      "seed": 7894
+    },
+    {
+      "size": 100000,
+      "config": "B2",
+      "concurrency": 50,
+      "repetition": 2,
+      "key": "100000_B2_c50_r2",
+      "seed": 5981
+    },
+    {
+      "size": 100000,
+      "config": "B2",
+      "concurrency": 1,
+      "repetition": 5,
+      "key": "100000_B2_c1_r5",
+      "seed": 5677
+    },
+    {
+      "size": 100000,
+      "config": "B1",
+      "concurrency": 10,
+      "repetition": 5,
+      "key": "100000_B1_c10_r5",
+      "seed": 5740
+    },
+    {
+      "size": 2000000,
+      "config": "B2",
+      "concurrency": 10,
+      "repetition": 3,
+      "key": "2000000_B2_c10_r3",
+      "seed": 7614
+    },
+    {
+      "size": 2000000,
+      "config": "B2",
+      "concurrency": 10,
+      "repetition": 4,
+      "key": "2000000_B2_c10_r4",
+      "seed": 7627
+    },
+    {
+      "size": 100000,
+      "config": "B3",
+      "concurrency": 1,
+      "repetition": 4,
+      "key": "100000_B3_c1_r4",
+      "seed": 5664
+    },
+    {
+      "size": 100000,
+      "config": "B1",
+      "concurrency": 10,
+      "repetition": 1,
+      "key": "100000_B1_c10_r1",
+      "seed": 5688
+    },
+    {
+      "size": 2000000,
+      "config": "B3",
+      "concurrency": 50,
+      "repetition": 4,
+      "key": "2000000_B3_c50_r4",
+      "seed": 7907
+    },
+    {
+      "size": 100000,
+      "config": "B3",
+      "concurrency": 10,
+      "repetition": 3,
+      "key": "100000_B3_c10_r3",
+      "seed": 5714
+    },
+    {
+      "size": 100000,
+      "config": "B3",
+      "concurrency": 50,
+      "repetition": 5,
+      "key": "100000_B3_c50_r5",
+      "seed": 6020
+    },
+    {
+      "size": 100000,
+      "config": "B1",
+      "concurrency": 1,
+      "repetition": 2,
+      "key": "100000_B1_c1_r2",
+      "seed": 5638
+    },
+    {
+      "size": 100000,
+      "config": "B2",
+      "concurrency": 50,
+      "repetition": 5,
+      "key": "100000_B2_c50_r5",
+      "seed": 6020
+    },
+    {
+      "size": 2000000,
+      "config": "B3",
+      "concurrency": 10,
+      "repetition": 5,
+      "key": "2000000_B3_c10_r5",
+      "seed": 7640
+    },
+    {
+      "size": 2000000,
+      "config": "B1",
+      "concurrency": 50,
+      "repetition": 2,
+      "key": "2000000_B1_c50_r2",
+      "seed": 7881
+    },
+    {
+      "size": 2000000,
+      "config": "B2",
+      "concurrency": 1,
+      "repetition": 4,
+      "key": "2000000_B2_c1_r4",
+      "seed": 7564
+    },
+    {
+      "size": 100000,
+      "config": "B3",
+      "concurrency": 1,
+      "repetition": 1,
+      "key": "100000_B3_c1_r1",
+      "seed": 5625
+    },
+    {
+      "size": 100000,
+      "config": "B3",
+      "concurrency": 50,
+      "repetition": 1,
+      "key": "100000_B3_c50_r1",
+      "seed": 5968
+    },
+    {
+      "size": 100000,
+      "config": "B2",
+      "concurrency": 10,
+      "repetition": 5,
+      "key": "100000_B2_c10_r5",
+      "seed": 5740
+    },
+    {
+      "size": 2000000,
+      "config": "B3",
+      "concurrency": 10,
+      "repetition": 1,
+      "key": "2000000_B3_c10_r1",
+      "seed": 7588
+    },
+    {
+      "size": 100000,
+      "config": "B1",
+      "concurrency": 50,
+      "repetition": 2,
+      "key": "100000_B1_c50_r2",
+      "seed": 5981
+    },
+    {
+      "size": 100000,
+      "config": "B3",
+      "concurrency": 1,
+      "repetition": 5,
+      "key": "100000_B3_c1_r5",
+      "seed": 5677
+    },
+    {
+      "size": 100000,
+      "config": "B2",
+      "concurrency": 50,
+      "repetition": 3,
+      "key": "100000_B2_c50_r3",
+      "seed": 5994
+    },
+    {
+      "size": 2000000,
+      "config": "B2",
+      "concurrency": 1,
+      "repetition": 1,
+      "key": "2000000_B2_c1_r1",
+      "seed": 7525
+    },
+    {
+      "size": 2000000,
+      "config": "B2",
+      "concurrency": 50,
+      "repetition": 4,
+      "key": "2000000_B2_c50_r4",
+      "seed": 7907
+    },
+    {
+      "size": 100000,
+      "config": "B1",
+      "concurrency": 50,
+      "repetition": 5,
+      "key": "100000_B1_c50_r5",
+      "seed": 6020
+    },
+    {
+      "size": 100000,
+      "config": "B1",
+      "concurrency": 1,
+      "repetition": 3,
+      "key": "100000_B1_c1_r3",
+      "seed": 5651
+    }
+  ],
+  "sizes": [
+    100000,
+    2000000
+  ],
+  "recent_boundary": "2024-07-01",
+  "run_id": "s55t1"
+}

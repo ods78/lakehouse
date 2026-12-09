@@ -1,0 +1,94 @@
+{
+  "generated_at": "2026-12-07T17:16:29+00:00",
+  "generator": "stage55_controlled_benchmark/dataset.py",
+  "seed": 55,
+  "design": "prefix-consistent: 100k rows are exactly the first 100k of 2M rows",
+  "sizes": [
+    100000,
+    2000000
+  ],
+  "dimensions": {
+    "customer_rows": 10000,
+    "product_rows": 2000
+  },
+  "recent_window": {
+    "start": "2024-07-01",
+    "end": "2024-12-31",
+    "definition": "lo_orderdate >= 2024-07-01"
+  },
+  "boundary_rule": "lo_orderdate >= 2024-07-01 is recent; < 2024-07-01 is historical",
+  "files": {
+    "lineorder_100000.csv": "3440098acea8d4e8d659f37d176d8c51dd52e07cd848ee2d61529dd76a3e12aa",
+    "lineorder_2000000.csv": "22a4989433f550e96d7b1c98bd7d4c0d584235e7664ae15d143322ae45edd411",
+    "customer.csv": "8232b53356ccd96c9c00d5db1cb7e0c8a38fbe8542e54556049ebc6499f7ca10",
+    "product.csv": "5cddcf96e51ec1135942ecd0007cc156dd2d7e23e2dccd121b41fe31686d0386"
+  },
+  "prefix_consistency_verified": true,
+  "datasets": {
+    "100000": {
+      "rows": 100000,
+      "recent_rows": 12854,
+      "cold_rows": 87146,
+      "boundary_rows": 83,
+      "recent_fraction": 0.12854,
+      "price_cents_sum": 5036746440,
+      "quantity_sum": 2547704,
+      "oracle_groups": {
+        "W1": 8,
+        "W2": 4,
+        "W3": 25,
+        "W4": 25,
+        "W5": 5
+      },
+      "file": "lineorder_100000.csv",
+      "file_sha256": "3440098acea8d4e8d659f37d176d8c51dd52e07cd848ee2d61529dd76a3e12aa"
+    },
+    "2000000": {
+      "rows": 2000000,
+      "recent_rows": 251648,
+      "cold_rows": 1748352,
+      "boundary_rows": 1375,
+      "recent_fraction": 0.125824,
+      "price_cents_sum": 100916006247,
+      "quantity_sum": 51029949,
+      "oracle_groups": {
+        "W1": 8,
+        "W2": 4,
+        "W3": 25,
+        "W4": 25,
+        "W5": 5
+      },
+      "file": "lineorder_2000000.csv",
+      "file_sha256": "22a4989433f550e96d7b1c98bd7d4c0d584235e7664ae15d143322ae45edd411"
+    }
+  },
+  "logical_schema": {
+    "lineorder": [
+      "lo_orderkey",
+      "lo_custkey",
+      "lo_prodkey",
+      "lo_orderdate",
+      "lo_quantity",
+      "lo_price DECIMAL(12,2)",
+      "lo_discount",
+      "lo_year",
+      "lo_channel"
+    ],
+    "customer": [
+      "c_id",
+      "c_name",
+      "c_region",
+      "c_nation",
+      "c_mktsegment"
+    ],
+    "product": [
+      "p_id",
+      "p_name",
+      "p_brand",
+      "p_category",
+      "p_size"
+    ]
+  },
+  "no_distribution_substitution": true,
+  "run_id": "s55t1"
+}

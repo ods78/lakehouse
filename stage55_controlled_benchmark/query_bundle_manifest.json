@@ -1,0 +1,131 @@
+{
+  "generated_at": "2026-12-07T17:16:29+00:00",
+  "run_id": "s55t1",
+  "recent_boundary": "2024-07-01",
+  "semantics": {
+    "join_type": "inner join on customer and product keys",
+    "null_handling": "SQL NULL semantics preserved; no COALESCE except the explicit W5 CASE defaults",
+    "decimal_precision": "lo_price is DECIMAL(12,2); sums are compared as fixed 2-decimal strings after exact decimal arithmetic",
+    "multiplicity": "duplicate fact rows are preserved; aggregations use count(*) not count(distinct)",
+    "verification": "value-level comparison against an independently computed oracle, not a row-count-only check"
+  },
+  "mixture": {
+    "weights": {
+      "W1": 0.25,
+      "W2": 0.15,
+      "W3": 0.25,
+      "W4": 0.15,
+      "W5": 0.2
+    },
+    "seed": 5505,
+    "per_virtual_user_rng": "random.Random(seed + vu_index * 1000003)"
+  },
+  "classes": {
+    "W1": {
+      "class": "W1",
+      "logical": "recent orders grouped by year and discount: count, price sum, quantity sum",
+      "boundary_sensitive": true,
+      "sql": {
+        "clickhouse_B2": "SELECT lo_year, lo_discount, count() AS orders, toString(sum(lo_price)) AS revenue, sum(lo_quantity) AS units FROM {db}.lineorder WHERE lo_orderdate >= toDate('2024-07-01') GROUP BY lo_year, lo_discount ORDER BY lo_year, lo_discount",
+        "trino_B1": "SELECT lo_year, lo_discount, count(*) AS orders, CAST(sum(lo_price) AS VARCHAR) AS revenue, sum(lo_quantity) AS units FROM lakehouse.{ns}.lineorder WHERE lo_orderdate >= DATE '2024-07-01' GROUP BY lo_year, lo_discount ORDER BY lo_year, lo_discount",
+        "trino_B3": "SELECT lo_year, lo_discount, count(*) AS orders, CAST(sum(lo_price) AS VARCHAR) AS revenue, sum(lo_quantity) AS units FROM lakehouse.{ns}.lineorder WHERE lo_orderdate >= DATE '2024-07-01' GROUP BY lo_year, lo_discount ORDER BY lo_year, lo_discount",
+        "clickhouse_B3": "SELECT lo_year, lo_discount, count() AS orders, toString(sum(lo_price)) AS revenue, sum(lo_quantity) AS units FROM {db}.fact_recent WHERE lo_orderdate >= toDate('2024-07-01') GROUP BY lo_year, lo_discount ORDER BY lo_year, lo_discount"
+      },
+      "oracle": {
+        "100000": {
+          "rows": 8,
+          "fingerprint": "17781f384ccace609e92ce3573da1686b01ee10480f9699c5c6f90934fcf2927"
+        },
+        "2000000": {
+          "rows": 8,
+          "fingerprint": "edcd3f130374fe1f89a06ea9579ff4056169873177fb651ddd3c64627b297224"
+        }
+      }
+    },
+    "W2": {
+      "class": "W2",
+      "logical": "historical orders grouped by year: count, price sum, quantity sum",
+      "boundary_sensitive": false,
+      "sql": {
+        "clickhouse_B2": "SELECT lo_year, count() AS orders, toString(sum(lo_price)) AS revenue, sum(lo_quantity) AS units FROM {db}.lineorder WHERE lo_orderdate < toDate('2024-07-01') GROUP BY lo_year ORDER BY lo_year",
+        "trino_B1": "SELECT lo_year, count(*) AS orders, CAST(sum(lo_price) AS VARCHAR) AS revenue, sum(lo_quantity) AS units FROM lakehouse.{ns}.lineorder WHERE lo_orderdate < DATE '2024-07-01' GROUP BY lo_year ORDER BY lo_year",
+        "trino_B3": "SELECT lo_year, count(*) AS orders, CAST(sum(lo_price) AS VARCHAR) AS revenue, sum(lo_quantity) AS units FROM lakehouse.{ns}.lineorder WHERE lo_orderdate < DATE '2024-07-01' GROUP BY lo_year ORDER BY lo_year",
+        "clickhouse_B3": null
+      },
+      "oracle": {
+        "100000": {
+          "rows": 4,
+          "fingerprint": "7daf3d902bded80ea842d7734ab832b107d6ed22e1d081a406c8434c5bcd615c"
+        },
+        "2000000": {
+          "rows": 4,
+          "fingerprint": "0ed8c682c4536af3f899a10888f7b0015168b3ba104cef90a4da746ee1d8ca2e"
+        }
+      }
+    },
+    "W3": {
+      "class": "W3",
+      "logical": "recent orders joined to customer and product grouped by region and category",
+      "boundary_sensitive": true,
+      "sql": {
+        "clickhouse_B2": "SELECT c.c_region, p.p_category, count() AS orders, toString(sum(f.lo_price)) AS revenue, sum(f.lo_quantity) AS units FROM {db}.lineorder f INNER JOIN {db}.customer c ON f.lo_custkey = c.c_id INNER JOIN {db}.product p ON f.lo_prodkey = p.p_id WHERE f.lo_orderdate >= toDate('2024-07-01') GROUP BY c.c_region, p.p_category ORDER BY c.c_region, p.p_category",
+        "trino_B1": "SELECT c.c_region, p.p_category, count(*) AS orders, CAST(sum(f.lo_price) AS VARCHAR) AS revenue, sum(f.lo_quantity) AS units FROM lakehouse.{ns}.lineorder f INNER JOIN lakehouse.{ns}.customer c ON f.lo_custkey = c.c_id INNER JOIN lakehouse.{ns}.product p ON f.lo_prodkey = p.p_id WHERE f.lo_orderdate >= DATE '2024-07-01' GROUP BY c.c_region, p.p_category ORDER BY c.c_region, p.p_category",
+        "trino_B3": "SELECT c.c_region, p.p_category, count(*) AS orders, CAST(sum(f.lo_price) AS VARCHAR) AS revenue, sum(f.lo_quantity) AS units FROM lakehouse.{ns}.lineorder f INNER JOIN lakehouse.{ns}.customer c ON f.lo_custkey = c.c_id INNER JOIN lakehouse.{ns}.product p ON f.lo_prodkey = p.p_id WHERE f.lo_orderdate >= DATE '2024-07-01' GROUP BY c.c_region, p.p_category ORDER BY c.c_region, p.p_category",
+        "clickhouse_B3": "SELECT c.c_region, p.p_category, count() AS orders, toString(sum(f.lo_price)) AS revenue, sum(f.lo_quantity) AS units FROM {db}.fact_recent f INNER JOIN {db}.customer c ON f.lo_custkey = c.c_id INNER JOIN {db}.product p ON f.lo_prodkey = p.p_id WHERE f.lo_orderdate >= toDate('2024-07-01') GROUP BY c.c_region, p.p_category ORDER BY c.c_region, p.p_category"
+      },
+      "oracle": {
+        "100000": {
+          "rows": 25,
+          "fingerprint": "89e4796905f64f7f692790674ba0a04b424758d3e91349a997ee31ca9ed03a4b"
+        },
+        "2000000": {
+          "rows": 25,
+          "fingerprint": "fa017f7a06de04c7b59b6c6e2dda5e013a6bea06302faac2981dceb0d9643324"
+        }
+      }
+    },
+    "W4": {
+      "class": "W4",
+      "logical": "historical orders joined to customer and product grouped by region and category",
+      "boundary_sensitive": false,
+      "sql": {
+        "clickhouse_B2": "SELECT c.c_region, p.p_category, count() AS orders, toString(sum(f.lo_price)) AS revenue, sum(f.lo_quantity) AS units FROM {db}.lineorder f INNER JOIN {db}.customer c ON f.lo_custkey = c.c_id INNER JOIN {db}.product p ON f.lo_prodkey = p.p_id WHERE f.lo_orderdate < toDate('2024-07-01') GROUP BY c.c_region, p.p_category ORDER BY c.c_region, p.p_category",
+        "trino_B1": "SELECT c.c_region, p.p_category, count(*) AS orders, CAST(sum(f.lo_price) AS VARCHAR) AS revenue, sum(f.lo_quantity) AS units FROM lakehouse.{ns}.lineorder f INNER JOIN lakehouse.{ns}.customer c ON f.lo_custkey = c.c_id INNER JOIN lakehouse.{ns}.product p ON f.lo_prodkey = p.p_id WHERE f.lo_orderdate < DATE '2024-07-01' GROUP BY c.c_region, p.p_category ORDER BY c.c_region, p.p_category",
+        "trino_B3": "SELECT c.c_region, p.p_category, count(*) AS orders, CAST(sum(f.lo_price) AS VARCHAR) AS revenue, sum(f.lo_quantity) AS units FROM lakehouse.{ns}.lineorder f INNER JOIN lakehouse.{ns}.customer c ON f.lo_custkey = c.c_id INNER JOIN lakehouse.{ns}.product p ON f.lo_prodkey = p.p_id WHERE f.lo_orderdate < DATE '2024-07-01' GROUP BY c.c_region, p.p_category ORDER BY c.c_region, p.p_category",
+        "clickhouse_B3": null
+      },
+      "oracle": {
+        "100000": {
+          "rows": 25,
+          "fingerprint": "d70a22ba37dcbeb43c6ea46bd730db9b82dbceadec677de73d8b8cd6eccbb1e4"
+        },
+        "2000000": {
+          "rows": 25,
+          "fingerprint": "76b2df0e90686f4979e67191357018fe51b46d1beafeec79483f15e943c2f0cc"
+        }
+      }
+    },
+    "W5": {
+      "class": "W5",
+      "logical": "mixed-period per-region recent and historical revenue and order counts",
+      "boundary_sensitive": true,
+      "sql": {
+        "clickhouse_B2": "SELECT c.c_region, toString(sumIf(f.lo_price, f.lo_orderdate >= toDate('2024-07-01'))) AS recent_revenue, toString(sumIf(f.lo_price, f.lo_orderdate < toDate('2024-07-01'))) AS historical_revenue, count() AS total_orders, countIf(f.lo_orderdate >= toDate('2024-07-01')) AS recent_orders, countIf(f.lo_orderdate < toDate('2024-07-01')) AS historical_orders FROM {db}.lineorder f INNER JOIN {db}.customer c ON f.lo_custkey = c.c_id  GROUP BY c.c_region ORDER BY c.c_region",
+        "trino_B1": "SELECT c.c_region, CAST(sum(CASE WHEN f.lo_orderdate >= DATE '2024-07-01' THEN f.lo_price ELSE CAST(0 AS DECIMAL(12,2)) END) AS VARCHAR) AS recent_revenue, CAST(sum(CASE WHEN f.lo_orderdate < DATE '2024-07-01' THEN f.lo_price ELSE CAST(0 AS DECIMAL(12,2)) END) AS VARCHAR) AS historical_revenue, count(*) AS total_orders, count(CASE WHEN f.lo_orderdate >= DATE '2024-07-01' THEN 1 END) AS recent_orders, count(CASE WHEN f.lo_orderdate < DATE '2024-07-01' THEN 1 END) AS historical_orders FROM lakehouse.{ns}.lineorder f INNER JOIN lakehouse.{ns}.customer c ON f.lo_custkey = c.c_id GROUP BY c.c_region ORDER BY c.c_region",
+        "clickhouse_B3_hot": "SELECT c.c_region, toString(sum(f.lo_price)) AS recent_revenue, count() AS recent_orders FROM {db}.fact_recent f INNER JOIN {db}.customer c ON f.lo_custkey = c.c_id GROUP BY c.c_region ORDER BY c.c_region",
+        "trino_B3_cold": "SELECT c.c_region, CAST(sum(f.lo_price) AS VARCHAR) AS historical_revenue, count(*) AS historical_orders FROM lakehouse.{ns}.lineorder f INNER JOIN lakehouse.{ns}.customer c ON f.lo_custkey = c.c_id WHERE f.lo_orderdate < DATE '2024-07-01' GROUP BY c.c_region ORDER BY c.c_region",
+        "merge": "client-side additive merge of hot and cold aggregates; see workloads.merge_w5"
+      },
+      "oracle": {
+        "100000": {
+          "rows": 5,
+          "fingerprint": "6fdacbce4f217ca8a09d0a15179f39053038a2533c7d7ac8a7c991a5e23966db"
+        },
+        "2000000": {
+          "rows": 5,
+          "fingerprint": "4a7d56b252b14d7b16845a1aa755e5811bbff03027a3434e39a1bad1d4223728"
+        }
+      }
+    }
+  }
+}

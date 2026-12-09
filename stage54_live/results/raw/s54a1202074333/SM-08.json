@@ -1,0 +1,20 @@
+{
+  "duration_s": 0.159769,
+  "error": null,
+  "evidence": {
+    "action_taken": "No catalog was created; production FE configuration was not modified.",
+    "catalogs_observed": [
+      {
+        "catalog": "default_catalog",
+        "type": "Internal"
+      }
+    ],
+    "iceberg_catalogs": [],
+    "operation": "read-only SHOW CATALOGS; external Iceberg catalog access attempted only if registered",
+    "reason": "No Iceberg external catalog is registered in the deployed StarRocks FE.",
+    "service": "starrocks"
+  },
+  "started_at": "2026-12-02T07:44:23.144305+00:00",
+  "status": "unsupported",
+  "test_id": "SM-08"
+}

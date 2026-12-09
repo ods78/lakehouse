@@ -1,0 +1,286 @@
+{
+  "final_published_generation": "g1",
+  "final_rows": {
+    "clickhouse": [
+      [
+        "e910000",
+        "REC-00",
+        1,
+        100,
+        0,
+        "1.0.0",
+        "g1",
+        0,
+        0
+      ],
+      [
+        "e910001",
+        "REC-01",
+        2,
+        101,
+        0,
+        "1.0.0",
+        "g1",
+        0,
+        1
+      ],
+      [
+        "e910002",
+        "REC-02",
+        3,
+        102,
+        0,
+        "1.0.0",
+        "g1",
+        0,
+        2
+      ],
+      [
+        "e910003",
+        "REC-03",
+        4,
+        103,
+        0,
+        "1.0.0",
+        "g1",
+        0,
+        3
+      ],
+      [
+        "e910004",
+        "REC-04",
+        5,
+        104,
+        0,
+        "1.0.0",
+        "g1",
+        0,
+        4
+      ],
+      [
+        "e910005",
+        "REC-05",
+        6,
+        105,
+        0,
+        "1.0.0",
+        "g1",
+        0,
+        5
+      ]
+    ],
+    "trino": [
+      [
+        "e910000",
+        "REC-00n",
+        1,
+        1100,
+        1,
+        "1.0.0",
+        "g0",
+        0,
+        6
+      ],
+      [
+        "e910001",
+        "REC-01n",
+        2,
+        1101,
+        1,
+        "1.0.0",
+        "g0",
+        0,
+        7
+      ],
+      [
+        "e910002",
+        "REC-02n",
+        3,
+        1102,
+        1,
+        "1.0.0",
+        "g0",
+        0,
+        8
+      ],
+      [
+        "e910003",
+        "REC-03n",
+        4,
+        1103,
+        1,
+        "1.0.0",
+        "g0",
+        0,
+        9
+      ],
+      [
+        "e910004",
+        "REC-04n",
+        5,
+        1104,
+        1,
+        "1.0.0",
+        "g0",
+        0,
+        10
+      ],
+      [
+        "e910005",
+        "REC-05n",
+        6,
+        1105,
+        1,
+        "1.0.0",
+        "g0",
+        0,
+        11
+      ]
+    ]
+  },
+  "generation": "g0",
+  "inject": "obsolete_writer",
+  "kafka_verification": {
+    "g1": true,
+    "g2": true,
+    "g2_event_fingerprints": [
+      "ad958c90d45d0a65e79ea345d0dff0c5ecc6d435dc8dca8ba177f6381b57483b",
+      "fdc8ccbfd2deab5dd9eaeb82461ad6d00ddcf97319595c3502a649616126a52c",
+      "3f1837417b65af481222b7c8b874061a950f4ebaf406318e2e44449675301d84",
+      "05fc6e4f0b13e4a431dcbe32cfebcb8b2cf0cbe5874c7d1f566064c89c27d7ef",
+      "ff0a1a485fae86746f2b681964e21b3fe5be283cedb61e3de2c36aa4a8b011ba",
+      "3dd25a40ba50de5af4e34747a3cc88f2fce425df017c825bcc619b1ea18866ee"
+    ],
+    "g2_final_end_offsets": {
+      "0": 12
+    },
+    "g2_initial_end_offsets": {
+      "0": 6
+    },
+    "topic_id": "bD_MsIQ7RzW_ndmIxjFtlw"
+  },
+  "ledger": [
+    [
+      "s54c1205065448-g1",
+      "g1",
+      "PUBLISHED",
+      "PENDING",
+      "VISIBLE",
+      "[]"
+    ],
+    [
+      "s54c1205065448-g0",
+      "g0",
+      "VALIDATED",
+      "PENDING",
+      "HIDDEN",
+      "[]"
+    ],
+    [
+      "s54c1205065448-g0",
+      "g0",
+      "PERSISTED",
+      "PENDING",
+      "HIDDEN",
+      "[]"
+    ],
+    [
+      "s54c1205065448-g0",
+      "g0",
+      "STAGED",
+      "PENDING",
+      "HIDDEN",
+      "[]"
+    ],
+    [
+      "s54c1205065448-g0",
+      "g0",
+      "RECONCILED",
+      "PASS",
+      "HIDDEN",
+      "[]"
+    ],
+    [
+      "s54c1205065448-g0",
+      "g0",
+      "BLOCKED",
+      "PASS",
+      "HIDDEN",
+      "[{\"at\":\"2026-12-05T06:56:03.441213+00:00\",\"failure\":\"obsolete_writer:current=g1:attempted=g0\"}]"
+    ]
+  ],
+  "namespace": "s54c_s54c1205065448_rec_06",
+  "publication": {
+    "failure_history": [
+      {
+        "at": "2026-12-05T06:56:03.441213+00:00",
+        "failure": "obsolete_writer:current=g1:attempted=g0"
+      }
+    ],
+    "final_status": "BLOCKED",
+    "reconciliation_status": "PENDING"
+  },
+  "reconciliation": {
+    "attribute_mismatch": [],
+    "digest_equal": true,
+    "duplicate_mismatch": {},
+    "missing": [],
+    "persistent_digest": "b5275fc9c38956bd01fc7156592a4e88b75f9fd0f45768775f60fafaf36db91f",
+    "staged_digest": "b5275fc9c38956bd01fc7156592a4e88b75f9fd0f45768775f60fafaf36db91f",
+    "unexpected": []
+  },
+  "recoverability": {
+    "current_snapshot_id": "3867086590973977727",
+    "data_file_count": 2,
+    "manifest_count": 1,
+    "objects": [
+      {
+        "head_bytes": 64,
+        "kind": "manifest_list",
+        "path": "lake-iceberg/warehouse/s54c_s54c1205065448_rec_06/events/metadata/snap-7186795213441662538-1-a8b447f1-2cd9-485e-a5a6-d3fd69fe733e.avro",
+        "readable": true
+      },
+      {
+        "head_bytes": 64,
+        "kind": "manifest_list",
+        "path": "lake-iceberg/warehouse/s54c_s54c1205065448_rec_06/events/metadata/snap-3867086590973977727-1-1862a95c-6651-410e-ae93-b17b26787ed6.avro",
+        "readable": true
+      },
+      {
+        "head_bytes": 64,
+        "kind": "manifest",
+        "path": "lake-iceberg/warehouse/s54c_s54c1205065448_rec_06/events/metadata/1862a95c-6651-410e-ae93-b17b26787ed6-m0.avro",
+        "readable": true
+      },
+      {
+        "head_bytes": 64,
+        "kind": "data",
+        "path": "lake-iceberg/warehouse/s54c_s54c1205065448_rec_06/events/data/00000-1-0640a4f6-5b6c-4295-b0c3-033dedc5f9a9-0-00001.parquet",
+        "readable": true
+      },
+      {
+        "head_bytes": 64,
+        "kind": "data",
+        "path": "lake-iceberg/warehouse/s54c_s54c1205065448_rec_06/events/data/00001-2-0640a4f6-5b6c-4295-b0c3-033dedc5f9a9-0-00001.parquet",
+        "readable": true
+      }
+    ],
+    "snapshot_count": 2,
+    "verified": true
+  },
+  "recoveries": [],
+  "run_id": "s54c1205065448",
+  "scenario": "REC-06",
+  "serving_db": "s54c_s54c1205065448_rec_06",
+  "topic": "stage54c.s54c1205065448.events",
+  "trino_snapshots": [
+    [
+      "7186795213441662538",
+      "s3://lake-iceberg/warehouse/s54c_s54c1205065448_rec_06/events/metadata/snap-7186795213441662538-1-a8b447f1-2cd9-485e-a5a6-d3fd69fe733e.avro"
+    ],
+    [
+      "3867086590973977727",
+      "s3://lake-iceberg/warehouse/s54c_s54c1205065448_rec_06/events/metadata/snap-3867086590973977727-1-1862a95c-6651-410e-ae93-b17b26787ed6.avro"
+    ]
+  ]
+}

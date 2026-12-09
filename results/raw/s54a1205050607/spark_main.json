@@ -1,0 +1,432 @@
+{
+  "accepted_rows": [],
+  "adapter_wall_s": 16.96404,
+  "batch_blocked": true,
+  "case_count": 10,
+  "configuration": "Q0",
+  "dataset_result": {
+    "affected_event_ids": [
+      "e900201",
+      "e900202"
+    ],
+    "affected_groups": [
+      "G1"
+    ],
+    "batch_blocked": false,
+    "evaluated": true,
+    "failed": true,
+    "idempotent_duplicates": [],
+    "rules": [
+      {
+        "category": "dataset_integrity",
+        "detail": "transaction_group_unbalanced",
+        "groups": [
+          "G1"
+        ],
+        "rule_id": "DSET_002"
+      }
+    ],
+    "scope": "group"
+  },
+  "dispositions": {
+    "i00": "rejected",
+    "i01": "rejected",
+    "i02": "rejected",
+    "i03": "rejected",
+    "i04": "rejected",
+    "igrpA": "rejected",
+    "igrpB": "rejected",
+    "igrpC": "rejected",
+    "inegA": "rejected",
+    "inegB": "rejected"
+  },
+  "full_normalized_iceberg_output": [],
+  "group": "integrity",
+  "iceberg_count": 0,
+  "iceberg_snapshots": [
+    {
+      "committed_at": "2026-12-05 05:06:28.714000",
+      "snapshot_id": "5755872164326678994",
+      "table": "events"
+    },
+    {
+      "committed_at": "2026-12-05 05:06:29.576000",
+      "snapshot_id": "2098013328232868169",
+      "table": "quarantine"
+    },
+    {
+      "committed_at": "2026-12-05 05:06:29.899000",
+      "snapshot_id": "2103108474619214907",
+      "table": "replay_ledger"
+    },
+    {
+      "committed_at": "2026-12-05 05:06:30.237000",
+      "snapshot_id": "1468955006065545773",
+      "table": "case_dispositions"
+    }
+  ],
+  "namespace": "s54b_s54a1205050607_q0",
+  "phase": "main",
+  "quarantine_rows": [
+    {
+      "case_id": "i00",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "event_id": "e000200",
+      "experiment": "stage54b",
+      "original_payload": {
+        "amount_cents": 100,
+        "case_id": "i00",
+        "correction_version": 0,
+        "customer_id": 1,
+        "event_id": "e000200"
+      },
+      "phase": "main",
+      "rule_ids": [
+        "DSET_002"
+      ],
+      "run_id": "s54a1205050607",
+      "source_offset": 0,
+      "source_partition": 0,
+      "violation_category": "dataset_level_batch"
+    },
+    {
+      "case_id": "i01",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "event_id": "e000201",
+      "experiment": "stage54b",
+      "original_payload": {
+        "amount_cents": 101,
+        "case_id": "i01",
+        "correction_version": 0,
+        "customer_id": 2,
+        "event_id": "e000201"
+      },
+      "phase": "main",
+      "rule_ids": [
+        "DSET_002"
+      ],
+      "run_id": "s54a1205050607",
+      "source_offset": 1,
+      "source_partition": 0,
+      "violation_category": "dataset_level_batch"
+    },
+    {
+      "case_id": "i02",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "event_id": "e000202",
+      "experiment": "stage54b",
+      "original_payload": {
+        "amount_cents": 102,
+        "case_id": "i02",
+        "correction_version": 0,
+        "customer_id": 3,
+        "event_id": "e000202"
+      },
+      "phase": "main",
+      "rule_ids": [
+        "DSET_002"
+      ],
+      "run_id": "s54a1205050607",
+      "source_offset": 2,
+      "source_partition": 0,
+      "violation_category": "dataset_level_batch"
+    },
+    {
+      "case_id": "i03",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "event_id": "e000203",
+      "experiment": "stage54b",
+      "original_payload": {
+        "amount_cents": 103,
+        "case_id": "i03",
+        "correction_version": 0,
+        "customer_id": 4,
+        "event_id": "e000203"
+      },
+      "phase": "main",
+      "rule_ids": [
+        "DSET_002"
+      ],
+      "run_id": "s54a1205050607",
+      "source_offset": 3,
+      "source_partition": 0,
+      "violation_category": "dataset_level_batch"
+    },
+    {
+      "case_id": "i04",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "event_id": "e000204",
+      "experiment": "stage54b",
+      "original_payload": {
+        "amount_cents": 104,
+        "case_id": "i04",
+        "correction_version": 0,
+        "customer_id": 5,
+        "event_id": "e000204"
+      },
+      "phase": "main",
+      "rule_ids": [
+        "DSET_002"
+      ],
+      "run_id": "s54a1205050607",
+      "source_offset": 4,
+      "source_partition": 0,
+      "violation_category": "dataset_level_batch"
+    },
+    {
+      "case_id": "igrpA",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "event_id": "e900201",
+      "experiment": "stage54b",
+      "original_payload": {
+        "amount_cents": 10,
+        "case_id": "igrpA",
+        "correction_version": 0,
+        "customer_id": 60,
+        "event_id": "e900201",
+        "group_total": 100,
+        "transaction_group": "G1"
+      },
+      "phase": "main",
+      "rule_ids": [
+        "DSET_002"
+      ],
+      "run_id": "s54a1205050607",
+      "source_offset": 5,
+      "source_partition": 0,
+      "violation_category": "dataset_level_batch"
+    },
+    {
+      "case_id": "igrpB",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "event_id": "e900202",
+      "experiment": "stage54b",
+      "original_payload": {
+        "amount_cents": 20,
+        "case_id": "igrpB",
+        "correction_version": 0,
+        "customer_id": 61,
+        "event_id": "e900202",
+        "group_total": 100,
+        "transaction_group": "G1"
+      },
+      "phase": "main",
+      "rule_ids": [
+        "DSET_002"
+      ],
+      "run_id": "s54a1205050607",
+      "source_offset": 6,
+      "source_partition": 0,
+      "violation_category": "dataset_level_batch"
+    },
+    {
+      "case_id": "igrpC",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "event_id": "e900203",
+      "experiment": "stage54b",
+      "original_payload": {
+        "amount_cents": 300,
+        "case_id": "igrpC",
+        "correction_version": 0,
+        "customer_id": 62,
+        "event_id": "e900203",
+        "group_total": 300,
+        "transaction_group": "G2"
+      },
+      "phase": "main",
+      "rule_ids": [
+        "DSET_002"
+      ],
+      "run_id": "s54a1205050607",
+      "source_offset": 7,
+      "source_partition": 0,
+      "violation_category": "dataset_level_batch"
+    },
+    {
+      "case_id": "inegA",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "event_id": "e900204",
+      "experiment": "stage54b",
+      "original_payload": {
+        "amount_cents": -5,
+        "case_id": "inegA",
+        "correction_version": 0,
+        "customer_id": 63,
+        "event_id": "e900204"
+      },
+      "phase": "main",
+      "rule_ids": [
+        "DSET_002",
+        "NUM_001"
+      ],
+      "run_id": "s54a1205050607",
+      "source_offset": 8,
+      "source_partition": 0,
+      "violation_category": "dataset_level_batch"
+    },
+    {
+      "case_id": "inegB",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "event_id": "e900205",
+      "experiment": "stage54b",
+      "original_payload": {
+        "amount_cents": -9,
+        "case_id": "inegB",
+        "correction_version": 0,
+        "customer_id": 64,
+        "event_id": "e900205"
+      },
+      "phase": "main",
+      "rule_ids": [
+        "DSET_002",
+        "NUM_001"
+      ],
+      "run_id": "s54a1205050607",
+      "source_offset": 9,
+      "source_partition": 0,
+      "violation_category": "dataset_level_batch"
+    }
+  ],
+  "replay_ledger": [
+    {
+      "case_id": "i00",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "rejected_batch",
+      "event_id": "e000200",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050607",
+      "source_offset": 0,
+      "source_partition": 0
+    },
+    {
+      "case_id": "i01",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "rejected_batch",
+      "event_id": "e000201",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050607",
+      "source_offset": 1,
+      "source_partition": 0
+    },
+    {
+      "case_id": "i02",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "rejected_batch",
+      "event_id": "e000202",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050607",
+      "source_offset": 2,
+      "source_partition": 0
+    },
+    {
+      "case_id": "i03",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "rejected_batch",
+      "event_id": "e000203",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050607",
+      "source_offset": 3,
+      "source_partition": 0
+    },
+    {
+      "case_id": "i04",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "rejected_batch",
+      "event_id": "e000204",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050607",
+      "source_offset": 4,
+      "source_partition": 0
+    },
+    {
+      "case_id": "igrpA",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "rejected_batch",
+      "event_id": "e900201",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050607",
+      "source_offset": 5,
+      "source_partition": 0
+    },
+    {
+      "case_id": "igrpB",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "rejected_batch",
+      "event_id": "e900202",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050607",
+      "source_offset": 6,
+      "source_partition": 0
+    },
+    {
+      "case_id": "igrpC",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "rejected_batch",
+      "event_id": "e900203",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050607",
+      "source_offset": 7,
+      "source_partition": 0
+    },
+    {
+      "case_id": "inegA",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "rejected_batch",
+      "event_id": "e900204",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050607",
+      "source_offset": 8,
+      "source_partition": 0
+    },
+    {
+      "case_id": "inegB",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "rejected_batch",
+      "event_id": "e900205",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050607",
+      "source_offset": 9,
+      "source_partition": 0
+    }
+  ],
+  "run_id": "s54a1205050607",
+  "spark_returncode": 0,
+  "timings_s": {
+    "kafka_read": 5.86470334,
+    "persistent_write": 4.89835959,
+    "query_verification": 1.376520286,
+    "spark_startup": 1.543593231,
+    "validation": 0.000573485
+  },
+  "topic": "stage54b.s54a1205050607.events"
+}

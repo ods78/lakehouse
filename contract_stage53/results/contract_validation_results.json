@@ -1,0 +1,282 @@
+{
+  "status": "blocked",
+  "observation_interval_utc": {
+    "start": "2026-12-01T15:26:58+00:00",
+    "end": "2026-12-01T15:27:00+00:00"
+  },
+  "input_fixture": {
+    "kit_directory": null,
+    "inputs_jsonl": null,
+    "inputs_manifest_sha256": null,
+    "oracle_jsonl": null,
+    "score_py": null,
+    "status": "blocked_missing_fixture"
+  },
+  "configurations": [
+    {
+      "configuration": "C0",
+      "label": "mandatory decoding constraints only",
+      "status": "blocked",
+      "pilot_repetitions": 0,
+      "expected_pilot_repetitions": 5,
+      "input_manifest_sha256": null,
+      "validation_decisions": [],
+      "analytical_visibility": [],
+      "metrics": null,
+      "reason": "Supplied contract_benchmark_kit not present: inputs.jsonl, oracle.jsonl and score.py were not found on the filesystem."
+    },
+    {
+      "configuration": "C1",
+      "label": "structural validation",
+      "status": "blocked",
+      "pilot_repetitions": 0,
+      "expected_pilot_repetitions": 5,
+      "input_manifest_sha256": null,
+      "validation_decisions": [],
+      "analytical_visibility": [],
+      "metrics": null,
+      "reason": "Supplied contract_benchmark_kit not present: inputs.jsonl, oracle.jsonl and score.py were not found on the filesystem."
+    },
+    {
+      "configuration": "C2",
+      "label": "structural and semantic validation",
+      "status": "blocked",
+      "pilot_repetitions": 0,
+      "expected_pilot_repetitions": 5,
+      "input_manifest_sha256": null,
+      "validation_decisions": [],
+      "analytical_visibility": [],
+      "metrics": null,
+      "reason": "Supplied contract_benchmark_kit not present: inputs.jsonl, oracle.jsonl and score.py were not found on the filesystem."
+    }
+  ],
+  "actual_enforcement": [
+    {
+      "item": "supplied_fixture",
+      "category": "input",
+      "status": "blocked_missing_fixture",
+      "evidence": {
+        "kit_directory": null,
+        "inputs_jsonl": null,
+        "inputs_manifest_sha256": null,
+        "oracle_jsonl": null,
+        "score_py": null,
+        "status": "blocked_missing_fixture"
+      },
+      "note": "No inputs.jsonl / oracle.jsonl / score.py found on the filesystem."
+    },
+    {
+      "item": "C0",
+      "category": "configuration",
+      "status": "blocked",
+      "evidence": "fixture unavailable",
+      "note": "No controlled input, oracle or scorer; no run executed."
+    },
+    {
+      "item": "C1",
+      "category": "configuration",
+      "status": "blocked",
+      "evidence": "fixture unavailable",
+      "note": "No controlled input, oracle or scorer; no run executed."
+    },
+    {
+      "item": "C2",
+      "category": "configuration",
+      "status": "blocked",
+      "evidence": "fixture unavailable",
+      "note": "No controlled input, oracle or scorer; no run executed."
+    },
+    {
+      "item": "apicurio",
+      "category": "schema_registry",
+      "status": "not_implemented",
+      "evidence": "no apicurio container; no apicurio image; no apicurio configuration in compose files",
+      "note": "Apicurio is absent from the deployed architecture."
+    },
+    {
+      "item": "confluent_schema_registry",
+      "category": "schema_registry",
+      "status": "configured_but_unused_by_cdc",
+      "evidence": {
+        "compatibilityLevel": "{\"compatibilityLevel\":\"BACKWARD\"}",
+        "subjects": "[]"
+      },
+      "note": "BACKWARD compatibility is configured globally, but no subjects are registered and Debezium uses JsonConverter (not Avro/Protobuf), so it does not enforce CDC payload schemas."
+    },
+    {
+      "item": "debezium_converter",
+      "category": "serialization",
+      "status": "observed",
+      "evidence": {
+        "connector.class": "io.debezium.connector.sqlserver.SqlServerConnector",
+        "value.converter": "org.apache.kafka.connect.json.JsonConverter",
+        "key.converter": "org.apache.kafka.connect.json.JsonConverter",
+        "value.converter.schemas.enable": "true",
+        "key.converter.schemas.enable": "true",
+        "transforms": null,
+        "table.include.list": "dbo.customers",
+        "topic.prefix": "lakehouse",
+        "snapshot.mode": "initial"
+      },
+      "note": "JSON converter with schemas.enable=true; no transforms/SMT keys present."
+    },
+    {
+      "item": "kafka_auto_create_topics",
+      "category": "structural",
+      "status": "observed",
+      "evidence": "KAFKA_AUTO_CREATE_TOPICS_ENABLE=true in docker-compose.ingestion.yml",
+      "note": "Topics are auto-created; no topic-level schema contract enforcement is configured."
+    },
+    {
+      "item": "spark_bronze_from_json",
+      "category": "structural_validation",
+      "status": "permissive_not_contract_validation",
+      "evidence": "from_json(..., DEBEZIUM_VALUE_SCHEMA) with coalesce of before/after",
+      "note": "Malformed records become null fields rather than being rejected or quarantined; no contract decision is recorded."
+    },
+    {
+      "item": "spark_silver_dedup",
+      "category": "identity_handling",
+      "status": "implemented_dedup_not_quarantine",
+      "evidence": "row_number() over customer_id ordered by kafka_offset desc; overwritePartitions",
+      "note": "Deduplicates latest state; does not route invalid or duplicate identities to quarantine."
+    },
+    {
+      "item": "great_expectations_gate",
+      "category": "semantic_validation",
+      "status": "implemented_post_processing_only",
+      "evidence": "non-null id/name/email and email regex on lakehouse.silver.customers; pandas fallback",
+      "note": "Runs after silver is written; it gates dbt but does not prevent bronze/silver publication and has no quarantine."
+    },
+    {
+      "item": "dq_gate_trigger",
+      "category": "semantic_validation",
+      "status": "observed",
+      "evidence": "DQ PythonOperator uses TriggerRule.ALL_DONE",
+      "note": "DQ executes after upstream tasks regardless of their state; failing DQ raises, so downstream dbt is not run by default trigger rule."
+    },
+    {
+      "item": "dbt_tests",
+      "category": "semantic_validation",
+      "status": "not_implemented",
+      "evidence": [
+        "processing/dbt/dbt_project.yml",
+        "processing/dbt/models/marts/dim_customers.sql",
+        "processing/dbt/models/staging/stg_customers.sql",
+        "processing/dbt/profiles.yml"
+      ],
+      "note": "No schema.yml / generic tests found; dbt only transforms staging and marts."
+    },
+    {
+      "item": "quarantine_routing",
+      "category": "quarantine",
+      "status": "not_implemented",
+      "evidence": "none found",
+      "note": "No quarantine topic/table/path is configured in the deployed architecture."
+    },
+    {
+      "item": "direct_kafka_to_clickhouse",
+      "category": "publication_boundary",
+      "status": "not_currently_implemented",
+      "evidence": {
+        "kafka_engine_tables": "",
+        "benchcdc_topics_present": false,
+        "historical_script_reference": "bench.cdc_orders / benchcdc topic present only in benchmarks/phase2_cdc_ingestion.py"
+      },
+      "note": "The direct path was a temporary benchmark mechanism; no persistent Kafka-engine consumer exists now."
+    },
+    {
+      "item": "replay",
+      "category": "replay",
+      "status": "partial_capability_not_procedure",
+      "evidence": "bronze_cdc.py filters kafka_offset > max stored offset; DAG docstring mentions idempotent re-runs",
+      "note": "Kafka retention enables re-read, but no documented replay procedure, checkpoint contract, or corrected-event replay path exists."
+    },
+    {
+      "item": "analytical_interfaces_validated",
+      "category": "interface",
+      "status": "validated_by_stage_52_functional_suite",
+      "evidence": [
+        "container_runtime",
+        "postgres_databases",
+        "docker_network",
+        "mssql_cdc_source",
+        "debezium_connector",
+        "kafka_cdc_topic",
+        "live_cdc_event",
+        "schema_registry",
+        "ceph_cluster",
+        "ceph_s3_buckets",
+        "s3_object_roundtrip",
+        "clickhouse_query",
+        "clickhouse_table_io",
+        "clickhouse_cold_policy",
+        "iceberg_rest_catalog",
+        "spark_iceberg_bronze_silver",
+        "trino_reads_iceberg",
+        "trino_engine",
+        "trino_opa_enforced",
+        "starrocks_table_io",
+        "airflow_api_dags",
+        "superset_health",
+        "mlflow_experiment",
+        "jupyterhub_api",
+        "keycloak_realm",
+        "vault_kv_roundtrip",
+        "opa_policy_decisions",
+        "prometheus_scraping",
+        "loki_log_ingestion",
+        "grafana_health",
+        "openmetadata_api",
+        "haproxy_routing"
+      ],
+      "note": "These are current functional checks, not proof of historical benchmark participation."
+    },
+    {
+      "item": "starrocks_iceberg_catalog",
+      "category": "interface",
+      "status": "not_implemented",
+      "evidence": "SHOW CATALOGS returns only default_catalog",
+      "note": "No Iceberg external catalog registered in StarRocks FE."
+    },
+    {
+      "item": "trino_opa_acl",
+      "category": "interface",
+      "status": "validated_by_stage_52_functional_suite",
+      "evidence": "OPA policy grants admins/analyst reads and denies guest/analyst writes",
+      "note": "Access control is enforced for Trino; it is not a data contract validator."
+    },
+    {
+      "item": "iceberg_schema_evolution",
+      "category": "schema_contract",
+      "status": "capability_without_policy",
+      "evidence": "Iceberg REST catalog with JDBC backend; no compatibility policy configured",
+      "note": "Format supports evolution; no contract policy or enforcement is configured."
+    }
+  ],
+  "summary": {
+    "implemented": [
+      "spark_silver_dedup",
+      "great_expectations_gate"
+    ],
+    "not_implemented": [
+      "apicurio",
+      "dbt_tests",
+      "quarantine_routing",
+      "starrocks_iceberg_catalog"
+    ],
+    "blocked": [
+      "C0",
+      "C1",
+      "C2"
+    ],
+    "provisional_or_configured_but_unused": [
+      "confluent_schema_registry",
+      "spark_bronze_from_json",
+      "direct_kafka_to_clickhouse",
+      "replay",
+      "iceberg_schema_evolution"
+    ]
+  },
+  "no_fabrication_statement": "No pilot repetition, score, or visibility decision was recorded because the fixture was unavailable."
+}

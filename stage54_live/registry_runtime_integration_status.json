@@ -1,0 +1,11 @@
+{
+  "conclusion": "Schema Registry compatibility was verified in Stage 5.4.A only. This phase does not claim registry-enforced runtime validation.",
+  "evidence": "Stage 5.4.B Spark jobs consume raw JSON strings from Kafka with json.loads; no Schema Registry serializer/deserializer or subject lookup is on the runtime path.",
+  "generated_at": "2026-12-05T05:10:26.916386+00:00",
+  "runtime_registry_enforcement": false,
+  "runtime_serialization": "plain_json_kafka_value",
+  "separate_compatibility_test": {
+    "source": "Stage 5.4.A SM-02 (isolated subject, BACKWARD compatibility)",
+    "status": "passed"
+  }
+}

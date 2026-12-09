@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "experiment_id": null,
+  "environment_id": "env-capture-20261201-01",
+  "capture_date_utc": "2026-12-01T10:06:06.060775+00:00",
+  "historical_environment_verified": false,
+  "baseline": null,
+  "hosts": [
+    {
+      "alias": "host-01-provisional",
+      "capture_refs": [
+        "host.json",
+        "host (1).json"
+      ],
+      "observed_hardware": {
+        "os": "Linux",
+        "kernel": "6.8.0-138-generic",
+        "architecture": "x86_64",
+        "cpu_model": "Intel(R) Xeon(R) Platinum 8380 CPU @ 2.30GHz",
+        "logical_cpus_visible": 32,
+        "affinity_cpu_count": 32,
+        "memory_bytes_reported": 135064330240
+      },
+      "visible_disk_bytes": 536870912000,
+      "runtime_observed": "docker",
+      "runtime_version": "29.10.0",
+      "observed_container_count": 13
+    }
+  ],
+  "orchestrator": {
+    "name": null,
+    "version": null
+  },
+  "services": [],
+  "network": {
+    "bandwidth_bps": null,
+    "measured_rtt_ms": null,
+    "topology_description": null
+  },
+  "workload": {
+    "generator_host_alias": null,
+    "dataset_manifest_sha256": null,
+    "query_bundle_sha256": null,
+    "cache_policy": null,
+    "measurement_boundary": null,
+    "clock_sync_method": null
+  },
+  "resource_budget": {
+    "cpu_cores": null,
+    "memory_bytes": null,
+    "persistent_storage_bytes": null,
+    "shared_services_accounting": null
+  },
+  "reported_original_parameters": {
+    "debezium_version": "2.7.3",
+    "k6_version": "0.57.0",
+    "kafka_partitions": 1,
+    "clickhouse_consumers": 1,
+    "debezium_max_batch_size": 2000,
+    "debezium_poll_interval_ms": 500,
+    "sql_server_capture_poll_seconds": 5,
+    "clickhouse_flush_interval_ms": 1000,
+    "destination_engine": "MergeTree"
+  },
+  "architecture_only_parameters": {
+    "spark_version": "3.5",
+    "iceberg_table_format_version": 2
+  },
+  "artifact_hashes": [
+    {
+      "file": "host.json",
+      "sha256": "4c047f140aab8958257d31fcca0a56c5bff1b54c34177d96e217a5006bb13391"
+    },
+    {
+      "file": "host (1).json",
+      "sha256": "26396b3fc5216610990ba5d67d0bc618bd7ca191fd142bae61b12117e7242d2b"
+    }
+  ],
+  "deviations_from_original": [],
+  "review_status": "incomplete",
+  "capture_notes": [
+    "Two captures have identical visible hardware and block devices; treated provisionally as one host, identity not established.",
+    "Both supplied checksums match.",
+    "No explicit CPU or memory limits reported by Docker inspection for 13 containers; effective inherited constraints unknown.",
+    "Docker runtime is not proof of orchestration platform.",
+    "Current capture does not establish historical benchmark environment."
+  ]
+}

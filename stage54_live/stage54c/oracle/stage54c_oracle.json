@@ -1,0 +1,133 @@
+{
+  "DSET_003": {
+    "corrected": {
+      "accepted": [
+        "d3c1",
+        "d3c2"
+      ],
+      "blocked": false,
+      "final_values": {
+        "e930005": 250,
+        "e930006": 200
+      }
+    },
+    "invalid": {
+      "accepted": [],
+      "blocked": true,
+      "final_values": {}
+    },
+    "unsafe_partial": {
+      "accepted": [],
+      "blocked": true,
+      "final_values": {},
+      "note": "Whole batch must be blocked; no subset may be published."
+    },
+    "valid": {
+      "accepted": [
+        "d3v0",
+        "d3v1"
+      ],
+      "blocked": false,
+      "final_values": {
+        "e930001": 100,
+        "e930002": 200
+      }
+    }
+  },
+  "REC-01": {
+    "blocked": false,
+    "final_generation": "g2",
+    "intermediate": {
+      "normal_publication": true
+    },
+    "published_event_count": 6
+  },
+  "REC-02": {
+    "blocked": true,
+    "final_generation": "g1",
+    "intermediate": {
+      "no_iceberg_commit_for_g2": true,
+      "previous_generation_retained": true
+    },
+    "published_event_count": 6
+  },
+  "REC-03": {
+    "blocked": false,
+    "final_generation": "g2",
+    "intermediate": {
+      "iceberg_committed_before_failure": true,
+      "previous_generation_retained": true,
+      "serving_not_written_before_failure": true
+    },
+    "published_event_count": 6
+  },
+  "REC-04": {
+    "blocked": false,
+    "final_generation": "g2",
+    "intermediate": {
+      "partial_staging_not_exposed": true,
+      "previous_generation_retained": true
+    },
+    "published_event_count": 6
+  },
+  "REC-05": {
+    "blocked": false,
+    "final_generation": "g2",
+    "intermediate": {
+      "previous_generation_retained": true,
+      "serving_staged_not_visible": true
+    },
+    "published_event_count": 6
+  },
+  "REC-06": {
+    "blocked": true,
+    "final_generation": "g1",
+    "intermediate": {
+      "obsolete_writer_rejected": true,
+      "previous_generation_retained": true
+    },
+    "published_event_count": 6
+  },
+  "REC-07": {
+    "blocked": false,
+    "final_generation": "g2",
+    "intermediate": {
+      "no_duplicate_effects": true,
+      "repeated_recovery_idempotent": true
+    },
+    "published_event_count": 6
+  },
+  "RET-01": {
+    "decision": "remove",
+    "persistent_reconstructable": true,
+    "serving_after": 0
+  },
+  "RET-02": {
+    "decision": "defer",
+    "persistent_reconstructable": null,
+    "serving_after": 5
+  },
+  "RET-03": {
+    "decision": "defer",
+    "persistent_reconstructable": null,
+    "serving_after": 5
+  },
+  "RET-04": {
+    "decision": "defer",
+    "persistent_reconstructable": null,
+    "serving_after": 5
+  },
+  "RET-05": {
+    "decision": "defer",
+    "persistent_reconstructable": null,
+    "serving_after": 5
+  },
+  "RET-06": {
+    "decision": "remove",
+    "persistent_reconstructable": true,
+    "reconstructed_rows": 5,
+    "serving_after": 0
+  },
+  "independent": true,
+  "predeclared_before_execution": true
+}

@@ -1,0 +1,113 @@
+{
+  "configurations": {
+    "C0": "mandatory decoding only",
+    "C1": "structural validation",
+    "C2": "structural + semantic + dataset validation"
+  },
+  "generated_at": "2026-12-05T05:10:26.886771+00:00",
+  "oracle_sha256": "ca15df72fe5d2a14a064a3d9b12d9f10a61f1dfd62ddb97039091ba0857e033a",
+  "runs": [
+    {
+      "all_checks_pass": true,
+      "case_count": 40,
+      "checks": {
+        "all_cases_accounted": true,
+        "ceph_metadata_objects_verified": true,
+        "dispositions_match_independent_oracle": true,
+        "final_values_and_multiplicities_match": true,
+        "iceberg_clickhouse_trino_outputs_identical": true,
+        "kafka_partition_offset_captured": true,
+        "snapshots_recorded_in_spark_and_trino": true
+      },
+      "configuration": "C0",
+      "dispositions": {
+        "accepted": 40
+      },
+      "expected_dispositions": {
+        "accepted": 40
+      },
+      "raw_dir": "results/raw/s54a1205050440",
+      "run_id": "s54a1205050440",
+      "timings_s": {
+        "kafka_produce_consume": 7.062098,
+        "kafka_read": 6.122253304,
+        "persistent_write": 5.277642315,
+        "query_verification": 2.163858635,
+        "serving_write_and_read": 0.066147,
+        "spark_startup": 1.59023679,
+        "trino_query_verification": 0.148685,
+        "validation": 0.000432521
+      }
+    },
+    {
+      "all_checks_pass": true,
+      "case_count": 40,
+      "checks": {
+        "all_cases_accounted": true,
+        "ceph_metadata_objects_verified": true,
+        "dispositions_match_independent_oracle": true,
+        "final_values_and_multiplicities_match": true,
+        "iceberg_clickhouse_trino_outputs_identical": true,
+        "kafka_partition_offset_captured": true,
+        "snapshots_recorded_in_spark_and_trino": true
+      },
+      "configuration": "C1",
+      "dispositions": {
+        "accepted": 27,
+        "quarantined": 12,
+        "superseded": 1
+      },
+      "expected_dispositions": {
+        "accepted": 27,
+        "quarantined": 12,
+        "superseded": 1
+      },
+      "raw_dir": "results/raw/s54a1205050509",
+      "run_id": "s54a1205050509",
+      "timings_s": {
+        "kafka_produce_consume": 6.997936,
+        "kafka_read": 6.087067646,
+        "persistent_write": 5.145092814,
+        "query_verification": 2.11177547,
+        "serving_write_and_read": 0.041746,
+        "spark_startup": 1.644906084,
+        "trino_query_verification": 0.168719,
+        "validation": 0.001838274
+      }
+    },
+    {
+      "all_checks_pass": true,
+      "case_count": 40,
+      "checks": {
+        "all_cases_accounted": true,
+        "ceph_metadata_objects_verified": true,
+        "dispositions_match_independent_oracle": true,
+        "final_values_and_multiplicities_match": true,
+        "iceberg_clickhouse_trino_outputs_identical": true,
+        "kafka_partition_offset_captured": true,
+        "snapshots_recorded_in_spark_and_trino": true
+      },
+      "configuration": "C2",
+      "dispositions": {
+        "accepted": 13,
+        "quarantined": 27
+      },
+      "expected_dispositions": {
+        "accepted": 13,
+        "quarantined": 27
+      },
+      "raw_dir": "results/raw/s54a1205050538",
+      "run_id": "s54a1205050538",
+      "timings_s": {
+        "kafka_produce_consume": 7.085325,
+        "kafka_read": 6.170657958,
+        "persistent_write": 5.290322867,
+        "query_verification": 2.096317499,
+        "serving_write_and_read": 0.049778,
+        "spark_startup": 1.650560056,
+        "trino_query_verification": 0.145079,
+        "validation": 0.000776103
+      }
+    }
+  ]
+}

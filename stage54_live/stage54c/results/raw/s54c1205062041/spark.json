@@ -1,0 +1,161 @@
+{
+  "accepted_count": 5,
+  "accepted_rows": [
+    {
+      "amount_cents": 200,
+      "case_id": "ret0",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "customer_id": 1,
+      "event_id": "e920000",
+      "publication_generation": "g1",
+      "source_offset": 0,
+      "source_partition": 0
+    },
+    {
+      "amount_cents": 201,
+      "case_id": "ret1",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "customer_id": 2,
+      "event_id": "e920001",
+      "publication_generation": "g1",
+      "source_offset": 1,
+      "source_partition": 0
+    },
+    {
+      "amount_cents": 202,
+      "case_id": "ret2",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "customer_id": 3,
+      "event_id": "e920002",
+      "publication_generation": "g1",
+      "source_offset": 2,
+      "source_partition": 0
+    },
+    {
+      "amount_cents": 203,
+      "case_id": "ret3",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "customer_id": 4,
+      "event_id": "e920003",
+      "publication_generation": "g1",
+      "source_offset": 3,
+      "source_partition": 0
+    },
+    {
+      "amount_cents": 204,
+      "case_id": "ret4",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "customer_id": 5,
+      "event_id": "e920004",
+      "publication_generation": "g1",
+      "source_offset": 4,
+      "source_partition": 0
+    }
+  ],
+  "adapter_wall_s": 17.898140709,
+  "batch_blocked": false,
+  "configuration": "C2",
+  "current_snapshot_id": "8120079134685094980",
+  "data_files": [
+    [
+      "s3://lake-iceberg/warehouse/s54c_s54c1205062041_ret/events/data/00000-1-09993f77-265c-4d29-8ffc-864b82b3446e-0-00001.parquet",
+      2
+    ],
+    [
+      "s3://lake-iceberg/warehouse/s54c_s54c1205062041_ret/events/data/00001-2-09993f77-265c-4d29-8ffc-864b82b3446e-0-00001.parquet",
+      3
+    ]
+  ],
+  "dataset_result": {
+    "affected_event_ids": [],
+    "affected_groups": [],
+    "batch_blocked": false,
+    "evaluated": true,
+    "failed": false,
+    "idempotent_duplicates": [],
+    "rules": [],
+    "scope": "none"
+  },
+  "full_iceberg_output": [
+    [
+      "e920000",
+      "ret0",
+      1,
+      200,
+      0,
+      "1.0.0",
+      "g1",
+      0,
+      0
+    ],
+    [
+      "e920001",
+      "ret1",
+      2,
+      201,
+      0,
+      "1.0.0",
+      "g1",
+      0,
+      1
+    ],
+    [
+      "e920002",
+      "ret2",
+      3,
+      202,
+      0,
+      "1.0.0",
+      "g1",
+      0,
+      2
+    ],
+    [
+      "e920003",
+      "ret3",
+      4,
+      203,
+      0,
+      "1.0.0",
+      "g1",
+      0,
+      3
+    ],
+    [
+      "e920004",
+      "ret4",
+      5,
+      204,
+      0,
+      "1.0.0",
+      "g1",
+      0,
+      4
+    ]
+  ],
+  "generation": "g1",
+  "manifests": [
+    "s3://lake-iceberg/warehouse/s54c_s54c1205062041_ret/events/metadata/18193224-caa5-4778-b38f-825d6194cde2-m0.avro"
+  ],
+  "namespace": "s54c_s54c1205062041_ret",
+  "run_id": "s54c1205062041",
+  "snapshots": [
+    {
+      "manifest_list": "s3://lake-iceberg/warehouse/s54c_s54c1205062041_ret/events/metadata/snap-8120079134685094980-1-18193224-caa5-4778-b38f-825d6194cde2.avro",
+      "snapshot_id": "8120079134685094980"
+    }
+  ],
+  "spark_returncode": 0,
+  "timings_s": {
+    "kafka_read": 6.232048061,
+    "persistent_write": 4.369200429,
+    "query_verification": 2.27871376,
+    "spark_startup": 1.675227186,
+    "validation": 0.0
+  }
+}

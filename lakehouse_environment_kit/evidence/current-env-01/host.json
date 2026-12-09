@@ -1,0 +1,631 @@
+{
+  "schema_version": 1,
+  "collected_at_utc": "2026-12-01T11:57:34.532711+00:00",
+  "scope": "current execution environment; not historical benchmark proof",
+  "host": {
+    "os": "Linux",
+    "kernel": "6.8.0-138-generic",
+    "architecture": "x86_64",
+    "cpu_model": "Intel(R) Xeon(R) Platinum 8380 CPU @ 2.30GHz",
+    "logical_cpus_visible": 32,
+    "affinity_cpu_count": 32,
+    "memory_bytes_reported": 135064330240,
+    "cgroup_v2": {
+      "cpu.max": null,
+      "memory.max": null,
+      "cpuset.cpus.effective": "0-31"
+    }
+  },
+  "block_devices": [
+    {
+      "type": "loop",
+      "size": 4096,
+      "rota": true
+    },
+    {
+      "type": "loop",
+      "size": 70086656,
+      "rota": true
+    },
+    {
+      "type": "loop",
+      "size": 77635584,
+      "rota": true
+    },
+    {
+      "type": "loop",
+      "size": 109625344,
+      "rota": true
+    },
+    {
+      "type": "loop",
+      "size": 110305280,
+      "rota": true
+    },
+    {
+      "type": "loop",
+      "size": 58183680,
+      "rota": true
+    },
+    {
+      "type": "loop",
+      "size": 58200064,
+      "rota": true
+    },
+    {
+      "type": "loop",
+      "size": 607064064,
+      "rota": true
+    },
+    {
+      "type": "loop",
+      "size": 66883584,
+      "rota": true
+    },
+    {
+      "type": "loop",
+      "size": 14082048,
+      "rota": true
+    },
+    {
+      "type": "loop",
+      "size": 77574144,
+      "rota": true
+    },
+    {
+      "type": "loop",
+      "size": 287997952,
+      "rota": true
+    },
+    {
+      "type": "loop",
+      "size": 70033408,
+      "rota": true
+    },
+    {
+      "type": "loop",
+      "size": 335745024,
+      "rota": true
+    },
+    {
+      "type": "loop",
+      "size": 331182080,
+      "rota": true
+    },
+    {
+      "type": "loop",
+      "size": 603426816,
+      "rota": true
+    },
+    {
+      "type": "loop",
+      "size": 275025920,
+      "rota": true
+    },
+    {
+      "type": "loop",
+      "size": 366682112,
+      "rota": true
+    },
+    {
+      "type": "loop",
+      "size": 260841472,
+      "rota": true
+    },
+    {
+      "type": "loop",
+      "size": 557187072,
+      "rota": true
+    },
+    {
+      "type": "loop",
+      "size": 557309952,
+      "rota": true
+    },
+    {
+      "type": "loop",
+      "size": 645951488,
+      "rota": true
+    },
+    {
+      "type": "loop",
+      "size": 360464384,
+      "rota": true
+    },
+    {
+      "type": "loop",
+      "size": 645951488,
+      "rota": true
+    },
+    {
+      "type": "loop",
+      "size": 85209088,
+      "rota": true
+    },
+    {
+      "type": "loop",
+      "size": 96141312,
+      "rota": true
+    },
+    {
+      "type": "loop",
+      "size": 225185792,
+      "rota": true
+    },
+    {
+      "type": "loop",
+      "size": 226209792,
+      "rota": true
+    },
+    {
+      "type": "loop",
+      "size": 300318720,
+      "rota": true
+    },
+    {
+      "type": "loop",
+      "size": 14082048,
+      "rota": true
+    },
+    {
+      "type": "loop",
+      "size": 23609344,
+      "rota": true
+    },
+    {
+      "type": "loop",
+      "size": 421507072,
+      "rota": true
+    },
+    {
+      "type": "loop",
+      "size": 414167040,
+      "rota": true
+    },
+    {
+      "type": "loop",
+      "size": 12537856,
+      "rota": true
+    },
+    {
+      "type": "loop",
+      "size": 90906624,
+      "rota": true
+    },
+    {
+      "type": "loop",
+      "size": 12161024,
+      "rota": true
+    },
+    {
+      "type": "loop",
+      "size": 66895872,
+      "rota": true
+    },
+    {
+      "type": "loop",
+      "size": 46882816,
+      "rota": true
+    },
+    {
+      "type": "loop",
+      "size": 847872,
+      "rota": true
+    },
+    {
+      "type": "loop",
+      "size": 847872,
+      "rota": true
+    },
+    {
+      "type": "loop",
+      "size": 34091008,
+      "rota": true
+    },
+    {
+      "type": "disk",
+      "size": 536870912000,
+      "rota": true
+    },
+    {
+      "type": "part",
+      "size": 536870912,
+      "rota": true
+    },
+    {
+      "type": "part",
+      "size": 536331943936,
+      "rota": true
+    },
+    {
+      "type": "rom",
+      "size": 1073741312,
+      "rota": true
+    },
+    {
+      "type": "lvm",
+      "size": 535272882176,
+      "rota": true
+    },
+    {
+      "type": "lvm",
+      "size": 1023410176,
+      "rota": true
+    }
+  ],
+  "runtime": {
+    "selected": "docker",
+    "version": "29.10.0",
+    "containers": [
+      {
+        "alias": "container-001",
+        "nano_cpus": 0,
+        "memory_limit_bytes": 0,
+        "cpu_quota_us": 0,
+        "cpu_period_us": 0,
+        "cpuset": ""
+      },
+      {
+        "alias": "container-002",
+        "nano_cpus": 0,
+        "memory_limit_bytes": 0,
+        "cpu_quota_us": 0,
+        "cpu_period_us": 0,
+        "cpuset": ""
+      },
+      {
+        "alias": "container-003",
+        "nano_cpus": 0,
+        "memory_limit_bytes": 0,
+        "cpu_quota_us": 0,
+        "cpu_period_us": 0,
+        "cpuset": ""
+      },
+      {
+        "alias": "container-004",
+        "nano_cpus": 0,
+        "memory_limit_bytes": 0,
+        "cpu_quota_us": 0,
+        "cpu_period_us": 0,
+        "cpuset": ""
+      },
+      {
+        "alias": "container-005",
+        "nano_cpus": 0,
+        "memory_limit_bytes": 0,
+        "cpu_quota_us": 0,
+        "cpu_period_us": 0,
+        "cpuset": ""
+      },
+      {
+        "alias": "container-006",
+        "nano_cpus": 0,
+        "memory_limit_bytes": 0,
+        "cpu_quota_us": 0,
+        "cpu_period_us": 0,
+        "cpuset": ""
+      },
+      {
+        "alias": "container-007",
+        "nano_cpus": 0,
+        "memory_limit_bytes": 0,
+        "cpu_quota_us": 0,
+        "cpu_period_us": 0,
+        "cpuset": ""
+      },
+      {
+        "alias": "container-008",
+        "nano_cpus": 0,
+        "memory_limit_bytes": 0,
+        "cpu_quota_us": 0,
+        "cpu_period_us": 0,
+        "cpuset": ""
+      },
+      {
+        "alias": "container-009",
+        "nano_cpus": 0,
+        "memory_limit_bytes": 0,
+        "cpu_quota_us": 0,
+        "cpu_period_us": 0,
+        "cpuset": ""
+      },
+      {
+        "alias": "container-010",
+        "nano_cpus": 0,
+        "memory_limit_bytes": 0,
+        "cpu_quota_us": 0,
+        "cpu_period_us": 0,
+        "cpuset": ""
+      },
+      {
+        "alias": "container-011",
+        "nano_cpus": 0,
+        "memory_limit_bytes": 0,
+        "cpu_quota_us": 0,
+        "cpu_period_us": 0,
+        "cpuset": ""
+      },
+      {
+        "alias": "container-012",
+        "nano_cpus": 0,
+        "memory_limit_bytes": 0,
+        "cpu_quota_us": 0,
+        "cpu_period_us": 0,
+        "cpuset": ""
+      },
+      {
+        "alias": "container-013",
+        "nano_cpus": 0,
+        "memory_limit_bytes": 0,
+        "cpu_quota_us": 0,
+        "cpu_period_us": 0,
+        "cpuset": ""
+      },
+      {
+        "alias": "container-014",
+        "nano_cpus": 0,
+        "memory_limit_bytes": 0,
+        "cpu_quota_us": 0,
+        "cpu_period_us": 0,
+        "cpuset": ""
+      },
+      {
+        "alias": "container-015",
+        "nano_cpus": 0,
+        "memory_limit_bytes": 0,
+        "cpu_quota_us": 0,
+        "cpu_period_us": 0,
+        "cpuset": ""
+      },
+      {
+        "alias": "container-016",
+        "nano_cpus": 0,
+        "memory_limit_bytes": 0,
+        "cpu_quota_us": 0,
+        "cpu_period_us": 0,
+        "cpuset": ""
+      },
+      {
+        "alias": "container-017",
+        "nano_cpus": 0,
+        "memory_limit_bytes": 0,
+        "cpu_quota_us": 0,
+        "cpu_period_us": 0,
+        "cpuset": ""
+      },
+      {
+        "alias": "container-018",
+        "nano_cpus": 0,
+        "memory_limit_bytes": 0,
+        "cpu_quota_us": 0,
+        "cpu_period_us": 0,
+        "cpuset": ""
+      },
+      {
+        "alias": "container-019",
+        "nano_cpus": 0,
+        "memory_limit_bytes": 0,
+        "cpu_quota_us": 0,
+        "cpu_period_us": 0,
+        "cpuset": ""
+      },
+      {
+        "alias": "container-020",
+        "nano_cpus": 0,
+        "memory_limit_bytes": 0,
+        "cpu_quota_us": 0,
+        "cpu_period_us": 0,
+        "cpuset": ""
+      },
+      {
+        "alias": "container-021",
+        "nano_cpus": 0,
+        "memory_limit_bytes": 0,
+        "cpu_quota_us": 0,
+        "cpu_period_us": 0,
+        "cpuset": ""
+      },
+      {
+        "alias": "container-022",
+        "nano_cpus": 0,
+        "memory_limit_bytes": 0,
+        "cpu_quota_us": 0,
+        "cpu_period_us": 0,
+        "cpuset": ""
+      },
+      {
+        "alias": "container-023",
+        "nano_cpus": 0,
+        "memory_limit_bytes": 0,
+        "cpu_quota_us": 0,
+        "cpu_period_us": 0,
+        "cpuset": ""
+      },
+      {
+        "alias": "container-024",
+        "nano_cpus": 0,
+        "memory_limit_bytes": 0,
+        "cpu_quota_us": 0,
+        "cpu_period_us": 0,
+        "cpuset": ""
+      },
+      {
+        "alias": "container-025",
+        "nano_cpus": 0,
+        "memory_limit_bytes": 0,
+        "cpu_quota_us": 0,
+        "cpu_period_us": 0,
+        "cpuset": ""
+      },
+      {
+        "alias": "container-026",
+        "nano_cpus": 0,
+        "memory_limit_bytes": 0,
+        "cpu_quota_us": 0,
+        "cpu_period_us": 0,
+        "cpuset": ""
+      },
+      {
+        "alias": "container-027",
+        "nano_cpus": 0,
+        "memory_limit_bytes": 0,
+        "cpu_quota_us": 0,
+        "cpu_period_us": 0,
+        "cpuset": ""
+      },
+      {
+        "alias": "container-028",
+        "nano_cpus": 0,
+        "memory_limit_bytes": 0,
+        "cpu_quota_us": 0,
+        "cpu_period_us": 0,
+        "cpuset": ""
+      },
+      {
+        "alias": "container-029",
+        "nano_cpus": 0,
+        "memory_limit_bytes": 0,
+        "cpu_quota_us": 0,
+        "cpu_period_us": 0,
+        "cpuset": ""
+      },
+      {
+        "alias": "container-030",
+        "nano_cpus": 0,
+        "memory_limit_bytes": 0,
+        "cpu_quota_us": 0,
+        "cpu_period_us": 0,
+        "cpuset": ""
+      },
+      {
+        "alias": "container-031",
+        "nano_cpus": 0,
+        "memory_limit_bytes": 0,
+        "cpu_quota_us": 0,
+        "cpu_period_us": 0,
+        "cpuset": ""
+      },
+      {
+        "alias": "container-032",
+        "nano_cpus": 0,
+        "memory_limit_bytes": 0,
+        "cpu_quota_us": 0,
+        "cpu_period_us": 0,
+        "cpuset": ""
+      },
+      {
+        "alias": "container-033",
+        "nano_cpus": 0,
+        "memory_limit_bytes": 0,
+        "cpu_quota_us": 0,
+        "cpu_period_us": 0,
+        "cpuset": ""
+      },
+      {
+        "alias": "container-034",
+        "nano_cpus": 0,
+        "memory_limit_bytes": 0,
+        "cpu_quota_us": 0,
+        "cpu_period_us": 0,
+        "cpuset": ""
+      },
+      {
+        "alias": "container-035",
+        "nano_cpus": 0,
+        "memory_limit_bytes": 0,
+        "cpu_quota_us": 0,
+        "cpu_period_us": 0,
+        "cpuset": ""
+      },
+      {
+        "alias": "container-036",
+        "nano_cpus": 0,
+        "memory_limit_bytes": 0,
+        "cpu_quota_us": 0,
+        "cpu_period_us": 0,
+        "cpuset": ""
+      },
+      {
+        "alias": "container-037",
+        "nano_cpus": 0,
+        "memory_limit_bytes": 0,
+        "cpu_quota_us": 0,
+        "cpu_period_us": 0,
+        "cpuset": ""
+      },
+      {
+        "alias": "container-038",
+        "nano_cpus": 0,
+        "memory_limit_bytes": 0,
+        "cpu_quota_us": 0,
+        "cpu_period_us": 0,
+        "cpuset": ""
+      },
+      {
+        "alias": "container-039",
+        "nano_cpus": 0,
+        "memory_limit_bytes": 0,
+        "cpu_quota_us": 0,
+        "cpu_period_us": 0,
+        "cpuset": ""
+      },
+      {
+        "alias": "container-040",
+        "nano_cpus": 0,
+        "memory_limit_bytes": 0,
+        "cpu_quota_us": 0,
+        "cpu_period_us": 0,
+        "cpuset": ""
+      },
+      {
+        "alias": "container-041",
+        "nano_cpus": 0,
+        "memory_limit_bytes": 0,
+        "cpu_quota_us": 0,
+        "cpu_period_us": 0,
+        "cpuset": ""
+      },
+      {
+        "alias": "container-042",
+        "nano_cpus": 0,
+        "memory_limit_bytes": 0,
+        "cpu_quota_us": 0,
+        "cpu_period_us": 0,
+        "cpuset": ""
+      },
+      {
+        "alias": "container-043",
+        "nano_cpus": 0,
+        "memory_limit_bytes": 0,
+        "cpu_quota_us": 0,
+        "cpu_period_us": 0,
+        "cpuset": ""
+      },
+      {
+        "alias": "container-044",
+        "nano_cpus": 0,
+        "memory_limit_bytes": 0,
+        "cpu_quota_us": 0,
+        "cpu_period_us": 0,
+        "cpuset": ""
+      },
+      {
+        "alias": "container-045",
+        "nano_cpus": 0,
+        "memory_limit_bytes": 0,
+        "cpu_quota_us": 0,
+        "cpu_period_us": 0,
+        "cpuset": ""
+      },
+      {
+        "alias": "container-046",
+        "nano_cpus": 0,
+        "memory_limit_bytes": 0,
+        "cpu_quota_us": 0,
+        "cpu_period_us": 0,
+        "cpuset": ""
+      }
+    ]
+  },
+  "warnings": []
+}

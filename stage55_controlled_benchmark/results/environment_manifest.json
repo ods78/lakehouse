@@ -1,0 +1,104 @@
+{
+  "generated_at": "2026-12-07T17:16:29+00:00",
+  "run_id": "s55t1",
+  "mode": "shared-environment observational pilot",
+  "host": {
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "kernel": "6.8.0-138-generic",
+    "machine": "x86_64",
+    "cpu_model": "Intel(R) Xeon(R) Platinum 8380 CPU @ 2.30GHz",
+    "logical_cpus": 32,
+    "memory_total_bytes": 135064330240,
+    "load_average_at_manifest": [
+      8.99462890625,
+      21.1044921875,
+      27.46826171875
+    ],
+    "workspace_disk": {
+      "total_bytes": 525720707072,
+      "used_bytes": 401700769792,
+      "free_bytes": 97239519232
+    }
+  },
+  "docker": {
+    "server_version": "29.10.0",
+    "cgroup_version": "2"
+  },
+  "engines": {
+    "trino_version": "476",
+    "clickhouse_version": "24.8.4.13",
+    "spark_image": "lakehouse/spark:3.5.1",
+    "iceberg_rest_image": "tabulario/iceberg-rest:1.6.0",
+    "ceph_rgw_image": "quay.io/ceph/daemon:latest-reef",
+    "object_store_bucket": "lake-iceberg"
+  },
+  "services": {
+    "trino": {
+      "container": "lakehouse-trino",
+      "image": "trinodb/trino:476",
+      "limits": {
+        "nano_cpus": 0,
+        "memory_bytes": 0,
+        "cpu_quota": 0,
+        "cpu_period": 0,
+        "pids_limit": 0,
+        "any_enforced": false
+      }
+    },
+    "clickhouse": {
+      "container": "lakehouse-clickhouse",
+      "image": "clickhouse/clickhouse-server:24.8.4.13",
+      "limits": {
+        "nano_cpus": 0,
+        "memory_bytes": 0,
+        "cpu_quota": 0,
+        "cpu_period": 0,
+        "pids_limit": 0,
+        "any_enforced": false
+      }
+    },
+    "spark": {
+      "container": "lakehouse-spark-master",
+      "image": "lakehouse/spark:3.5.1",
+      "limits": {
+        "nano_cpus": 0,
+        "memory_bytes": 0,
+        "cpu_quota": 0,
+        "cpu_period": 0,
+        "pids_limit": 0,
+        "any_enforced": false
+      }
+    },
+    "iceberg_rest": {
+      "container": "lakehouse-iceberg-rest",
+      "image": "tabulario/iceberg-rest:1.6.0",
+      "limits": {
+        "nano_cpus": 0,
+        "memory_bytes": 0,
+        "cpu_quota": 0,
+        "cpu_period": 0,
+        "pids_limit": 0,
+        "any_enforced": false
+      }
+    },
+    "ceph_rgw": {
+      "container": "lakehouse-ceph-rgw",
+      "image": "quay.io/ceph/daemon:latest-reef",
+      "limits": {
+        "nano_cpus": 0,
+        "memory_bytes": 0,
+        "cpu_quota": 0,
+        "cpu_period": 0,
+        "pids_limit": 0,
+        "any_enforced": false
+      }
+    }
+  },
+  "enforced_engine_limits": false,
+  "client_controls": {
+    "cpu_affinity_logical_cpus": 4,
+    "address_space_limit_gb": 4,
+    "think_time_ms": 50,
+    "max_virtual_users": 50
+  }
+}

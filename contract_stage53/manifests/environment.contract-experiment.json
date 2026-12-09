@@ -1,0 +1,572 @@
+{
+  "schema_version": 2,
+  "manifest_class": "prospective_experiment",
+  "experiment_id": "stage53a-contract-validation-20261201",
+  "environment_id": "env-stage53a-contract-20261201",
+  "capture_date_utc": "2026-12-01T15:26:58+00:00",
+  "historical_environment_verified": false,
+  "evidence_status": "not_specified",
+  "classification": {
+    "class": "prospective_experiment",
+    "original_benchmark_participation": "not_established",
+    "note": "Experiment plan only; no controlled run was executed because the supplied fixture was absent."
+  },
+  "baseline": "not_applicable",
+  "hosts": [
+    {
+      "alias": "host-01",
+      "capture_refs": [
+        "evidence/current-env-01/host.json",
+        "evidence/current-env-01/container-inventory.json"
+      ],
+      "observed_hardware": {
+        "os": "Linux",
+        "kernel": "6.8.0-138-generic",
+        "architecture": "x86_64",
+        "cpu_model": "Intel(R) Xeon(R) Platinum 8380 CPU @ 2.30GHz",
+        "logical_cpus_visible": 32,
+        "affinity_cpu_count": 32,
+        "memory_bytes_reported": 135064330240,
+        "status": "verified_current"
+      },
+      "host_capacity": {
+        "logical_cpus_visible": 32,
+        "affinity_cpu_count": 32,
+        "memory_bytes_reported": 135064330240,
+        "persistent_storage_bytes": 536870912000,
+        "status": "verified_current",
+        "note": "Observed capacity only; never assigned as an enforced benchmark budget."
+      },
+      "effective_constraints": {
+        "scope": "host execution context cgroup v2 (observed; not an enforced benchmark budget)",
+        "cpu_max": null,
+        "memory_max": null,
+        "cpuset_cpus_effective": "0-31",
+        "status": "verified_current"
+      },
+      "runtime_observed": "docker",
+      "runtime_version": "29.10.0",
+      "observed_container_count": 33
+    }
+  ],
+  "orchestrator": {
+    "name": "Docker Compose",
+    "version": "v5.8.0",
+    "role": "deployment_mechanism_not_cluster_orchestrator",
+    "status": "verified_current"
+  },
+  "services": [
+    {
+      "alias": "lakehouse-airflow-scheduler",
+      "component": "Airflow Scheduler",
+      "version": "2.10.4",
+      "host_alias": "host-01",
+      "configured_cpu_limit_cores": "unlimited",
+      "configured_memory_limit_bytes": "unlimited",
+      "replica_count": 1,
+      "configuration_sha256": "4970646e66b39b3ef7db4caf2e2bae11e18288c0c176f1555be4f163cc5977b2",
+      "original_benchmark_participation": "not_established"
+    },
+    {
+      "alias": "lakehouse-airflow-webserver",
+      "component": "Airflow Webserver",
+      "version": "2.10.4",
+      "host_alias": "host-01",
+      "configured_cpu_limit_cores": "unlimited",
+      "configured_memory_limit_bytes": "unlimited",
+      "replica_count": 1,
+      "configuration_sha256": "4970646e66b39b3ef7db4caf2e2bae11e18288c0c176f1555be4f163cc5977b2",
+      "original_benchmark_participation": "not_established"
+    },
+    {
+      "alias": "lakehouse-ceph-mgr",
+      "component": "Ceph MGR",
+      "version": "latest-reef",
+      "host_alias": "host-01",
+      "configured_cpu_limit_cores": "unlimited",
+      "configured_memory_limit_bytes": "unlimited",
+      "replica_count": 1,
+      "configuration_sha256": "a6b558807d80798577df2067828ee230fe37a0c0bedb9ea351e8b8cb8f07809e",
+      "original_benchmark_participation": "not_established"
+    },
+    {
+      "alias": "lakehouse-ceph-mon",
+      "component": "Ceph MON",
+      "version": "latest-reef",
+      "host_alias": "host-01",
+      "configured_cpu_limit_cores": "unlimited",
+      "configured_memory_limit_bytes": "unlimited",
+      "replica_count": 1,
+      "configuration_sha256": "a6b558807d80798577df2067828ee230fe37a0c0bedb9ea351e8b8cb8f07809e",
+      "original_benchmark_participation": "not_established"
+    },
+    {
+      "alias": "lakehouse-ceph-osd",
+      "component": "Ceph OSD",
+      "version": "latest-reef",
+      "host_alias": "host-01",
+      "configured_cpu_limit_cores": "unlimited",
+      "configured_memory_limit_bytes": "unlimited",
+      "replica_count": 1,
+      "configuration_sha256": "a6b558807d80798577df2067828ee230fe37a0c0bedb9ea351e8b8cb8f07809e",
+      "original_benchmark_participation": "not_established"
+    },
+    {
+      "alias": "lakehouse-ceph-rgw",
+      "component": "Ceph RGW (S3)",
+      "version": "latest-reef",
+      "host_alias": "host-01",
+      "configured_cpu_limit_cores": "unlimited",
+      "configured_memory_limit_bytes": "unlimited",
+      "replica_count": 1,
+      "configuration_sha256": "a6b558807d80798577df2067828ee230fe37a0c0bedb9ea351e8b8cb8f07809e",
+      "original_benchmark_participation": "not_established"
+    },
+    {
+      "alias": "lakehouse-clickhouse",
+      "component": "ClickHouse",
+      "version": "24.8.4.13",
+      "host_alias": "host-01",
+      "configured_cpu_limit_cores": "unlimited",
+      "configured_memory_limit_bytes": "unlimited",
+      "replica_count": 1,
+      "configuration_sha256": "a6b558807d80798577df2067828ee230fe37a0c0bedb9ea351e8b8cb8f07809e",
+      "original_benchmark_participation": "not_established"
+    },
+    {
+      "alias": "lakehouse-debezium",
+      "component": "Debezium Connect",
+      "version": "2.7.3.Final",
+      "host_alias": "host-01",
+      "configured_cpu_limit_cores": "unlimited",
+      "configured_memory_limit_bytes": "unlimited",
+      "replica_count": 1,
+      "configuration_sha256": "83c4502a75942bde6edc1455c96db741870065382ad20456cccea58ccefa384b",
+      "original_benchmark_participation": "not_established"
+    },
+    {
+      "alias": "lakehouse-grafana",
+      "component": "Grafana",
+      "version": "11.3.0",
+      "host_alias": "host-01",
+      "configured_cpu_limit_cores": "unlimited",
+      "configured_memory_limit_bytes": "unlimited",
+      "replica_count": 1,
+      "configuration_sha256": "222314c2f0e186b94f632ecd7e3f199e01baf04dde1e40d2142da4378d57ace7",
+      "original_benchmark_participation": "not_established"
+    },
+    {
+      "alias": "lakehouse-haproxy",
+      "component": "HAProxy",
+      "version": "3.0.3",
+      "host_alias": "host-01",
+      "configured_cpu_limit_cores": "unlimited",
+      "configured_memory_limit_bytes": "unlimited",
+      "replica_count": 1,
+      "configuration_sha256": "222314c2f0e186b94f632ecd7e3f199e01baf04dde1e40d2142da4378d57ace7",
+      "original_benchmark_participation": "not_established"
+    },
+    {
+      "alias": "lakehouse-iceberg-rest",
+      "component": "Iceberg REST Catalog",
+      "version": "1.6.0",
+      "host_alias": "host-01",
+      "configured_cpu_limit_cores": "unlimited",
+      "configured_memory_limit_bytes": "unlimited",
+      "replica_count": 1,
+      "configuration_sha256": "7fdb855058522413d19ef327b5a836abef9c91a04e84f28cd6ee4f14e2ca7dd2",
+      "original_benchmark_participation": "not_established"
+    },
+    {
+      "alias": "lakehouse-jupyterhub",
+      "component": "JupyterHub",
+      "version": "5.2.1",
+      "host_alias": "host-01",
+      "configured_cpu_limit_cores": "unlimited",
+      "configured_memory_limit_bytes": "unlimited",
+      "replica_count": 1,
+      "configuration_sha256": "083ebff48cc370cf5f061cd12a9e01a94e9279d032581cbbd3159f385dae8cb7",
+      "original_benchmark_participation": "not_established"
+    },
+    {
+      "alias": "lakehouse-kafka",
+      "component": "Apache Kafka",
+      "version": "3.9.0",
+      "host_alias": "host-01",
+      "configured_cpu_limit_cores": "unlimited",
+      "configured_memory_limit_bytes": "unlimited",
+      "replica_count": 1,
+      "configuration_sha256": "83c4502a75942bde6edc1455c96db741870065382ad20456cccea58ccefa384b",
+      "original_benchmark_participation": "not_established"
+    },
+    {
+      "alias": "lakehouse-kafka-ui",
+      "component": "Kafka UI",
+      "version": "v0.7.2",
+      "host_alias": "host-01",
+      "configured_cpu_limit_cores": "unlimited",
+      "configured_memory_limit_bytes": "unlimited",
+      "replica_count": 1,
+      "configuration_sha256": "83c4502a75942bde6edc1455c96db741870065382ad20456cccea58ccefa384b",
+      "original_benchmark_participation": "not_established"
+    },
+    {
+      "alias": "lakehouse-keycloak",
+      "component": "Keycloak",
+      "version": "26.6.4",
+      "host_alias": "host-01",
+      "configured_cpu_limit_cores": "unlimited",
+      "configured_memory_limit_bytes": "unlimited",
+      "replica_count": 1,
+      "configuration_sha256": "222314c2f0e186b94f632ecd7e3f199e01baf04dde1e40d2142da4378d57ace7",
+      "original_benchmark_participation": "not_established"
+    },
+    {
+      "alias": "lakehouse-loki",
+      "component": "Loki",
+      "version": "3.2.1",
+      "host_alias": "host-01",
+      "configured_cpu_limit_cores": "unlimited",
+      "configured_memory_limit_bytes": "unlimited",
+      "replica_count": 1,
+      "configuration_sha256": "222314c2f0e186b94f632ecd7e3f199e01baf04dde1e40d2142da4378d57ace7",
+      "original_benchmark_participation": "not_established"
+    },
+    {
+      "alias": "lakehouse-mlflow",
+      "component": "MLflow",
+      "version": "v2.19.0",
+      "host_alias": "host-01",
+      "configured_cpu_limit_cores": "unlimited",
+      "configured_memory_limit_bytes": "unlimited",
+      "replica_count": 1,
+      "configuration_sha256": "083ebff48cc370cf5f061cd12a9e01a94e9279d032581cbbd3159f385dae8cb7",
+      "original_benchmark_participation": "not_established"
+    },
+    {
+      "alias": "lakehouse-mssql",
+      "component": "Microsoft SQL Server",
+      "version": "2022-latest",
+      "host_alias": "host-01",
+      "configured_cpu_limit_cores": "unlimited",
+      "configured_memory_limit_bytes": "unlimited",
+      "replica_count": 1,
+      "configuration_sha256": "4d139ad9f529b6531388df016064f38c4a71265836583e90f504b4325d288c16",
+      "original_benchmark_participation": "not_established"
+    },
+    {
+      "alias": "lakehouse-nifi",
+      "component": "Apache NiFi",
+      "version": "1.28.0",
+      "host_alias": "host-01",
+      "configured_cpu_limit_cores": "unlimited",
+      "configured_memory_limit_bytes": "unlimited",
+      "replica_count": 1,
+      "configuration_sha256": "83c4502a75942bde6edc1455c96db741870065382ad20456cccea58ccefa384b",
+      "original_benchmark_participation": "not_established"
+    },
+    {
+      "alias": "lakehouse-opa",
+      "component": "Open Policy Agent",
+      "version": "1.0.0",
+      "host_alias": "host-01",
+      "configured_cpu_limit_cores": "unlimited",
+      "configured_memory_limit_bytes": "unlimited",
+      "replica_count": 1,
+      "configuration_sha256": "222314c2f0e186b94f632ecd7e3f199e01baf04dde1e40d2142da4378d57ace7",
+      "original_benchmark_participation": "not_established"
+    },
+    {
+      "alias": "lakehouse-openmetadata-search",
+      "component": "OpenSearch",
+      "version": "2.17.1",
+      "host_alias": "host-01",
+      "configured_cpu_limit_cores": "unlimited",
+      "configured_memory_limit_bytes": "unlimited",
+      "replica_count": 1,
+      "configuration_sha256": "222314c2f0e186b94f632ecd7e3f199e01baf04dde1e40d2142da4378d57ace7",
+      "original_benchmark_participation": "not_established"
+    },
+    {
+      "alias": "lakehouse-openmetadata-server",
+      "component": "OpenMetadata",
+      "version": "1.6.0",
+      "host_alias": "host-01",
+      "configured_cpu_limit_cores": "unlimited",
+      "configured_memory_limit_bytes": "unlimited",
+      "replica_count": 1,
+      "configuration_sha256": "222314c2f0e186b94f632ecd7e3f199e01baf04dde1e40d2142da4378d57ace7",
+      "original_benchmark_participation": "not_established"
+    },
+    {
+      "alias": "lakehouse-postgres",
+      "component": "lakehouse-postgres",
+      "version": "16.6",
+      "host_alias": "host-01",
+      "configured_cpu_limit_cores": "unlimited",
+      "configured_memory_limit_bytes": "unlimited",
+      "replica_count": 1,
+      "configuration_sha256": "9a6f10879b12d65f9e558a434bd69c564da3093ab4cab15a8dafc23c443d429e",
+      "original_benchmark_participation": "not_established"
+    },
+    {
+      "alias": "lakehouse-prometheus",
+      "component": "Prometheus",
+      "version": "v2.53.1",
+      "host_alias": "host-01",
+      "configured_cpu_limit_cores": "unlimited",
+      "configured_memory_limit_bytes": "unlimited",
+      "replica_count": 1,
+      "configuration_sha256": "222314c2f0e186b94f632ecd7e3f199e01baf04dde1e40d2142da4378d57ace7",
+      "original_benchmark_participation": "not_established"
+    },
+    {
+      "alias": "lakehouse-promtail",
+      "component": "Promtail",
+      "version": "3.2.1",
+      "host_alias": "host-01",
+      "configured_cpu_limit_cores": "unlimited",
+      "configured_memory_limit_bytes": "unlimited",
+      "replica_count": 1,
+      "configuration_sha256": "222314c2f0e186b94f632ecd7e3f199e01baf04dde1e40d2142da4378d57ace7",
+      "original_benchmark_participation": "not_established"
+    },
+    {
+      "alias": "lakehouse-schema-registry",
+      "component": "Schema Registry",
+      "version": "7.7.1",
+      "host_alias": "host-01",
+      "configured_cpu_limit_cores": "unlimited",
+      "configured_memory_limit_bytes": "unlimited",
+      "replica_count": 1,
+      "configuration_sha256": "83c4502a75942bde6edc1455c96db741870065382ad20456cccea58ccefa384b",
+      "original_benchmark_participation": "not_established"
+    },
+    {
+      "alias": "lakehouse-spark-master",
+      "component": "Spark Master",
+      "version": "3.5.1",
+      "host_alias": "host-01",
+      "configured_cpu_limit_cores": "unlimited",
+      "configured_memory_limit_bytes": "unlimited",
+      "replica_count": 1,
+      "configuration_sha256": "4970646e66b39b3ef7db4caf2e2bae11e18288c0c176f1555be4f163cc5977b2",
+      "original_benchmark_participation": "not_established"
+    },
+    {
+      "alias": "lakehouse-spark-worker",
+      "component": "Spark Worker",
+      "version": "3.5.1",
+      "host_alias": "host-01",
+      "configured_cpu_limit_cores": "unlimited",
+      "configured_memory_limit_bytes": "unlimited",
+      "replica_count": 1,
+      "configuration_sha256": "4970646e66b39b3ef7db4caf2e2bae11e18288c0c176f1555be4f163cc5977b2",
+      "original_benchmark_participation": "not_established"
+    },
+    {
+      "alias": "lakehouse-starrocks-be",
+      "component": "StarRocks BE",
+      "version": "3.3.7",
+      "host_alias": "host-01",
+      "configured_cpu_limit_cores": "unlimited",
+      "configured_memory_limit_bytes": "unlimited",
+      "replica_count": 1,
+      "configuration_sha256": "a50f07f77fdde32b743faee81c29642ba5c27ae6e3c781f7b049f87d45ba2a68",
+      "original_benchmark_participation": "not_established"
+    },
+    {
+      "alias": "lakehouse-starrocks-fe",
+      "component": "StarRocks FE",
+      "version": "3.3.7",
+      "host_alias": "host-01",
+      "configured_cpu_limit_cores": "unlimited",
+      "configured_memory_limit_bytes": "unlimited",
+      "replica_count": 1,
+      "configuration_sha256": "a50f07f77fdde32b743faee81c29642ba5c27ae6e3c781f7b049f87d45ba2a68",
+      "original_benchmark_participation": "not_established"
+    },
+    {
+      "alias": "lakehouse-superset",
+      "component": "Apache Superset",
+      "version": "4.1.1",
+      "host_alias": "host-01",
+      "configured_cpu_limit_cores": "unlimited",
+      "configured_memory_limit_bytes": "unlimited",
+      "replica_count": 1,
+      "configuration_sha256": "083ebff48cc370cf5f061cd12a9e01a94e9279d032581cbbd3159f385dae8cb7",
+      "original_benchmark_participation": "not_established"
+    },
+    {
+      "alias": "lakehouse-trino",
+      "component": "Trino",
+      "version": "476",
+      "host_alias": "host-01",
+      "configured_cpu_limit_cores": "unlimited",
+      "configured_memory_limit_bytes": "unlimited",
+      "replica_count": 1,
+      "configuration_sha256": "a50f07f77fdde32b743faee81c29642ba5c27ae6e3c781f7b049f87d45ba2a68",
+      "original_benchmark_participation": "not_established"
+    },
+    {
+      "alias": "lakehouse-vault",
+      "component": "HashiCorp Vault",
+      "version": "1.17.2",
+      "host_alias": "host-01",
+      "configured_cpu_limit_cores": "unlimited",
+      "configured_memory_limit_bytes": "unlimited",
+      "replica_count": 1,
+      "configuration_sha256": "222314c2f0e186b94f632ecd7e3f199e01baf04dde1e40d2142da4378d57ace7",
+      "original_benchmark_participation": "not_established"
+    }
+  ],
+  "network": {
+    "bandwidth_bps": "not_measured",
+    "bandwidth_bps_status": "not_measured",
+    "http_app_round_trip_ms": 5.33,
+    "http_app_round_trip_provenance": {
+      "unit": "ms",
+      "method": "mean of three HTTP GET requests from a container on the internal Docker bridge to an internal service version endpoint",
+      "samples_s": [
+        0.005614,
+        0.004851,
+        0.005532
+      ],
+      "redactions": [
+        "internal service hostname and port omitted from exported evidence"
+      ],
+      "status": "verified_current"
+    },
+    "topology_description": "No new network measurement was made for this experiment. HTTP application round-trip value is inherited from the current inventory.",
+    "topology_status": "verified_current"
+  },
+  "workload": {
+    "generator_host_alias": "host-01",
+    "dataset_manifest_sha256": "c041ee857ce0da817193da6c6f976a369788a01c2e325d8937bd7b98a34a5bd2",
+    "query_bundle_sha256": "cd7a9a4c1f55bb865cb28169328928352fca5bbb9c5790fafb757482ae75e23c",
+    "cache_policy": "not_verified",
+    "measurement_boundary": "Planned: client-visible analytical result and Kafka offset boundary; not executed.",
+    "clock_sync_method": "not_verified_no_ntp_active",
+    "status": "not_verified"
+  },
+  "experimental_resource_budget": {
+    "status": "not_specified",
+    "cpu_cores": "not_specified",
+    "memory_bytes": "not_specified",
+    "persistent_storage_bytes": "not_specified",
+    "shared_services_accounting": "not_specified",
+    "note": "Isolated synthetic paths were not created; no enforced experimental budget was applied."
+  },
+  "experimental_protocol": {
+    "status": "not_executed",
+    "configurations": [
+      "C0",
+      "C1",
+      "C2"
+    ],
+    "pilot_repetitions_per_configuration": 5,
+    "fixture_required": [
+      "fixtures/inputs.jsonl",
+      "fixtures/oracle.jsonl",
+      "score.py"
+    ],
+    "fixture_available": false,
+    "scenarios_planned": [
+      "mixed_valid_invalid",
+      "duplicate_event_identity",
+      "referential_integrity_failure",
+      "dataset_level_integrity_failure",
+      "compatible_schema_evolution",
+      "incompatible_schema_evolution",
+      "corrected_event_replay"
+    ],
+    "publication_paths_planned": [
+      "direct Kafka -> ClickHouse",
+      "Kafka -> Spark -> Iceberg -> Trino/StarRocks"
+    ],
+    "note": "Oracle is kept separate from the system under test by design; no oracle was provided."
+  },
+  "reported_original_parameters": {
+    "value": {
+      "debezium_version": "2.7.3",
+      "k6_version": "0.57.0",
+      "kafka_partitions": 1,
+      "clickhouse_consumers": 1,
+      "debezium_max_batch_size": 2000,
+      "debezium_poll_interval_ms": 500,
+      "sql_server_capture_poll_seconds": 5,
+      "clickhouse_flush_interval_ms": 1000,
+      "destination_engine": "MergeTree"
+    },
+    "status": "reported_unverified"
+  },
+  "architecture_only_parameters": {
+    "value": {
+      "spark_version": "3.5",
+      "iceberg_table_format_version": 2
+    },
+    "status": "reported_unverified"
+  },
+  "artifact_hashes": [
+    {
+      "file": "results/enforcement_inspection.json",
+      "sha256": "42d072ca28d1ca6bc908515f68223e2b0b223b8931cb5a2487dd24920394fb36",
+      "scope": "packaged",
+      "status": "verified_current",
+      "description": "read-only enforcement inspection"
+    },
+    {
+      "file": "results/fixture-status.json",
+      "sha256": "c041ee857ce0da817193da6c6f976a369788a01c2e325d8937bd7b98a34a5bd2",
+      "scope": "packaged",
+      "status": "verified_current",
+      "description": "fixture availability record"
+    },
+    {
+      "file": "results/preserved_baseline.sha256",
+      "sha256": "f3ceb09d0a6c566b75ce9684f19df7eda2107ffcb0c15fd2221abf52cacdff6b",
+      "scope": "packaged",
+      "status": "verified_current",
+      "description": "baseline hashes of preserved evidence"
+    },
+    {
+      "file": "results/contract_validation_results.json",
+      "sha256": "fd866ce91dded2aefc7878e2c3461f2cafaef8ba1ca7c681dcf078c0d8b7c3af",
+      "scope": "packaged",
+      "status": "verified_current",
+      "description": "C0/C1/C2 blocked results"
+    },
+    {
+      "file": "evidence/current-env-01/host.json",
+      "sha256": "60b1c2a43b99a20f8204631620d481c21f62869ec365a9a5be470b51fad6605d",
+      "scope": "packaged",
+      "status": "verified_current",
+      "description": "inherited sanitized host evidence"
+    },
+    {
+      "file": "evidence/current-env-01/SHA256SUMS",
+      "sha256": "55042b560658156f353d1fb0fa14c00bcbbaeec0ef24a9c7d0cadd8e30cd8bd1",
+      "scope": "packaged",
+      "status": "verified_current",
+      "description": "inherited sanitized host evidence"
+    },
+    {
+      "file": "evidence/current-env-01/container-inventory.json",
+      "sha256": "0c5dafcb236bd6a59b69fa187153cfb2f7becabaf4536442886474064e6ebb3b",
+      "scope": "packaged",
+      "status": "verified_current",
+      "description": "inherited sanitized host evidence"
+    }
+  ],
+  "deviations_from_original": [
+    "No supplied contract_benchmark_kit fixture was present; no configuration comparison was executed.",
+    "No Apicurio service exists in the deployed architecture; Confluent Schema Registry has no registered subjects.",
+    "The direct Kafka-to-ClickHouse path is not currently implemented as a persistent contract boundary."
+  ],
+  "review_status": "incomplete",
+  "capture_notes": [
+    "Host, service and orchestrator facts are inherited from the preserved current inventory.",
+    "The workload dataset digest is a hash of the fixture-availability record, not of input records.",
+    "No validation decision, score, visibility observation, quarantine count or timing was fabricated."
+  ]
+}

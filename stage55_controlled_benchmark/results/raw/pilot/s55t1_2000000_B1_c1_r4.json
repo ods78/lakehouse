@@ -1,0 +1,2286 @@
+{
+  "generated_at": "2026-12-07T16:38:05+00:00",
+  "run_id": "s55t1",
+  "size": 2000000,
+  "config": "B1",
+  "concurrency": 1,
+  "repetition": 4,
+  "seed": 7564,
+  "planned_duration_s": 60.0,
+  "warmup_s": 5,
+  "think_time_s": 0.05,
+  "mixture": {
+    "W1": 0.25,
+    "W2": 0.15,
+    "W3": 0.25,
+    "W4": 0.15,
+    "W5": 0.2
+  },
+  "actual_elapsed_s": 60.313213,
+  "requests": 217,
+  "success": 217,
+  "failed": 0,
+  "correct": 217,
+  "success_throughput_rps": 3.598,
+  "correct_throughput_rps": 3.598,
+  "client_visible": {
+    "n": 217,
+    "median_s": 0.241977,
+    "mean_s": 0.226541,
+    "min_s": 0.094176,
+    "max_s": 0.403245,
+    "p95_s": 0.355782,
+    "p99_s": 0.392996,
+    "stdev_s": 0.085866
+  },
+  "correct_client_visible": {
+    "n": 217,
+    "median_s": 0.241977,
+    "mean_s": 0.226541,
+    "min_s": 0.094176,
+    "max_s": 0.403245,
+    "p95_s": 0.355782,
+    "p99_s": 0.392996,
+    "stdev_s": 0.085866
+  },
+  "per_class": {
+    "W1": {
+      "requests": 45,
+      "success": 45,
+      "failed": 0,
+      "correct": 45,
+      "client_visible": {
+        "n": 45,
+        "median_s": 0.121294,
+        "mean_s": 0.121161,
+        "min_s": 0.094176,
+        "max_s": 0.14784,
+        "p95_s": 0.140656,
+        "p99_s": null,
+        "stdev_s": 0.012427
+      },
+      "engine_reported": {
+        "n": 45,
+        "median_s": 0.106,
+        "mean_s": 0.105733,
+        "min_s": 0.081,
+        "max_s": 0.134,
+        "p95_s": 0.125,
+        "p99_s": null,
+        "stdev_s": 0.011791
+      }
+    },
+    "W2": {
+      "requests": 38,
+      "success": 38,
+      "failed": 0,
+      "correct": 38,
+      "client_visible": {
+        "n": 38,
+        "median_s": 0.135895,
+        "mean_s": 0.138559,
+        "min_s": 0.10852,
+        "max_s": 0.182707,
+        "p95_s": 0.182008,
+        "p99_s": null,
+        "stdev_s": 0.019889
+      },
+      "engine_reported": {
+        "n": 38,
+        "median_s": 0.122,
+        "mean_s": 0.123316,
+        "min_s": 0.094,
+        "max_s": 0.167,
+        "p95_s": 0.166,
+        "p99_s": null,
+        "stdev_s": 0.019317
+      }
+    },
+    "W3": {
+      "requests": 48,
+      "success": 48,
+      "failed": 0,
+      "correct": 48,
+      "client_visible": {
+        "n": 48,
+        "median_s": 0.239866,
+        "mean_s": 0.239406,
+        "min_s": 0.193142,
+        "max_s": 0.276337,
+        "p95_s": 0.269032,
+        "p99_s": null,
+        "stdev_s": 0.020272
+      },
+      "engine_reported": {
+        "n": 48,
+        "median_s": 0.2255,
+        "mean_s": 0.223583,
+        "min_s": 0.179,
+        "max_s": 0.263,
+        "p95_s": 0.255,
+        "p99_s": null,
+        "stdev_s": 0.01977
+      }
+    },
+    "W4": {
+      "requests": 38,
+      "success": 38,
+      "failed": 0,
+      "correct": 38,
+      "client_visible": {
+        "n": 38,
+        "median_s": 0.328058,
+        "mean_s": 0.33577,
+        "min_s": 0.293935,
+        "max_s": 0.403245,
+        "p95_s": 0.393029,
+        "p99_s": null,
+        "stdev_s": 0.027933
+      },
+      "engine_reported": {
+        "n": 38,
+        "median_s": 0.311,
+        "mean_s": 0.318816,
+        "min_s": 0.272,
+        "max_s": 0.388,
+        "p95_s": 0.375,
+        "p99_s": null,
+        "stdev_s": 0.028245
+      }
+    },
+    "W5": {
+      "requests": 48,
+      "success": 48,
+      "failed": 0,
+      "correct": 48,
+      "client_visible": {
+        "n": 48,
+        "median_s": 0.292999,
+        "mean_s": 0.29565,
+        "min_s": 0.251072,
+        "max_s": 0.383691,
+        "p95_s": 0.349011,
+        "p99_s": null,
+        "stdev_s": 0.028616
+      },
+      "engine_reported": {
+        "n": 48,
+        "median_s": 0.277,
+        "mean_s": 0.279625,
+        "min_s": 0.241,
+        "max_s": 0.363,
+        "p95_s": 0.335,
+        "p99_s": null,
+        "stdev_s": 0.027395
+      }
+    }
+  },
+  "thread_status": [
+    {
+      "vu": 0,
+      "requests": 217
+    }
+  ],
+  "client_cpu_delta": {
+    "user_s": 4.594,
+    "system_s": 0.194,
+    "max_rss_kb": 126856
+  },
+  "client_controls": {
+    "cpu_affinity": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "address_space_bytes": 4294967296
+  },
+  "resources": {
+    "samples": 33,
+    "sampling_interval_s": 1.0,
+    "observed_sampling_wall_s": 64.919,
+    "containers": {
+      "lakehouse-trino": {
+        "samples": 33,
+        "sampled_seconds": 64.919,
+        "cpu_percent_mean": 689.17,
+        "cpu_percent_max": 899.62,
+        "cpu_seconds_integrated": 456.586,
+        "mem_used_mean_bytes": 6243092878,
+        "mem_used_max_bytes": 6251324899,
+        "net_in_delta_bytes": 4000000,
+        "net_out_delta_bytes": 29999999,
+        "blk_read_delta_bytes": 0,
+        "blk_write_delta_bytes": 10000000,
+        "net_in_cumulative_bytes": 709000000,
+        "net_out_cumulative_bytes": 4260000000,
+        "pids_max": 953,
+        "counter_note": "delta = last minus first observation within this run; cumulative counters start at container creation"
+      },
+      "lakehouse-iceberg-rest": {
+        "samples": 33,
+        "sampled_seconds": 64.919,
+        "cpu_percent_mean": 4.74,
+        "cpu_percent_max": 10.87,
+        "cpu_seconds_integrated": 3.164,
+        "mem_used_mean_bytes": 446439175,
+        "mem_used_max_bytes": 446903091,
+        "net_in_delta_bytes": 30000000,
+        "net_out_delta_bytes": 3000000,
+        "blk_read_delta_bytes": 0,
+        "blk_write_delta_bytes": 0,
+        "net_in_cumulative_bytes": 4320000000,
+        "net_out_cumulative_bytes": 498000000,
+        "pids_max": 74,
+        "counter_note": "delta = last minus first observation within this run; cumulative counters start at container creation"
+      },
+      "lakehouse-ceph-rgw": {
+        "samples": 33,
+        "sampled_seconds": 64.919,
+        "cpu_percent_mean": 2.7,
+        "cpu_percent_max": 3.73,
+        "cpu_seconds_integrated": 1.8,
+        "mem_used_mean_bytes": 198495436,
+        "mem_used_max_bytes": 198495436,
+        "net_in_delta_bytes": 10000000,
+        "net_out_delta_bytes": 10000000,
+        "blk_read_delta_bytes": 0,
+        "blk_write_delta_bytes": 0,
+        "net_in_cumulative_bytes": 1210000000,
+        "net_out_cumulative_bytes": 1280000000,
+        "pids_max": 604,
+        "counter_note": "delta = last minus first observation within this run; cumulative counters start at container creation"
+      },
+      "lakehouse-ceph-osd": {
+        "samples": 33,
+        "sampled_seconds": 64.919,
+        "cpu_percent_mean": 1.14,
+        "cpu_percent_max": 1.73,
+        "cpu_seconds_integrated": 0.76,
+        "mem_used_mean_bytes": 657987795,
+        "mem_used_max_bytes": 658191155,
+        "net_in_delta_bytes": 1000000,
+        "net_out_delta_bytes": 0,
+        "blk_read_delta_bytes": 0,
+        "blk_write_delta_bytes": 0,
+        "net_in_cumulative_bytes": 809000000,
+        "net_out_cumulative_bytes": 22800000000,
+        "pids_max": 63,
+        "counter_note": "delta = last minus first observation within this run; cumulative counters start at container creation"
+      },
+      "lakehouse-ceph-mon": {
+        "samples": 33,
+        "sampled_seconds": 64.919,
+        "cpu_percent_mean": 0.77,
+        "cpu_percent_max": 1.42,
+        "cpu_seconds_integrated": 0.5,
+        "mem_used_mean_bytes": 430392785,
+        "mem_used_max_bytes": 430964736,
+        "net_in_delta_bytes": 0,
+        "net_out_delta_bytes": 0,
+        "blk_read_delta_bytes": 0,
+        "blk_write_delta_bytes": 0,
+        "net_in_cumulative_bytes": 14800000000,
+        "net_out_cumulative_bytes": 795000000,
+        "pids_max": 26,
+        "counter_note": "delta = last minus first observation within this run; cumulative counters start at container creation"
+      }
+    },
+    "host_load_start": [
+      6.7744140625,
+      10.74462890625,
+      12.17431640625
+    ],
+    "host_load_end": [
+      6.931640625,
+      10.1474609375,
+      11.876953125
+    ],
+    "host_mem_available_start": 80069074944,
+    "host_mem_available_end": 80119193600,
+    "raw_samples": [
+      {
+        "t_s": 1.174,
+        "rows": [
+          {
+            "name": "lakehouse-trino",
+            "cpu_percent": 899.62,
+            "mem_used_bytes": 6226628837.376,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 705000000.0,
+            "net_out_bytes": 4230000000.0000005,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 1420000000.0,
+            "pids": 728
+          },
+          {
+            "name": "lakehouse-iceberg-rest",
+            "cpu_percent": 5.45,
+            "mem_used_bytes": 446693376.0,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 4290000000.0,
+            "net_out_bytes": 495000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 355000000.0,
+            "pids": 74
+          },
+          {
+            "name": "lakehouse-ceph-rgw",
+            "cpu_percent": 3.2,
+            "mem_used_bytes": 198495436.8,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 1200000000.0,
+            "net_out_bytes": 1270000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 0.0,
+            "pids": 604
+          },
+          {
+            "name": "lakehouse-ceph-osd",
+            "cpu_percent": 1.04,
+            "mem_used_bytes": 657981440.0,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 808000000.0,
+            "net_out_bytes": 22800000000.0,
+            "blk_read_bytes": 101000000.0,
+            "blk_write_bytes": 6380000000.0,
+            "pids": 63
+          },
+          {
+            "name": "lakehouse-ceph-mon",
+            "cpu_percent": 0.65,
+            "mem_used_bytes": 430021017.6,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 14800000000.0,
+            "net_out_bytes": 795000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 91600000000.0,
+            "pids": 26
+          }
+        ]
+      },
+      {
+        "t_s": 3.211,
+        "rows": [
+          {
+            "name": "lakehouse-trino",
+            "cpu_percent": 702.35,
+            "mem_used_bytes": 6228776321.024,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 705000000.0,
+            "net_out_bytes": 4230000000.0000005,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 1420000000.0,
+            "pids": 742
+          },
+          {
+            "name": "lakehouse-iceberg-rest",
+            "cpu_percent": 5.55,
+            "mem_used_bytes": 446378803.2,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 4290000000.0,
+            "net_out_bytes": 495000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 355000000.0,
+            "pids": 74
+          },
+          {
+            "name": "lakehouse-ceph-rgw",
+            "cpu_percent": 3.6,
+            "mem_used_bytes": 198495436.8,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 1200000000.0,
+            "net_out_bytes": 1270000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 0.0,
+            "pids": 604
+          },
+          {
+            "name": "lakehouse-ceph-osd",
+            "cpu_percent": 1.11,
+            "mem_used_bytes": 657981440.0,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 808000000.0,
+            "net_out_bytes": 22800000000.0,
+            "blk_read_bytes": 101000000.0,
+            "blk_write_bytes": 6380000000.0,
+            "pids": 63
+          },
+          {
+            "name": "lakehouse-ceph-mon",
+            "cpu_percent": 0.69,
+            "mem_used_bytes": 430021017.6,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 14800000000.0,
+            "net_out_bytes": 795000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 91600000000.0,
+            "pids": 26
+          }
+        ]
+      },
+      {
+        "t_s": 5.232,
+        "rows": [
+          {
+            "name": "lakehouse-trino",
+            "cpu_percent": 846.56,
+            "mem_used_bytes": 6231997546.496,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 705000000.0,
+            "net_out_bytes": 4230000000.0000005,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 1420000000.0,
+            "pids": 754
+          },
+          {
+            "name": "lakehouse-iceberg-rest",
+            "cpu_percent": 3.97,
+            "mem_used_bytes": 446378803.2,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 4290000000.0,
+            "net_out_bytes": 495000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 355000000.0,
+            "pids": 74
+          },
+          {
+            "name": "lakehouse-ceph-rgw",
+            "cpu_percent": 2.49,
+            "mem_used_bytes": 198495436.8,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 1200000000.0,
+            "net_out_bytes": 1270000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 0.0,
+            "pids": 604
+          },
+          {
+            "name": "lakehouse-ceph-osd",
+            "cpu_percent": 0.9,
+            "mem_used_bytes": 657981440.0,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 808000000.0,
+            "net_out_bytes": 22800000000.0,
+            "blk_read_bytes": 101000000.0,
+            "blk_write_bytes": 6380000000.0,
+            "pids": 63
+          },
+          {
+            "name": "lakehouse-ceph-mon",
+            "cpu_percent": 0.68,
+            "mem_used_bytes": 430125875.2,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 14800000000.0,
+            "net_out_bytes": 795000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 91600000000.0,
+            "pids": 26
+          }
+        ]
+      },
+      {
+        "t_s": 7.264,
+        "rows": [
+          {
+            "name": "lakehouse-trino",
+            "cpu_percent": 634.35,
+            "mem_used_bytes": 6233071288.32,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 706000000.0,
+            "net_out_bytes": 4240000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 1420000000.0,
+            "pids": 761
+          },
+          {
+            "name": "lakehouse-iceberg-rest",
+            "cpu_percent": 3.46,
+            "mem_used_bytes": 446378803.2,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 4290000000.0,
+            "net_out_bytes": 496000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 355000000.0,
+            "pids": 74
+          },
+          {
+            "name": "lakehouse-ceph-rgw",
+            "cpu_percent": 2.14,
+            "mem_used_bytes": 198495436.8,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 1200000000.0,
+            "net_out_bytes": 1270000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 0.0,
+            "pids": 604
+          },
+          {
+            "name": "lakehouse-ceph-osd",
+            "cpu_percent": 1.43,
+            "mem_used_bytes": 657981440.0,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 808000000.0,
+            "net_out_bytes": 22800000000.0,
+            "blk_read_bytes": 101000000.0,
+            "blk_write_bytes": 6380000000.0,
+            "pids": 63
+          },
+          {
+            "name": "lakehouse-ceph-mon",
+            "cpu_percent": 0.44,
+            "mem_used_bytes": 430125875.2,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 14800000000.0,
+            "net_out_bytes": 795000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 91600000000.0,
+            "pids": 26
+          }
+        ]
+      },
+      {
+        "t_s": 9.294,
+        "rows": [
+          {
+            "name": "lakehouse-trino",
+            "cpu_percent": 739.92,
+            "mem_used_bytes": 6235218771.968,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 706000000.0,
+            "net_out_bytes": 4240000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 1420000000.0,
+            "pids": 768
+          },
+          {
+            "name": "lakehouse-iceberg-rest",
+            "cpu_percent": 9.69,
+            "mem_used_bytes": 446483660.8,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 4290000000.0,
+            "net_out_bytes": 496000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 355000000.0,
+            "pids": 74
+          },
+          {
+            "name": "lakehouse-ceph-rgw",
+            "cpu_percent": 2.49,
+            "mem_used_bytes": 198495436.8,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 1200000000.0,
+            "net_out_bytes": 1270000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 0.0,
+            "pids": 604
+          },
+          {
+            "name": "lakehouse-ceph-osd",
+            "cpu_percent": 1.35,
+            "mem_used_bytes": 657981440.0,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 808000000.0,
+            "net_out_bytes": 22800000000.0,
+            "blk_read_bytes": 101000000.0,
+            "blk_write_bytes": 6380000000.0,
+            "pids": 63
+          },
+          {
+            "name": "lakehouse-ceph-mon",
+            "cpu_percent": 0.68,
+            "mem_used_bytes": 430125875.2,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 14800000000.0,
+            "net_out_bytes": 795000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 91600000000.0,
+            "pids": 26
+          }
+        ]
+      },
+      {
+        "t_s": 11.32,
+        "rows": [
+          {
+            "name": "lakehouse-trino",
+            "cpu_percent": 778.39,
+            "mem_used_bytes": 6237366255.616,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 706000000.0,
+            "net_out_bytes": 4240000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 1420000000.0,
+            "pids": 777
+          },
+          {
+            "name": "lakehouse-iceberg-rest",
+            "cpu_percent": 3.93,
+            "mem_used_bytes": 446378803.2,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 4290000000.0,
+            "net_out_bytes": 496000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 355000000.0,
+            "pids": 74
+          },
+          {
+            "name": "lakehouse-ceph-rgw",
+            "cpu_percent": 2.46,
+            "mem_used_bytes": 198495436.8,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 1200000000.0,
+            "net_out_bytes": 1270000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 0.0,
+            "pids": 604
+          },
+          {
+            "name": "lakehouse-ceph-osd",
+            "cpu_percent": 1.07,
+            "mem_used_bytes": 657981440.0,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 808000000.0,
+            "net_out_bytes": 22800000000.0,
+            "blk_read_bytes": 101000000.0,
+            "blk_write_bytes": 6380000000.0,
+            "pids": 63
+          },
+          {
+            "name": "lakehouse-ceph-mon",
+            "cpu_percent": 0.6,
+            "mem_used_bytes": 430125875.2,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 14800000000.0,
+            "net_out_bytes": 795000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 91600000000.0,
+            "pids": 26
+          }
+        ]
+      },
+      {
+        "t_s": 13.356,
+        "rows": [
+          {
+            "name": "lakehouse-trino",
+            "cpu_percent": 632.49,
+            "mem_used_bytes": 6237366255.616,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 706000000.0,
+            "net_out_bytes": 4240000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 1420000000.0,
+            "pids": 784
+          },
+          {
+            "name": "lakehouse-iceberg-rest",
+            "cpu_percent": 4.13,
+            "mem_used_bytes": 446483660.8,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 4290000000.0,
+            "net_out_bytes": 496000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 355000000.0,
+            "pids": 74
+          },
+          {
+            "name": "lakehouse-ceph-rgw",
+            "cpu_percent": 2.21,
+            "mem_used_bytes": 198495436.8,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 1200000000.0,
+            "net_out_bytes": 1270000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 0.0,
+            "pids": 604
+          },
+          {
+            "name": "lakehouse-ceph-osd",
+            "cpu_percent": 0.79,
+            "mem_used_bytes": 657981440.0,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 808000000.0,
+            "net_out_bytes": 22800000000.0,
+            "blk_read_bytes": 101000000.0,
+            "blk_write_bytes": 6380000000.0,
+            "pids": 63
+          },
+          {
+            "name": "lakehouse-ceph-mon",
+            "cpu_percent": 0.78,
+            "mem_used_bytes": 430125875.2,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 14800000000.0,
+            "net_out_bytes": 795000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 91600000000.0,
+            "pids": 26
+          }
+        ]
+      },
+      {
+        "t_s": 15.391,
+        "rows": [
+          {
+            "name": "lakehouse-trino",
+            "cpu_percent": 788.99,
+            "mem_used_bytes": 6239513739.264,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 706000000.0,
+            "net_out_bytes": 4240000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 1420000000.0,
+            "pids": 793
+          },
+          {
+            "name": "lakehouse-iceberg-rest",
+            "cpu_percent": 4.98,
+            "mem_used_bytes": 446483660.8,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 4300000000.0,
+            "net_out_bytes": 496000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 355000000.0,
+            "pids": 74
+          },
+          {
+            "name": "lakehouse-ceph-rgw",
+            "cpu_percent": 3.51,
+            "mem_used_bytes": 198495436.8,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 1200000000.0,
+            "net_out_bytes": 1270000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 0.0,
+            "pids": 604
+          },
+          {
+            "name": "lakehouse-ceph-osd",
+            "cpu_percent": 1.18,
+            "mem_used_bytes": 657981440.0,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 808000000.0,
+            "net_out_bytes": 22800000000.0,
+            "blk_read_bytes": 101000000.0,
+            "blk_write_bytes": 6380000000.0,
+            "pids": 63
+          },
+          {
+            "name": "lakehouse-ceph-mon",
+            "cpu_percent": 0.55,
+            "mem_used_bytes": 430230732.8,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 14800000000.0,
+            "net_out_bytes": 795000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 91600000000.0,
+            "pids": 26
+          }
+        ]
+      },
+      {
+        "t_s": 17.418,
+        "rows": [
+          {
+            "name": "lakehouse-trino",
+            "cpu_percent": 582.42,
+            "mem_used_bytes": 6238439997.44,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 706000000.0,
+            "net_out_bytes": 4240000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 1420000000.0,
+            "pids": 801
+          },
+          {
+            "name": "lakehouse-iceberg-rest",
+            "cpu_percent": 5.0,
+            "mem_used_bytes": 446483660.8,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 4300000000.0,
+            "net_out_bytes": 496000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 355000000.0,
+            "pids": 74
+          },
+          {
+            "name": "lakehouse-ceph-rgw",
+            "cpu_percent": 3.02,
+            "mem_used_bytes": 198495436.8,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 1200000000.0,
+            "net_out_bytes": 1270000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 0.0,
+            "pids": 604
+          },
+          {
+            "name": "lakehouse-ceph-osd",
+            "cpu_percent": 1.24,
+            "mem_used_bytes": 657981440.0,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 808000000.0,
+            "net_out_bytes": 22800000000.0,
+            "blk_read_bytes": 101000000.0,
+            "blk_write_bytes": 6380000000.0,
+            "pids": 63
+          },
+          {
+            "name": "lakehouse-ceph-mon",
+            "cpu_percent": 0.65,
+            "mem_used_bytes": 430230732.8,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 14800000000.0,
+            "net_out_bytes": 795000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 91600000000.0,
+            "pids": 26
+          }
+        ]
+      },
+      {
+        "t_s": 19.442,
+        "rows": [
+          {
+            "name": "lakehouse-trino",
+            "cpu_percent": 789.48,
+            "mem_used_bytes": 6238439997.44,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 706000000.0,
+            "net_out_bytes": 4240000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 1420000000.0,
+            "pids": 808
+          },
+          {
+            "name": "lakehouse-iceberg-rest",
+            "cpu_percent": 4.61,
+            "mem_used_bytes": 446483660.8,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 4300000000.0,
+            "net_out_bytes": 496000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 355000000.0,
+            "pids": 74
+          },
+          {
+            "name": "lakehouse-ceph-rgw",
+            "cpu_percent": 2.9,
+            "mem_used_bytes": 198495436.8,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 1200000000.0,
+            "net_out_bytes": 1270000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 0.0,
+            "pids": 604
+          },
+          {
+            "name": "lakehouse-ceph-osd",
+            "cpu_percent": 1.37,
+            "mem_used_bytes": 657981440.0,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 808000000.0,
+            "net_out_bytes": 22800000000.0,
+            "blk_read_bytes": 101000000.0,
+            "blk_write_bytes": 6380000000.0,
+            "pids": 63
+          },
+          {
+            "name": "lakehouse-ceph-mon",
+            "cpu_percent": 0.65,
+            "mem_used_bytes": 430230732.8,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 14800000000.0,
+            "net_out_bytes": 795000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 91600000000.0,
+            "pids": 26
+          }
+        ]
+      },
+      {
+        "t_s": 21.476,
+        "rows": [
+          {
+            "name": "lakehouse-trino",
+            "cpu_percent": 668.15,
+            "mem_used_bytes": 6239513739.264,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 706000000.0,
+            "net_out_bytes": 4240000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 1420000000.0,
+            "pids": 816
+          },
+          {
+            "name": "lakehouse-iceberg-rest",
+            "cpu_percent": 4.22,
+            "mem_used_bytes": 446483660.8,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 4300000000.0,
+            "net_out_bytes": 496000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 355000000.0,
+            "pids": 74
+          },
+          {
+            "name": "lakehouse-ceph-rgw",
+            "cpu_percent": 2.62,
+            "mem_used_bytes": 198495436.8,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 1200000000.0,
+            "net_out_bytes": 1270000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 0.0,
+            "pids": 604
+          },
+          {
+            "name": "lakehouse-ceph-osd",
+            "cpu_percent": 1.01,
+            "mem_used_bytes": 658191155.2,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 808000000.0,
+            "net_out_bytes": 22800000000.0,
+            "blk_read_bytes": 101000000.0,
+            "blk_write_bytes": 6380000000.0,
+            "pids": 63
+          },
+          {
+            "name": "lakehouse-ceph-mon",
+            "cpu_percent": 0.68,
+            "mem_used_bytes": 430230732.8,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 14800000000.0,
+            "net_out_bytes": 795000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 91600000000.0,
+            "pids": 26
+          }
+        ]
+      },
+      {
+        "t_s": 23.497,
+        "rows": [
+          {
+            "name": "lakehouse-trino",
+            "cpu_percent": 811.09,
+            "mem_used_bytes": 6240587481.088,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 707000000.0,
+            "net_out_bytes": 4240000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 1420000000.0,
+            "pids": 823
+          },
+          {
+            "name": "lakehouse-iceberg-rest",
+            "cpu_percent": 3.53,
+            "mem_used_bytes": 446483660.8,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 4300000000.0,
+            "net_out_bytes": 496000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 355000000.0,
+            "pids": 74
+          },
+          {
+            "name": "lakehouse-ceph-rgw",
+            "cpu_percent": 2.32,
+            "mem_used_bytes": 198495436.8,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 1200000000.0,
+            "net_out_bytes": 1270000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 0.0,
+            "pids": 604
+          },
+          {
+            "name": "lakehouse-ceph-osd",
+            "cpu_percent": 1.38,
+            "mem_used_bytes": 657981440.0,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 808000000.0,
+            "net_out_bytes": 22800000000.0,
+            "blk_read_bytes": 101000000.0,
+            "blk_write_bytes": 6380000000.0,
+            "pids": 63
+          },
+          {
+            "name": "lakehouse-ceph-mon",
+            "cpu_percent": 0.74,
+            "mem_used_bytes": 430230732.8,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 14800000000.0,
+            "net_out_bytes": 795000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 91600000000.0,
+            "pids": 26
+          }
+        ]
+      },
+      {
+        "t_s": 25.523,
+        "rows": [
+          {
+            "name": "lakehouse-trino",
+            "cpu_percent": 743.32,
+            "mem_used_bytes": 6241661222.912,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 707000000.0,
+            "net_out_bytes": 4240000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 1420000000.0,
+            "pids": 830
+          },
+          {
+            "name": "lakehouse-iceberg-rest",
+            "cpu_percent": 4.44,
+            "mem_used_bytes": 446378803.2,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 4300000000.0,
+            "net_out_bytes": 496000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 355000000.0,
+            "pids": 73
+          },
+          {
+            "name": "lakehouse-ceph-rgw",
+            "cpu_percent": 2.72,
+            "mem_used_bytes": 198495436.8,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 1200000000.0,
+            "net_out_bytes": 1270000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 0.0,
+            "pids": 604
+          },
+          {
+            "name": "lakehouse-ceph-osd",
+            "cpu_percent": 0.85,
+            "mem_used_bytes": 657981440.0,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 808000000.0,
+            "net_out_bytes": 22800000000.0,
+            "blk_read_bytes": 101000000.0,
+            "blk_write_bytes": 6380000000.0,
+            "pids": 63
+          },
+          {
+            "name": "lakehouse-ceph-mon",
+            "cpu_percent": 0.62,
+            "mem_used_bytes": 430335590.4,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 14800000000.0,
+            "net_out_bytes": 795000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 91600000000.0,
+            "pids": 26
+          }
+        ]
+      },
+      {
+        "t_s": 27.547,
+        "rows": [
+          {
+            "name": "lakehouse-trino",
+            "cpu_percent": 746.18,
+            "mem_used_bytes": 6243808706.56,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 707000000.0,
+            "net_out_bytes": 4250000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 1430000000.0,
+            "pids": 839
+          },
+          {
+            "name": "lakehouse-iceberg-rest",
+            "cpu_percent": 5.95,
+            "mem_used_bytes": 446378803.2,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 4300000000.0,
+            "net_out_bytes": 497000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 355000000.0,
+            "pids": 73
+          },
+          {
+            "name": "lakehouse-ceph-rgw",
+            "cpu_percent": 2.82,
+            "mem_used_bytes": 198495436.8,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 1200000000.0,
+            "net_out_bytes": 1270000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 0.0,
+            "pids": 604
+          },
+          {
+            "name": "lakehouse-ceph-osd",
+            "cpu_percent": 1.4,
+            "mem_used_bytes": 657981440.0,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 808000000.0,
+            "net_out_bytes": 22800000000.0,
+            "blk_read_bytes": 101000000.0,
+            "blk_write_bytes": 6380000000.0,
+            "pids": 63
+          },
+          {
+            "name": "lakehouse-ceph-mon",
+            "cpu_percent": 0.75,
+            "mem_used_bytes": 430335590.4,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 14800000000.0,
+            "net_out_bytes": 795000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 91600000000.0,
+            "pids": 26
+          }
+        ]
+      },
+      {
+        "t_s": 29.584,
+        "rows": [
+          {
+            "name": "lakehouse-trino",
+            "cpu_percent": 710.51,
+            "mem_used_bytes": 6242734964.736,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 707000000.0,
+            "net_out_bytes": 4250000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 1430000000.0,
+            "pids": 847
+          },
+          {
+            "name": "lakehouse-iceberg-rest",
+            "cpu_percent": 4.66,
+            "mem_used_bytes": 446378803.2,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 4300000000.0,
+            "net_out_bytes": 497000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 355000000.0,
+            "pids": 73
+          },
+          {
+            "name": "lakehouse-ceph-rgw",
+            "cpu_percent": 2.71,
+            "mem_used_bytes": 198495436.8,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 1200000000.0,
+            "net_out_bytes": 1270000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 0.0,
+            "pids": 604
+          },
+          {
+            "name": "lakehouse-ceph-osd",
+            "cpu_percent": 1.01,
+            "mem_used_bytes": 657981440.0,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 808000000.0,
+            "net_out_bytes": 22800000000.0,
+            "blk_read_bytes": 101000000.0,
+            "blk_write_bytes": 6380000000.0,
+            "pids": 63
+          },
+          {
+            "name": "lakehouse-ceph-mon",
+            "cpu_percent": 0.64,
+            "mem_used_bytes": 430440448.0,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 14800000000.0,
+            "net_out_bytes": 795000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 91600000000.0,
+            "pids": 26
+          }
+        ]
+      },
+      {
+        "t_s": 31.606,
+        "rows": [
+          {
+            "name": "lakehouse-trino",
+            "cpu_percent": 652.87,
+            "mem_used_bytes": 6245956190.208,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 707000000.0,
+            "net_out_bytes": 4250000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 1430000000.0,
+            "pids": 855
+          },
+          {
+            "name": "lakehouse-iceberg-rest",
+            "cpu_percent": 3.73,
+            "mem_used_bytes": 446378803.2,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 4300000000.0,
+            "net_out_bytes": 497000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 355000000.0,
+            "pids": 73
+          },
+          {
+            "name": "lakehouse-ceph-rgw",
+            "cpu_percent": 2.74,
+            "mem_used_bytes": 198495436.8,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 1200000000.0,
+            "net_out_bytes": 1280000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 0.0,
+            "pids": 604
+          },
+          {
+            "name": "lakehouse-ceph-osd",
+            "cpu_percent": 1.28,
+            "mem_used_bytes": 657981440.0,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 808000000.0,
+            "net_out_bytes": 22800000000.0,
+            "blk_read_bytes": 101000000.0,
+            "blk_write_bytes": 6380000000.0,
+            "pids": 63
+          },
+          {
+            "name": "lakehouse-ceph-mon",
+            "cpu_percent": 0.77,
+            "mem_used_bytes": 430335590.4,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 14800000000.0,
+            "net_out_bytes": 795000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 91600000000.0,
+            "pids": 26
+          }
+        ]
+      },
+      {
+        "t_s": 33.634,
+        "rows": [
+          {
+            "name": "lakehouse-trino",
+            "cpu_percent": 852.1,
+            "mem_used_bytes": 6245956190.208,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 707000000.0,
+            "net_out_bytes": 4250000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 1430000000.0,
+            "pids": 861
+          },
+          {
+            "name": "lakehouse-iceberg-rest",
+            "cpu_percent": 3.66,
+            "mem_used_bytes": 446378803.2,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 4300000000.0,
+            "net_out_bytes": 497000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 355000000.0,
+            "pids": 73
+          },
+          {
+            "name": "lakehouse-ceph-rgw",
+            "cpu_percent": 2.05,
+            "mem_used_bytes": 198495436.8,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 1200000000.0,
+            "net_out_bytes": 1280000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 0.0,
+            "pids": 604
+          },
+          {
+            "name": "lakehouse-ceph-osd",
+            "cpu_percent": 1.07,
+            "mem_used_bytes": 657981440.0,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 808000000.0,
+            "net_out_bytes": 22800000000.0,
+            "blk_read_bytes": 101000000.0,
+            "blk_write_bytes": 6380000000.0,
+            "pids": 63
+          },
+          {
+            "name": "lakehouse-ceph-mon",
+            "cpu_percent": 0.97,
+            "mem_used_bytes": 430335590.4,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 14800000000.0,
+            "net_out_bytes": 795000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 91600000000.0,
+            "pids": 26
+          }
+        ]
+      },
+      {
+        "t_s": 35.663,
+        "rows": [
+          {
+            "name": "lakehouse-trino",
+            "cpu_percent": 549.26,
+            "mem_used_bytes": 6243808706.56,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 707000000.0,
+            "net_out_bytes": 4250000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 1430000000.0,
+            "pids": 867
+          },
+          {
+            "name": "lakehouse-iceberg-rest",
+            "cpu_percent": 4.91,
+            "mem_used_bytes": 446588518.4,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 4300000000.0,
+            "net_out_bytes": 497000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 355000000.0,
+            "pids": 73
+          },
+          {
+            "name": "lakehouse-ceph-rgw",
+            "cpu_percent": 3.73,
+            "mem_used_bytes": 198495436.8,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 1200000000.0,
+            "net_out_bytes": 1280000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 0.0,
+            "pids": 604
+          },
+          {
+            "name": "lakehouse-ceph-osd",
+            "cpu_percent": 1.3,
+            "mem_used_bytes": 657981440.0,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 808000000.0,
+            "net_out_bytes": 22800000000.0,
+            "blk_read_bytes": 101000000.0,
+            "blk_write_bytes": 6380000000.0,
+            "pids": 63
+          },
+          {
+            "name": "lakehouse-ceph-mon",
+            "cpu_percent": 0.84,
+            "mem_used_bytes": 430440448.0,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 14800000000.0,
+            "net_out_bytes": 795000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 91600000000.0,
+            "pids": 26
+          }
+        ]
+      },
+      {
+        "t_s": 37.696,
+        "rows": [
+          {
+            "name": "lakehouse-trino",
+            "cpu_percent": 749.29,
+            "mem_used_bytes": 6244882448.384,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 707000000.0,
+            "net_out_bytes": 4250000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 1430000000.0,
+            "pids": 873
+          },
+          {
+            "name": "lakehouse-iceberg-rest",
+            "cpu_percent": 4.66,
+            "mem_used_bytes": 446378803.2,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 4310000000.0,
+            "net_out_bytes": 497000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 355000000.0,
+            "pids": 73
+          },
+          {
+            "name": "lakehouse-ceph-rgw",
+            "cpu_percent": 3.04,
+            "mem_used_bytes": 198495436.8,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 1200000000.0,
+            "net_out_bytes": 1280000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 0.0,
+            "pids": 604
+          },
+          {
+            "name": "lakehouse-ceph-osd",
+            "cpu_percent": 1.3,
+            "mem_used_bytes": 657981440.0,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 808000000.0,
+            "net_out_bytes": 22800000000.0,
+            "blk_read_bytes": 101000000.0,
+            "blk_write_bytes": 6380000000.0,
+            "pids": 63
+          },
+          {
+            "name": "lakehouse-ceph-mon",
+            "cpu_percent": 0.8,
+            "mem_used_bytes": 430440448.0,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 14800000000.0,
+            "net_out_bytes": 795000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 91600000000.0,
+            "pids": 26
+          }
+        ]
+      },
+      {
+        "t_s": 39.724,
+        "rows": [
+          {
+            "name": "lakehouse-trino",
+            "cpu_percent": 800.59,
+            "mem_used_bytes": 6245956190.208,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 707000000.0,
+            "net_out_bytes": 4250000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 1430000000.0,
+            "pids": 881
+          },
+          {
+            "name": "lakehouse-iceberg-rest",
+            "cpu_percent": 10.87,
+            "mem_used_bytes": 446378803.2,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 4310000000.0,
+            "net_out_bytes": 497000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 355000000.0,
+            "pids": 73
+          },
+          {
+            "name": "lakehouse-ceph-rgw",
+            "cpu_percent": 2.94,
+            "mem_used_bytes": 198495436.8,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 1200000000.0,
+            "net_out_bytes": 1280000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 0.0,
+            "pids": 604
+          },
+          {
+            "name": "lakehouse-ceph-osd",
+            "cpu_percent": 1.24,
+            "mem_used_bytes": 657981440.0,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 808000000.0,
+            "net_out_bytes": 22800000000.0,
+            "blk_read_bytes": 101000000.0,
+            "blk_write_bytes": 6380000000.0,
+            "pids": 63
+          },
+          {
+            "name": "lakehouse-ceph-mon",
+            "cpu_percent": 0.69,
+            "mem_used_bytes": 430440448.0,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 14800000000.0,
+            "net_out_bytes": 795000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 91600000000.0,
+            "pids": 26
+          }
+        ]
+      },
+      {
+        "t_s": 41.749,
+        "rows": [
+          {
+            "name": "lakehouse-trino",
+            "cpu_percent": 620.68,
+            "mem_used_bytes": 6244882448.384,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 708000000.0,
+            "net_out_bytes": 4250000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 1430000000.0,
+            "pids": 888
+          },
+          {
+            "name": "lakehouse-iceberg-rest",
+            "cpu_percent": 4.11,
+            "mem_used_bytes": 446378803.2,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 4310000000.0,
+            "net_out_bytes": 497000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 355000000.0,
+            "pids": 73
+          },
+          {
+            "name": "lakehouse-ceph-rgw",
+            "cpu_percent": 2.88,
+            "mem_used_bytes": 198495436.8,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 1200000000.0,
+            "net_out_bytes": 1280000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 0.0,
+            "pids": 604
+          },
+          {
+            "name": "lakehouse-ceph-osd",
+            "cpu_percent": 1.04,
+            "mem_used_bytes": 657981440.0,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 808000000.0,
+            "net_out_bytes": 22800000000.0,
+            "blk_read_bytes": 101000000.0,
+            "blk_write_bytes": 6380000000.0,
+            "pids": 63
+          },
+          {
+            "name": "lakehouse-ceph-mon",
+            "cpu_percent": 0.81,
+            "mem_used_bytes": 430440448.0,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 14800000000.0,
+            "net_out_bytes": 795000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 91600000000.0,
+            "pids": 26
+          }
+        ]
+      },
+      {
+        "t_s": 43.774,
+        "rows": [
+          {
+            "name": "lakehouse-trino",
+            "cpu_percent": 715.65,
+            "mem_used_bytes": 6247029932.032,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 708000000.0,
+            "net_out_bytes": 4250000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 1430000000.0,
+            "pids": 896
+          },
+          {
+            "name": "lakehouse-iceberg-rest",
+            "cpu_percent": 5.5,
+            "mem_used_bytes": 446588518.4,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 4310000000.0,
+            "net_out_bytes": 497000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 355000000.0,
+            "pids": 73
+          },
+          {
+            "name": "lakehouse-ceph-rgw",
+            "cpu_percent": 3.16,
+            "mem_used_bytes": 198495436.8,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 1200000000.0,
+            "net_out_bytes": 1280000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 0.0,
+            "pids": 604
+          },
+          {
+            "name": "lakehouse-ceph-osd",
+            "cpu_percent": 1.73,
+            "mem_used_bytes": 657981440.0,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 808000000.0,
+            "net_out_bytes": 22800000000.0,
+            "blk_read_bytes": 101000000.0,
+            "blk_write_bytes": 6380000000.0,
+            "pids": 63
+          },
+          {
+            "name": "lakehouse-ceph-mon",
+            "cpu_percent": 0.91,
+            "mem_used_bytes": 430440448.0,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 14800000000.0,
+            "net_out_bytes": 795000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 91600000000.0,
+            "pids": 26
+          }
+        ]
+      },
+      {
+        "t_s": 45.813,
+        "rows": [
+          {
+            "name": "lakehouse-trino",
+            "cpu_percent": 723.9,
+            "mem_used_bytes": 6247029932.032,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 708000000.0,
+            "net_out_bytes": 4250000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 1430000000.0,
+            "pids": 902
+          },
+          {
+            "name": "lakehouse-iceberg-rest",
+            "cpu_percent": 4.16,
+            "mem_used_bytes": 446378803.2,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 4310000000.0,
+            "net_out_bytes": 497000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 355000000.0,
+            "pids": 73
+          },
+          {
+            "name": "lakehouse-ceph-rgw",
+            "cpu_percent": 2.67,
+            "mem_used_bytes": 198495436.8,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 1200000000.0,
+            "net_out_bytes": 1280000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 0.0,
+            "pids": 604
+          },
+          {
+            "name": "lakehouse-ceph-osd",
+            "cpu_percent": 0.87,
+            "mem_used_bytes": 657981440.0,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 809000000.0,
+            "net_out_bytes": 22800000000.0,
+            "blk_read_bytes": 101000000.0,
+            "blk_write_bytes": 6380000000.0,
+            "pids": 63
+          },
+          {
+            "name": "lakehouse-ceph-mon",
+            "cpu_percent": 0.67,
+            "mem_used_bytes": 430545305.6,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 14800000000.0,
+            "net_out_bytes": 795000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 91600000000.0,
+            "pids": 26
+          }
+        ]
+      },
+      {
+        "t_s": 47.84,
+        "rows": [
+          {
+            "name": "lakehouse-trino",
+            "cpu_percent": 663.89,
+            "mem_used_bytes": 6248103673.856,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 708000000.0,
+            "net_out_bytes": 4250000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 1430000000.0,
+            "pids": 908
+          },
+          {
+            "name": "lakehouse-iceberg-rest",
+            "cpu_percent": 3.87,
+            "mem_used_bytes": 446378803.2,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 4310000000.0,
+            "net_out_bytes": 497000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 355000000.0,
+            "pids": 73
+          },
+          {
+            "name": "lakehouse-ceph-rgw",
+            "cpu_percent": 2.12,
+            "mem_used_bytes": 198495436.8,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 1200000000.0,
+            "net_out_bytes": 1280000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 0.0,
+            "pids": 604
+          },
+          {
+            "name": "lakehouse-ceph-osd",
+            "cpu_percent": 1.41,
+            "mem_used_bytes": 657981440.0,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 809000000.0,
+            "net_out_bytes": 22800000000.0,
+            "blk_read_bytes": 101000000.0,
+            "blk_write_bytes": 6380000000.0,
+            "pids": 63
+          },
+          {
+            "name": "lakehouse-ceph-mon",
+            "cpu_percent": 1.26,
+            "mem_used_bytes": 430545305.6,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 14800000000.0,
+            "net_out_bytes": 795000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 91600000000.0,
+            "pids": 26
+          }
+        ]
+      },
+      {
+        "t_s": 49.871,
+        "rows": [
+          {
+            "name": "lakehouse-trino",
+            "cpu_percent": 794.8,
+            "mem_used_bytes": 6248103673.856,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 708000000.0,
+            "net_out_bytes": 4260000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 1430000000.0,
+            "pids": 914
+          },
+          {
+            "name": "lakehouse-iceberg-rest",
+            "cpu_percent": 4.94,
+            "mem_used_bytes": 446378803.2,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 4310000000.0,
+            "net_out_bytes": 498000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 355000000.0,
+            "pids": 73
+          },
+          {
+            "name": "lakehouse-ceph-rgw",
+            "cpu_percent": 2.92,
+            "mem_used_bytes": 198495436.8,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 1200000000.0,
+            "net_out_bytes": 1280000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 0.0,
+            "pids": 604
+          },
+          {
+            "name": "lakehouse-ceph-osd",
+            "cpu_percent": 0.96,
+            "mem_used_bytes": 657981440.0,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 809000000.0,
+            "net_out_bytes": 22800000000.0,
+            "blk_read_bytes": 101000000.0,
+            "blk_write_bytes": 6380000000.0,
+            "pids": 63
+          },
+          {
+            "name": "lakehouse-ceph-mon",
+            "cpu_percent": 0.73,
+            "mem_used_bytes": 430545305.6,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 14800000000.0,
+            "net_out_bytes": 795000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 91600000000.0,
+            "pids": 26
+          }
+        ]
+      },
+      {
+        "t_s": 51.893,
+        "rows": [
+          {
+            "name": "lakehouse-trino",
+            "cpu_percent": 673.52,
+            "mem_used_bytes": 6250251157.504,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 708000000.0,
+            "net_out_bytes": 4260000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 1430000000.0,
+            "pids": 922
+          },
+          {
+            "name": "lakehouse-iceberg-rest",
+            "cpu_percent": 3.99,
+            "mem_used_bytes": 446378803.2,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 4310000000.0,
+            "net_out_bytes": 498000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 355000000.0,
+            "pids": 73
+          },
+          {
+            "name": "lakehouse-ceph-rgw",
+            "cpu_percent": 2.63,
+            "mem_used_bytes": 198495436.8,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 1200000000.0,
+            "net_out_bytes": 1280000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 0.0,
+            "pids": 604
+          },
+          {
+            "name": "lakehouse-ceph-osd",
+            "cpu_percent": 1.42,
+            "mem_used_bytes": 657981440.0,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 809000000.0,
+            "net_out_bytes": 22800000000.0,
+            "blk_read_bytes": 101000000.0,
+            "blk_write_bytes": 6380000000.0,
+            "pids": 63
+          },
+          {
+            "name": "lakehouse-ceph-mon",
+            "cpu_percent": 0.69,
+            "mem_used_bytes": 430545305.6,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 14800000000.0,
+            "net_out_bytes": 795000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 91600000000.0,
+            "pids": 26
+          }
+        ]
+      },
+      {
+        "t_s": 53.921,
+        "rows": [
+          {
+            "name": "lakehouse-trino",
+            "cpu_percent": 482.84,
+            "mem_used_bytes": 6250251157.504,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 708000000.0,
+            "net_out_bytes": 4260000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 1430000000.0,
+            "pids": 929
+          },
+          {
+            "name": "lakehouse-iceberg-rest",
+            "cpu_percent": 4.52,
+            "mem_used_bytes": 446378803.2,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 4310000000.0,
+            "net_out_bytes": 498000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 355000000.0,
+            "pids": 73
+          },
+          {
+            "name": "lakehouse-ceph-rgw",
+            "cpu_percent": 2.5,
+            "mem_used_bytes": 198495436.8,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 1200000000.0,
+            "net_out_bytes": 1280000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 0.0,
+            "pids": 604
+          },
+          {
+            "name": "lakehouse-ceph-osd",
+            "cpu_percent": 1.13,
+            "mem_used_bytes": 657981440.0,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 809000000.0,
+            "net_out_bytes": 22800000000.0,
+            "blk_read_bytes": 101000000.0,
+            "blk_write_bytes": 6380000000.0,
+            "pids": 63
+          },
+          {
+            "name": "lakehouse-ceph-mon",
+            "cpu_percent": 1.42,
+            "mem_used_bytes": 430545305.6,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 14800000000.0,
+            "net_out_bytes": 795000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 91600000000.0,
+            "pids": 26
+          }
+        ]
+      },
+      {
+        "t_s": 55.95,
+        "rows": [
+          {
+            "name": "lakehouse-trino",
+            "cpu_percent": 450.31,
+            "mem_used_bytes": 6250251157.504,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 708000000.0,
+            "net_out_bytes": 4260000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 1430000000.0,
+            "pids": 936
+          },
+          {
+            "name": "lakehouse-iceberg-rest",
+            "cpu_percent": 4.84,
+            "mem_used_bytes": 446378803.2,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 4310000000.0,
+            "net_out_bytes": 498000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 355000000.0,
+            "pids": 73
+          },
+          {
+            "name": "lakehouse-ceph-rgw",
+            "cpu_percent": 2.64,
+            "mem_used_bytes": 198495436.8,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 1200000000.0,
+            "net_out_bytes": 1280000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 0.0,
+            "pids": 604
+          },
+          {
+            "name": "lakehouse-ceph-osd",
+            "cpu_percent": 0.81,
+            "mem_used_bytes": 657981440.0,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 809000000.0,
+            "net_out_bytes": 22800000000.0,
+            "blk_read_bytes": 101000000.0,
+            "blk_write_bytes": 6380000000.0,
+            "pids": 63
+          },
+          {
+            "name": "lakehouse-ceph-mon",
+            "cpu_percent": 0.78,
+            "mem_used_bytes": 430650163.2,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 14800000000.0,
+            "net_out_bytes": 795000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 91600000000.0,
+            "pids": 26
+          }
+        ]
+      },
+      {
+        "t_s": 57.974,
+        "rows": [
+          {
+            "name": "lakehouse-trino",
+            "cpu_percent": 790.22,
+            "mem_used_bytes": 6250251157.504,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 709000000.0,
+            "net_out_bytes": 4260000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 1430000000.0,
+            "pids": 944
+          },
+          {
+            "name": "lakehouse-iceberg-rest",
+            "cpu_percent": 4.64,
+            "mem_used_bytes": 446378803.2,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 4320000000.0,
+            "net_out_bytes": 498000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 355000000.0,
+            "pids": 73
+          },
+          {
+            "name": "lakehouse-ceph-rgw",
+            "cpu_percent": 2.54,
+            "mem_used_bytes": 198495436.8,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 1210000000.0,
+            "net_out_bytes": 1280000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 0.0,
+            "pids": 604
+          },
+          {
+            "name": "lakehouse-ceph-osd",
+            "cpu_percent": 1.13,
+            "mem_used_bytes": 657981440.0,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 809000000.0,
+            "net_out_bytes": 22800000000.0,
+            "blk_read_bytes": 101000000.0,
+            "blk_write_bytes": 6380000000.0,
+            "pids": 63
+          },
+          {
+            "name": "lakehouse-ceph-mon",
+            "cpu_percent": 1.35,
+            "mem_used_bytes": 430650163.2,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 14800000000.0,
+            "net_out_bytes": 795000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 91600000000.0,
+            "pids": 26
+          }
+        ]
+      },
+      {
+        "t_s": 60.005,
+        "rows": [
+          {
+            "name": "lakehouse-trino",
+            "cpu_percent": 769.78,
+            "mem_used_bytes": 6251324899.328,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 709000000.0,
+            "net_out_bytes": 4260000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 1430000000.0,
+            "pids": 953
+          },
+          {
+            "name": "lakehouse-iceberg-rest",
+            "cpu_percent": 4.48,
+            "mem_used_bytes": 446378803.2,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 4320000000.0,
+            "net_out_bytes": 498000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 355000000.0,
+            "pids": 73
+          },
+          {
+            "name": "lakehouse-ceph-rgw",
+            "cpu_percent": 2.76,
+            "mem_used_bytes": 198495436.8,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 1210000000.0,
+            "net_out_bytes": 1280000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 0.0,
+            "pids": 604
+          },
+          {
+            "name": "lakehouse-ceph-osd",
+            "cpu_percent": 1.27,
+            "mem_used_bytes": 657981440.0,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 809000000.0,
+            "net_out_bytes": 22800000000.0,
+            "blk_read_bytes": 101000000.0,
+            "blk_write_bytes": 6380000000.0,
+            "pids": 63
+          },
+          {
+            "name": "lakehouse-ceph-mon",
+            "cpu_percent": 0.48,
+            "mem_used_bytes": 430859878.4,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 14800000000.0,
+            "net_out_bytes": 795000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 91600000000.0,
+            "pids": 26
+          }
+        ]
+      },
+      {
+        "t_s": 62.03,
+        "rows": [
+          {
+            "name": "lakehouse-trino",
+            "cpu_percent": 619.28,
+            "mem_used_bytes": 6251324899.328,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 709000000.0,
+            "net_out_bytes": 4260000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 1430000000.0,
+            "pids": 951
+          },
+          {
+            "name": "lakehouse-iceberg-rest",
+            "cpu_percent": 4.28,
+            "mem_used_bytes": 446378803.2,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 4320000000.0,
+            "net_out_bytes": 498000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 355000000.0,
+            "pids": 73
+          },
+          {
+            "name": "lakehouse-ceph-rgw",
+            "cpu_percent": 2.92,
+            "mem_used_bytes": 198495436.8,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 1210000000.0,
+            "net_out_bytes": 1280000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 0.0,
+            "pids": 604
+          },
+          {
+            "name": "lakehouse-ceph-osd",
+            "cpu_percent": 1.07,
+            "mem_used_bytes": 657981440.0,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 809000000.0,
+            "net_out_bytes": 22800000000.0,
+            "blk_read_bytes": 101000000.0,
+            "blk_write_bytes": 6380000000.0,
+            "pids": 63
+          },
+          {
+            "name": "lakehouse-ceph-mon",
+            "cpu_percent": 0.71,
+            "mem_used_bytes": 430650163.2,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 14800000000.0,
+            "net_out_bytes": 795000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 91600000000.0,
+            "pids": 26
+          }
+        ]
+      },
+      {
+        "t_s": 64.062,
+        "rows": [
+          {
+            "name": "lakehouse-trino",
+            "cpu_percent": 522.26,
+            "mem_used_bytes": 6251324899.328,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 709000000.0,
+            "net_out_bytes": 4260000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 1430000000.0,
+            "pids": 946
+          },
+          {
+            "name": "lakehouse-iceberg-rest",
+            "cpu_percent": 5.22,
+            "mem_used_bytes": 446903091.2,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 4320000000.0,
+            "net_out_bytes": 498000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 355000000.0,
+            "pids": 73
+          },
+          {
+            "name": "lakehouse-ceph-rgw",
+            "cpu_percent": 3.29,
+            "mem_used_bytes": 198495436.8,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 1210000000.0,
+            "net_out_bytes": 1280000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 0.0,
+            "pids": 604
+          },
+          {
+            "name": "lakehouse-ceph-osd",
+            "cpu_percent": 1.28,
+            "mem_used_bytes": 657981440.0,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 809000000.0,
+            "net_out_bytes": 22800000000.0,
+            "blk_read_bytes": 101000000.0,
+            "blk_write_bytes": 6380000000.0,
+            "pids": 63
+          },
+          {
+            "name": "lakehouse-ceph-mon",
+            "cpu_percent": 0.95,
+            "mem_used_bytes": 430650163.2,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 14800000000.0,
+            "net_out_bytes": 795000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 91600000000.0,
+            "pids": 26
+          }
+        ]
+      },
+      {
+        "t_s": 66.093,
+        "rows": [
+          {
+            "name": "lakehouse-trino",
+            "cpu_percent": 237.71,
+            "mem_used_bytes": 6250251157.504,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 709000000.0,
+            "net_out_bytes": 4260000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 1430000000.0,
+            "pids": 943
+          },
+          {
+            "name": "lakehouse-iceberg-rest",
+            "cpu_percent": 0.44,
+            "mem_used_bytes": 446378803.2,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 4320000000.0,
+            "net_out_bytes": 498000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 355000000.0,
+            "pids": 73
+          },
+          {
+            "name": "lakehouse-ceph-rgw",
+            "cpu_percent": 0.35,
+            "mem_used_bytes": 198495436.8,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 1210000000.0,
+            "net_out_bytes": 1280000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 0.0,
+            "pids": 604
+          },
+          {
+            "name": "lakehouse-ceph-osd",
+            "cpu_percent": 0.27,
+            "mem_used_bytes": 657981440.0,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 809000000.0,
+            "net_out_bytes": 22800000000.0,
+            "blk_read_bytes": 101000000.0,
+            "blk_write_bytes": 6380000000.0,
+            "pids": 63
+          },
+          {
+            "name": "lakehouse-ceph-mon",
+            "cpu_percent": 0.78,
+            "mem_used_bytes": 430964736.0,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 14800000000.0,
+            "net_out_bytes": 795000000.0,
+            "blk_read_bytes": 0.0,
+            "blk_write_bytes": 91600000000.0,
+            "pids": 26
+          }
+        ]
+      }
+    ]
+  },
+  "errors": [],
+  "raw_file": "results/raw/pilot/s55t1_2000000_B1_c1_r4.requests.jsonl.gz"
+}

@@ -1,0 +1,267 @@
+{
+  "accepted_rows": [
+    {
+      "amount_cents": 100,
+      "case_id": "r01",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "customer_id": 1,
+      "event_id": "e900301",
+      "parse_degraded": false,
+      "source_offset": 0,
+      "source_partition": 0
+    },
+    {
+      "amount_cents": 200,
+      "case_id": "r04",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "customer_id": 4,
+      "event_id": "e900304",
+      "parse_degraded": false,
+      "source_offset": 3,
+      "source_partition": 0
+    },
+    {
+      "amount_cents": 300,
+      "case_id": "r06",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "customer_id": 6,
+      "event_id": "e900306",
+      "parse_degraded": false,
+      "source_offset": 5,
+      "source_partition": 0
+    }
+  ],
+  "adapter_wall_s": 19.084397,
+  "batch_blocked": false,
+  "case_count": 6,
+  "configuration": "C2",
+  "dataset_result": {
+    "affected_event_ids": [],
+    "affected_groups": [],
+    "batch_blocked": false,
+    "evaluated": true,
+    "failed": false,
+    "idempotent_duplicates": [],
+    "rules": [],
+    "scope": "none"
+  },
+  "dispositions": {
+    "r01": "accepted",
+    "r02": "quarantined",
+    "r03": "quarantined",
+    "r04": "accepted",
+    "r05": "quarantined",
+    "r06": "accepted"
+  },
+  "full_normalized_iceberg_output": [
+    [
+      "e900301",
+      "r01",
+      1,
+      100,
+      0,
+      0,
+      0
+    ],
+    [
+      "e900304",
+      "r04",
+      4,
+      200,
+      0,
+      0,
+      3
+    ],
+    [
+      "e900306",
+      "r06",
+      6,
+      300,
+      0,
+      0,
+      5
+    ]
+  ],
+  "group": "replay",
+  "iceberg_count": 3,
+  "iceberg_snapshots": [
+    {
+      "committed_at": "2026-12-05 05:07:25.934000",
+      "snapshot_id": "2613998872355126713",
+      "table": "events"
+    },
+    {
+      "committed_at": "2026-12-05 05:07:26.414000",
+      "snapshot_id": "6286108175767202611",
+      "table": "quarantine"
+    },
+    {
+      "committed_at": "2026-12-05 05:07:26.786000",
+      "snapshot_id": "6728287426413308933",
+      "table": "replay_ledger"
+    },
+    {
+      "committed_at": "2026-12-05 05:07:27.167000",
+      "snapshot_id": "6156107790753354222",
+      "table": "case_dispositions"
+    }
+  ],
+  "namespace": "s54b_s54a1205050703_c2",
+  "phase": "initial",
+  "quarantine_rows": [
+    {
+      "case_id": "r02",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "event_id": "e900302",
+      "experiment": "stage54b",
+      "original_payload": {
+        "amount_cents": -1,
+        "case_id": "r02",
+        "correction_version": 0,
+        "customer_id": 2,
+        "event_id": "e900302"
+      },
+      "phase": "initial",
+      "rule_ids": [
+        "NUM_001"
+      ],
+      "run_id": "s54a1205050703",
+      "source_offset": 1,
+      "source_partition": 0,
+      "violation_category": "record_level"
+    },
+    {
+      "case_id": "r03",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "event_id": "e900303",
+      "experiment": "stage54b",
+      "original_payload": {
+        "amount_cents": 100,
+        "case_id": "r03",
+        "correction_version": 0,
+        "customer_id": 101,
+        "event_id": "e900303"
+      },
+      "phase": "initial",
+      "rule_ids": [
+        "DOM_001",
+        "REF_001"
+      ],
+      "run_id": "s54a1205050703",
+      "source_offset": 2,
+      "source_partition": 0,
+      "violation_category": "record_level"
+    },
+    {
+      "case_id": "r05",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "event_id": "e900305",
+      "experiment": "stage54b",
+      "original_payload": {
+        "amount_cents": -5,
+        "case_id": "r05",
+        "correction_version": 0,
+        "customer_id": 5,
+        "event_id": "e900305"
+      },
+      "phase": "initial",
+      "rule_ids": [
+        "NUM_001"
+      ],
+      "run_id": "s54a1205050703",
+      "source_offset": 4,
+      "source_partition": 0,
+      "violation_category": "record_level"
+    }
+  ],
+  "replay_ledger": [
+    {
+      "case_id": "r01",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "accepted",
+      "event_id": "e900301",
+      "experiment": "stage54b",
+      "phase": "initial",
+      "run_id": "s54a1205050703",
+      "source_offset": 0,
+      "source_partition": 0
+    },
+    {
+      "case_id": "r02",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "rejected_invalid",
+      "event_id": "e900302",
+      "experiment": "stage54b",
+      "phase": "initial",
+      "run_id": "s54a1205050703",
+      "source_offset": 1,
+      "source_partition": 0
+    },
+    {
+      "case_id": "r03",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "rejected_invalid",
+      "event_id": "e900303",
+      "experiment": "stage54b",
+      "phase": "initial",
+      "run_id": "s54a1205050703",
+      "source_offset": 2,
+      "source_partition": 0
+    },
+    {
+      "case_id": "r04",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "accepted",
+      "event_id": "e900304",
+      "experiment": "stage54b",
+      "phase": "initial",
+      "run_id": "s54a1205050703",
+      "source_offset": 3,
+      "source_partition": 0
+    },
+    {
+      "case_id": "r05",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "rejected_invalid",
+      "event_id": "e900305",
+      "experiment": "stage54b",
+      "phase": "initial",
+      "run_id": "s54a1205050703",
+      "source_offset": 4,
+      "source_partition": 0
+    },
+    {
+      "case_id": "r06",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "accepted",
+      "event_id": "e900306",
+      "experiment": "stage54b",
+      "phase": "initial",
+      "run_id": "s54a1205050703",
+      "source_offset": 5,
+      "source_partition": 0
+    }
+  ],
+  "run_id": "s54a1205050703",
+  "spark_returncode": 0,
+  "timings_s": {
+    "kafka_read": 6.158670844,
+    "persistent_write": 5.352121762,
+    "query_verification": 2.095688462,
+    "spark_startup": 1.721080205,
+    "validation": 0.000323486
+  },
+  "topic": "stage54b.s54a1205050703.events"
+}

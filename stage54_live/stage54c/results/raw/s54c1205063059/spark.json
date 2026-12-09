@@ -1,0 +1,47 @@
+{
+  "accepted_count": 0,
+  "accepted_rows": [],
+  "adapter_wall_s": 16.458091548,
+  "batch_blocked": true,
+  "configuration": "Q1",
+  "current_snapshot_id": "7760175857062871759",
+  "data_files": [],
+  "dataset_result": {
+    "affected_event_ids": [
+      "e930007",
+      "e930008"
+    ],
+    "affected_groups": [],
+    "batch_blocked": true,
+    "evaluated": true,
+    "failed": true,
+    "idempotent_duplicates": [],
+    "rules": [
+      {
+        "category": "dataset_integrity",
+        "detail": "batch_amount_sum_mismatch",
+        "rule_id": "DSET_003"
+      }
+    ],
+    "scope": "batch"
+  },
+  "full_iceberg_output": [],
+  "generation": "g1",
+  "manifests": [],
+  "namespace": "s54c_s54c1205063059_d3",
+  "run_id": "s54c1205063059",
+  "snapshots": [
+    {
+      "manifest_list": "s3://lake-iceberg/warehouse/s54c_s54c1205063059_d3/events/metadata/snap-7760175857062871759-1-c4b93712-7549-4907-afd5-507c8d414f74.avro",
+      "snapshot_id": "7760175857062871759"
+    }
+  ],
+  "spark_returncode": 0,
+  "timings_s": {
+    "kafka_read": 6.244302356,
+    "persistent_write": 3.923563347,
+    "query_verification": 1.429227363,
+    "spark_startup": 1.69822334,
+    "validation": 0.0
+  }
+}

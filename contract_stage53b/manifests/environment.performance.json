@@ -1,0 +1,45 @@
+{
+  "cache_policy": {
+    "filesystem_page_cache_state_observed": false,
+    "policy": "cold workspace per repetition; every tier file written with flush+fsync; no cross-run warm-up"
+  },
+  "controlled_workload_conditions": {
+    "deterministic_seeds": true,
+    "fresh_workspace_per_repetition": true,
+    "identical_configuration_inputs_per_comparison": true,
+    "single_process_no_concurrency": true
+  },
+  "effective_resource_allocation": {
+    "cpu_count_logical": 32,
+    "dedicated_cpu_quota": null,
+    "dedicated_memory_limit": null,
+    "detail": "Single Python process, no concurrent experiment runs. No cgroup quota asserted; exclusivity not claimed.",
+    "total_memory_bytes": 135064330240
+  },
+  "generated_at": "2026-12-02T06:33:07.966084+00:00",
+  "host": {
+    "cgroup_v2_controller": "/sys/fs/cgroup/cgroup.controllers",
+    "cpu_count_logical": 32,
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "python_version": "3.10.12",
+    "total_memory_bytes": 135064330240
+  },
+  "measurement_boundaries": {
+    "clock": "time.perf_counter_ns (monotonic)",
+    "end": "after cross-tier reconciliation and visibility observation",
+    "start": "first decode of a run"
+  },
+  "purpose": "controlled performance/overhead experiments",
+  "readiness": {
+    "caveats": [
+      "Process-level CPU/RSS only; no container-level isolation.",
+      "Offline emulation replaces live services; latency is not representative of deployed infrastructure."
+    ],
+    "status": "ready_with_caveats"
+  },
+  "unobserved": {
+    "clock_sync_offset_s": null,
+    "network_bandwidth_mbps": null,
+    "note": "Not manufactured. No network transfer or distributed clock measurement was performed."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "scope": "parameters reported in the historical benchmark manifest; unverified by this kit",
+  "source_manifest": "environment.partial.json",
+  "source_manifest_sha256": "bbed9a69e9937a705dc8ab58fc56139563272f476b40ba1e9479b04d9b617e5f",
+  "reported_original_parameters": {
+    "debezium_version": "2.7.3",
+    "k6_version": "0.57.0",
+    "kafka_partitions": 1,
+    "clickhouse_consumers": 1,
+    "debezium_max_batch_size": 2000,
+    "debezium_poll_interval_ms": 500,
+    "sql_server_capture_poll_seconds": 5,
+    "clickhouse_flush_interval_ms": 1000,
+    "destination_engine": "MergeTree"
+  },
+  "architecture_only_parameters": {
+    "spark_version": "3.5",
+    "iceberg_table_format_version": 2
+  }
+}

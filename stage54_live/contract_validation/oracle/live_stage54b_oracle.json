@@ -1,0 +1,328 @@
+{
+  "diagnostic": {
+    "C0": {
+      "accepted": [
+        "d000",
+        "d001",
+        "d002",
+        "d003",
+        "d004",
+        "d005",
+        "d006",
+        "d007",
+        "d008",
+        "d009",
+        "d010",
+        "dm00",
+        "dm01",
+        "dm02",
+        "dm03",
+        "dm04",
+        "dm05",
+        "dw00",
+        "dw01",
+        "dw02",
+        "dw03",
+        "dw04",
+        "dw05",
+        "dn00",
+        "dn01",
+        "dn02",
+        "dn03",
+        "dn04",
+        "dn05",
+        "du00",
+        "du01",
+        "du02",
+        "du03",
+        "du04",
+        "du05",
+        "ddupA",
+        "ddupB",
+        "dgrpA",
+        "dgrpB",
+        "dgrpC"
+      ],
+      "batch_rejected": false,
+      "multiplicity": {
+        "e900101": 2
+      },
+      "note": "Decoding only: no validation, no deduplication, all decoded events published.",
+      "quarantined": [],
+      "superseded": []
+    },
+    "C1": {
+      "accepted": [
+        "d000",
+        "d001",
+        "d002",
+        "d003",
+        "d004",
+        "d005",
+        "d006",
+        "d007",
+        "d008",
+        "d009",
+        "d010",
+        "dn00",
+        "dn01",
+        "dn02",
+        "dn03",
+        "dn04",
+        "dn05",
+        "du00",
+        "du01",
+        "du02",
+        "du03",
+        "du04",
+        "du05",
+        "dgrpA",
+        "dgrpB",
+        "dgrpC",
+        "ddupB"
+      ],
+      "batch_rejected": false,
+      "multiplicity": {},
+      "note": "Structural only; semantic and dataset failures are not validated; identity dedup still applies.",
+      "quarantined": [
+        "dm00",
+        "dm01",
+        "dm02",
+        "dm03",
+        "dm04",
+        "dm05",
+        "dw00",
+        "dw01",
+        "dw02",
+        "dw03",
+        "dw04",
+        "dw05"
+      ],
+      "superseded": [
+        "ddupA"
+      ]
+    },
+    "C2": {
+      "accepted": [
+        "d000",
+        "d001",
+        "d002",
+        "d003",
+        "d004",
+        "d005",
+        "d006",
+        "d007",
+        "d008",
+        "d009",
+        "d010",
+        "dgrpC",
+        "ddupB"
+      ],
+      "batch_rejected": false,
+      "multiplicity": {},
+      "note": "Structural + semantic + dataset integrity; pre-publication quarantine.",
+      "quarantined": [
+        "dm00",
+        "dm01",
+        "dm02",
+        "dm03",
+        "dm04",
+        "dm05",
+        "dw00",
+        "dw01",
+        "dw02",
+        "dw03",
+        "dw04",
+        "dw05",
+        "dn00",
+        "dn01",
+        "dn02",
+        "dn03",
+        "dn04",
+        "dn05",
+        "du00",
+        "du01",
+        "du02",
+        "du03",
+        "du04",
+        "du05",
+        "dgrpA",
+        "dgrpB",
+        "ddupA"
+      ],
+      "superseded": []
+    }
+  },
+  "independent": true,
+  "integrity": {
+    "Q0": {
+      "accepted": [],
+      "batch_rejected": true,
+      "multiplicity": {},
+      "note": "Any invalid record or dataset failure rejects the whole batch; no individual classification of valid rows.",
+      "quarantined": [
+        "i00",
+        "i01",
+        "i02",
+        "i03",
+        "i04",
+        "igrpA",
+        "igrpB",
+        "igrpC",
+        "inegA",
+        "inegB"
+      ],
+      "superseded": []
+    },
+    "Q1": {
+      "accepted": [
+        "i00",
+        "i01",
+        "i02",
+        "i03",
+        "i04",
+        "igrpC"
+      ],
+      "batch_rejected": false,
+      "multiplicity": {},
+      "note": "Selective quarantine only where integrity requirements permit partial acceptance; dependent G1 is atomic.",
+      "quarantined": [
+        "igrpA",
+        "igrpB",
+        "inegA",
+        "inegB"
+      ],
+      "superseded": []
+    }
+  },
+  "predeclared_before_execution": true,
+  "replay": {
+    "final_values": {
+      "e900301": 150,
+      "e900302": 250,
+      "e900303": 350,
+      "e900304": 200,
+      "e900306": 400
+    },
+    "multiplicity": {
+      "e900301": 1,
+      "e900302": 1,
+      "e900303": 1,
+      "e900304": 1,
+      "e900306": 1
+    },
+    "never_published": [
+      "e900305"
+    ],
+    "note": "Expected outcomes derived from construction, not from any runtime output.",
+    "phase_cases": {
+      "corrections": [
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r06",
+        "r11",
+        "r12",
+        "r13",
+        "r14",
+        "r15",
+        "r16"
+      ],
+      "initial": [
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r06"
+      ],
+      "invalid_correction": [
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r06",
+        "r11",
+        "r12",
+        "r13",
+        "r14",
+        "r15",
+        "r16",
+        "r21",
+        "r31"
+      ],
+      "out_of_order": [
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r06",
+        "r11",
+        "r12",
+        "r13",
+        "r14",
+        "r15",
+        "r16",
+        "r21"
+      ]
+    },
+    "phase_expected_states": {
+      "initial": {
+        "r01": "accepted",
+        "r02": "quarantined",
+        "r03": "quarantined",
+        "r04": "accepted",
+        "r05": "quarantined",
+        "r06": "accepted"
+      }
+    },
+    "phase_final_values": {
+      "corrections": {
+        "e900301": 150,
+        "e900302": 250,
+        "e900303": 350,
+        "e900304": 200,
+        "e900306": 400
+      },
+      "initial": {
+        "e900301": 100,
+        "e900304": 200,
+        "e900306": 300
+      },
+      "invalid_correction": {
+        "e900301": 150,
+        "e900302": 250,
+        "e900303": 350,
+        "e900304": 200,
+        "e900306": 400
+      },
+      "out_of_order": {
+        "e900301": 150,
+        "e900302": 250,
+        "e900303": 350,
+        "e900304": 200,
+        "e900306": 400
+      }
+    },
+    "replay_decisions": {
+      "r01": "superseded_by_correction",
+      "r02": "rejected_invalid",
+      "r03": "rejected_invalid",
+      "r04": "accepted",
+      "r05": "rejected_invalid",
+      "r06": "superseded_by_correction",
+      "r11": "accepted_correction",
+      "r12": "accepted_correction",
+      "r13": "accepted_correction",
+      "r14": "rejected_invalid",
+      "r15": "accepted_correction",
+      "r16": "ignored_idempotent",
+      "r21": "ignored_out_of_order",
+      "r31": "rejected_invalid"
+    }
+  }
+}

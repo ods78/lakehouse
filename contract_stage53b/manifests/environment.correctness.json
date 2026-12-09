@@ -1,0 +1,42 @@
+{
+  "fixture": {
+    "inputs_jsonl_sha256": "eebc1be2e4651ebbf376b23398df9d053c0b994955cebfa27ba8f3bea6f382b0",
+    "oracle_jsonl_sha256": "7b3523df1f0ea427ae15e259251bd84e53a11a1dfdeb36048f68a92d0aded0f9",
+    "verified_against_supplied_manifest": true
+  },
+  "generated_at": "2026-12-02T06:33:07.966052+00:00",
+  "host": {
+    "cgroup_v2_controller": "/sys/fs/cgroup/cgroup.controllers",
+    "cpu_count_logical": 32,
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "python_version": "3.10.12",
+    "total_memory_bytes": 135064330240
+  },
+  "live_service_dependency": false,
+  "prerequisites": {
+    "documented_configuration": {
+      "detail": "Configuration and implementation version recorded in every run_meta.json.",
+      "status": "met"
+    },
+    "isolated_data": {
+      "detail": "Fresh workspace directory per run under contract_stage53b/workspace; supplied synthetic fixture only.",
+      "status": "met"
+    },
+    "known_expected_outcomes": {
+      "detail": "Independent oracle files under oracle/; implementation never reads them.",
+      "status": "met"
+    },
+    "traceable_observations": {
+      "detail": "Per-run observations.jsonl, checkpoints.jsonl, replay_ledger.jsonl and tier files.",
+      "status": "met"
+    }
+  },
+  "purpose": "correctness experiments",
+  "readiness": {
+    "caveats": [
+      "Offline emulated tier representations; not a live-service integration test.",
+      "Five pilot repetitions are not a statistically justified sample size."
+    ],
+    "status": "ready_for_correctness"
+  }
+}

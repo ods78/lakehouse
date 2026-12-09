@@ -1,0 +1,3423 @@
+{
+  "catalog": "s54d_cat_s54d1207140101",
+  "catalog_config_evidence": {
+    "iceberg.catalog.type": "rest",
+    "redacted_ddl": "CREATE EXTERNAL CATALOG s54d_cat_s54d1207140101 PROPERTIES (\"type\"=\"iceberg\",\"iceberg.catalog.type\"=\"rest\",\"uri\"=\"http://iceberg-rest:8181\",\"aws.s3.endpoint\"=\"http://ceph-rgw:8080\",\"aws.s3.access_key\"=\"<redacted>\",\"aws.s3.secret_key\"=\"<redacted>\",\"aws.region\"=\"us-east-1\")",
+    "shared_rest_endpoint": true,
+    "type": "iceberg"
+  },
+  "engine_versions": {
+    "spark": "/___/ .__/\\_,_/_/ /_/\\_\\   version 3.5.1",
+    "starrocks": "5.1.0",
+    "trino": "476"
+  },
+  "namespace": "s54d_s54d1207140101_it",
+  "no_native_copy_required": true,
+  "run_id": "s54d1207140101",
+  "states": {
+    "v1": {
+      "all_match": true,
+      "ceph": {
+        "current_snapshot_id": "8218787930216948640",
+        "metadata_bytes_read": 2521,
+        "metadata_location": "s3://lake-iceberg/warehouse/s54d_s54d1207140101_it/events/metadata/00000-43fdbad6-f3c6-4e60-9134-957ecb4aff9e.metadata.json",
+        "metadata_sha256": "a4d4d8ce91e551a3c2fe60a0e44a05af832fb6b539b1722abf4eefdfa6faff79",
+        "objects": [
+          {
+            "bytes": 4467,
+            "path": "lake-iceberg/warehouse/s54d_s54d1207140101_it/events/metadata/snap-8218787930216948640-1-c2c4bb0d-2807-4e3a-8832-fa207da85ec2.avro",
+            "readable": true,
+            "sha256": "2c55b340a975c53f89dae76fc2e3e0e8ef99e5a81af41251a222818d9d9a1e01"
+          }
+        ]
+      },
+      "checks": {
+        "spark": {
+          "IT-01_full": {
+            "expected": [
+              [
+                1,
+                "A",
+                "10.50",
+                2,
+                null
+              ],
+              [
+                2,
+                "A",
+                "20.25",
+                1,
+                "note-a"
+              ],
+              [
+                2,
+                "A",
+                "20.25",
+                1,
+                "note-a"
+              ],
+              [
+                3,
+                "A",
+                "5.00",
+                3,
+                null
+              ],
+              [
+                4,
+                "B",
+                "100.10",
+                1,
+                "note-b"
+              ],
+              [
+                5,
+                "B",
+                "0.00",
+                0,
+                null
+              ],
+              [
+                6,
+                "B",
+                "7.75",
+                4,
+                "note-b2"
+              ],
+              [
+                7,
+                "C",
+                "3.33",
+                2,
+                null
+              ],
+              [
+                8,
+                "C",
+                "3.33",
+                2,
+                null
+              ],
+              [
+                9,
+                "C",
+                "50.00",
+                1,
+                "note-c"
+              ],
+              [
+                10,
+                "D",
+                "12.00",
+                1,
+                "note-d"
+              ],
+              [
+                11,
+                "D",
+                "8.00",
+                1,
+                null
+              ]
+            ],
+            "match": true,
+            "observed": [
+              [
+                1,
+                "A",
+                "10.50",
+                2,
+                null
+              ],
+              [
+                2,
+                "A",
+                "20.25",
+                1,
+                "note-a"
+              ],
+              [
+                2,
+                "A",
+                "20.25",
+                1,
+                "note-a"
+              ],
+              [
+                3,
+                "A",
+                "5.00",
+                3,
+                null
+              ],
+              [
+                4,
+                "B",
+                "100.10",
+                1,
+                "note-b"
+              ],
+              [
+                5,
+                "B",
+                "0.00",
+                0,
+                null
+              ],
+              [
+                6,
+                "B",
+                "7.75",
+                4,
+                "note-b2"
+              ],
+              [
+                7,
+                "C",
+                "3.33",
+                2,
+                null
+              ],
+              [
+                8,
+                "C",
+                "3.33",
+                2,
+                null
+              ],
+              [
+                9,
+                "C",
+                "50.00",
+                1,
+                "note-c"
+              ],
+              [
+                10,
+                "D",
+                "12.00",
+                1,
+                "note-d"
+              ],
+              [
+                11,
+                "D",
+                "8.00",
+                1,
+                null
+              ]
+            ]
+          },
+          "IT-03_grouped": {
+            "expected": [
+              [
+                "A",
+                "56.00",
+                4
+              ],
+              [
+                "B",
+                "107.85",
+                3
+              ],
+              [
+                "C",
+                "56.66",
+                3
+              ],
+              [
+                "D",
+                "20.00",
+                2
+              ]
+            ],
+            "match": true,
+            "observed": [
+              [
+                "A",
+                "56.00",
+                4
+              ],
+              [
+                "B",
+                "107.85",
+                3
+              ],
+              [
+                "C",
+                "56.66",
+                3
+              ],
+              [
+                "D",
+                "20.00",
+                2
+              ]
+            ]
+          },
+          "IT-04_join": {
+            "expected": [
+              [
+                1,
+                "A",
+                "Alpha"
+              ],
+              [
+                2,
+                "A",
+                "Alpha"
+              ],
+              [
+                2,
+                "A",
+                "Alpha"
+              ],
+              [
+                3,
+                "A",
+                "Alpha"
+              ],
+              [
+                4,
+                "B",
+                "Beta"
+              ],
+              [
+                5,
+                "B",
+                "Beta"
+              ],
+              [
+                6,
+                "B",
+                "Beta"
+              ],
+              [
+                7,
+                "C",
+                "Gamma"
+              ],
+              [
+                8,
+                "C",
+                "Gamma"
+              ],
+              [
+                9,
+                "C",
+                "Gamma"
+              ],
+              [
+                10,
+                "D",
+                "Delta"
+              ],
+              [
+                11,
+                "D",
+                "Delta"
+              ]
+            ],
+            "match": true,
+            "observed": [
+              [
+                1,
+                "A",
+                "Alpha"
+              ],
+              [
+                2,
+                "A",
+                "Alpha"
+              ],
+              [
+                2,
+                "A",
+                "Alpha"
+              ],
+              [
+                3,
+                "A",
+                "Alpha"
+              ],
+              [
+                4,
+                "B",
+                "Beta"
+              ],
+              [
+                5,
+                "B",
+                "Beta"
+              ],
+              [
+                6,
+                "B",
+                "Beta"
+              ],
+              [
+                7,
+                "C",
+                "Gamma"
+              ],
+              [
+                8,
+                "C",
+                "Gamma"
+              ],
+              [
+                9,
+                "C",
+                "Gamma"
+              ],
+              [
+                10,
+                "D",
+                "Delta"
+              ],
+              [
+                11,
+                "D",
+                "Delta"
+              ]
+            ]
+          },
+          "IT-05_nulls": {
+            "expected": 6,
+            "match": true,
+            "observed": 6
+          },
+          "IT-06_decimal": {
+            "expected": "290.92",
+            "match": true,
+            "observed": "290.92"
+          },
+          "IT-07_distinct": {
+            "expected": 11,
+            "match": true,
+            "observed": 11
+          },
+          "IT-07_multiplicity": {
+            "expected": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                1
+              ],
+              [
+                7,
+                1
+              ],
+              [
+                8,
+                1
+              ],
+              [
+                9,
+                1
+              ],
+              [
+                10,
+                1
+              ],
+              [
+                11,
+                1
+              ]
+            ],
+            "match": true,
+            "observed": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                1
+              ],
+              [
+                7,
+                1
+              ],
+              [
+                8,
+                1
+              ],
+              [
+                9,
+                1
+              ],
+              [
+                10,
+                1
+              ],
+              [
+                11,
+                1
+              ]
+            ]
+          },
+          "IT-09_update": {
+            "expected": "10.50",
+            "match": true,
+            "observed": "10.50"
+          },
+          "IT-10_delete": {
+            "expected": false,
+            "match": true,
+            "observed": false
+          }
+        },
+        "trino": {
+          "IT-01_full": {
+            "expected": [
+              [
+                1,
+                "A",
+                "10.50",
+                2,
+                null
+              ],
+              [
+                2,
+                "A",
+                "20.25",
+                1,
+                "note-a"
+              ],
+              [
+                2,
+                "A",
+                "20.25",
+                1,
+                "note-a"
+              ],
+              [
+                3,
+                "A",
+                "5.00",
+                3,
+                null
+              ],
+              [
+                4,
+                "B",
+                "100.10",
+                1,
+                "note-b"
+              ],
+              [
+                5,
+                "B",
+                "0.00",
+                0,
+                null
+              ],
+              [
+                6,
+                "B",
+                "7.75",
+                4,
+                "note-b2"
+              ],
+              [
+                7,
+                "C",
+                "3.33",
+                2,
+                null
+              ],
+              [
+                8,
+                "C",
+                "3.33",
+                2,
+                null
+              ],
+              [
+                9,
+                "C",
+                "50.00",
+                1,
+                "note-c"
+              ],
+              [
+                10,
+                "D",
+                "12.00",
+                1,
+                "note-d"
+              ],
+              [
+                11,
+                "D",
+                "8.00",
+                1,
+                null
+              ]
+            ],
+            "match": true,
+            "observed": [
+              [
+                1,
+                "A",
+                "10.50",
+                2,
+                null
+              ],
+              [
+                2,
+                "A",
+                "20.25",
+                1,
+                "note-a"
+              ],
+              [
+                2,
+                "A",
+                "20.25",
+                1,
+                "note-a"
+              ],
+              [
+                3,
+                "A",
+                "5.00",
+                3,
+                null
+              ],
+              [
+                4,
+                "B",
+                "100.10",
+                1,
+                "note-b"
+              ],
+              [
+                5,
+                "B",
+                "0.00",
+                0,
+                null
+              ],
+              [
+                6,
+                "B",
+                "7.75",
+                4,
+                "note-b2"
+              ],
+              [
+                7,
+                "C",
+                "3.33",
+                2,
+                null
+              ],
+              [
+                8,
+                "C",
+                "3.33",
+                2,
+                null
+              ],
+              [
+                9,
+                "C",
+                "50.00",
+                1,
+                "note-c"
+              ],
+              [
+                10,
+                "D",
+                "12.00",
+                1,
+                "note-d"
+              ],
+              [
+                11,
+                "D",
+                "8.00",
+                1,
+                null
+              ]
+            ]
+          },
+          "IT-03_grouped": {
+            "expected": [
+              [
+                "A",
+                "56.00",
+                4
+              ],
+              [
+                "B",
+                "107.85",
+                3
+              ],
+              [
+                "C",
+                "56.66",
+                3
+              ],
+              [
+                "D",
+                "20.00",
+                2
+              ]
+            ],
+            "match": true,
+            "observed": [
+              [
+                "A",
+                "56.00",
+                4
+              ],
+              [
+                "B",
+                "107.85",
+                3
+              ],
+              [
+                "C",
+                "56.66",
+                3
+              ],
+              [
+                "D",
+                "20.00",
+                2
+              ]
+            ]
+          },
+          "IT-04_join": {
+            "expected": [
+              [
+                1,
+                "A",
+                "Alpha"
+              ],
+              [
+                2,
+                "A",
+                "Alpha"
+              ],
+              [
+                2,
+                "A",
+                "Alpha"
+              ],
+              [
+                3,
+                "A",
+                "Alpha"
+              ],
+              [
+                4,
+                "B",
+                "Beta"
+              ],
+              [
+                5,
+                "B",
+                "Beta"
+              ],
+              [
+                6,
+                "B",
+                "Beta"
+              ],
+              [
+                7,
+                "C",
+                "Gamma"
+              ],
+              [
+                8,
+                "C",
+                "Gamma"
+              ],
+              [
+                9,
+                "C",
+                "Gamma"
+              ],
+              [
+                10,
+                "D",
+                "Delta"
+              ],
+              [
+                11,
+                "D",
+                "Delta"
+              ]
+            ],
+            "match": true,
+            "observed": [
+              [
+                1,
+                "A",
+                "Alpha"
+              ],
+              [
+                2,
+                "A",
+                "Alpha"
+              ],
+              [
+                2,
+                "A",
+                "Alpha"
+              ],
+              [
+                3,
+                "A",
+                "Alpha"
+              ],
+              [
+                4,
+                "B",
+                "Beta"
+              ],
+              [
+                5,
+                "B",
+                "Beta"
+              ],
+              [
+                6,
+                "B",
+                "Beta"
+              ],
+              [
+                7,
+                "C",
+                "Gamma"
+              ],
+              [
+                8,
+                "C",
+                "Gamma"
+              ],
+              [
+                9,
+                "C",
+                "Gamma"
+              ],
+              [
+                10,
+                "D",
+                "Delta"
+              ],
+              [
+                11,
+                "D",
+                "Delta"
+              ]
+            ]
+          },
+          "IT-05_nulls": {
+            "expected": 6,
+            "match": true,
+            "observed": 6
+          },
+          "IT-06_decimal": {
+            "expected": "290.92",
+            "match": true,
+            "observed": "290.92"
+          },
+          "IT-07_distinct": {
+            "expected": 11,
+            "match": true,
+            "observed": 11
+          },
+          "IT-07_multiplicity": {
+            "expected": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                1
+              ],
+              [
+                7,
+                1
+              ],
+              [
+                8,
+                1
+              ],
+              [
+                9,
+                1
+              ],
+              [
+                10,
+                1
+              ],
+              [
+                11,
+                1
+              ]
+            ],
+            "match": true,
+            "observed": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                1
+              ],
+              [
+                7,
+                1
+              ],
+              [
+                8,
+                1
+              ],
+              [
+                9,
+                1
+              ],
+              [
+                10,
+                1
+              ],
+              [
+                11,
+                1
+              ]
+            ]
+          },
+          "IT-09_update": {
+            "expected": "10.50",
+            "match": true,
+            "observed": "10.50"
+          },
+          "IT-10_delete": {
+            "expected": false,
+            "match": true,
+            "observed": false
+          }
+        }
+      },
+      "outputs_sha256": {
+        "spark": "1e3cd31a16dc67fed0a8f238fbecdba1c6d1f0610c19245f2a3dedd9a355cb6f",
+        "starrocks": "5389cb6e26d8d4c8d07890c62953279e6a22e97167d4a9199472bd621373f23f",
+        "trino": "60ee986ba4d2d14dcd67c7c881a7d488d926b8821a6c26226d82fbaa3bf8f11c"
+      },
+      "snapshot_rest": {
+        "current_snapshot_id": "8218787930216948640",
+        "metadata_location": "s3://lake-iceberg/warehouse/s54d_s54d1207140101_it/events/metadata/00000-43fdbad6-f3c6-4e60-9134-957ecb4aff9e.metadata.json",
+        "snapshot_id": "8218787930216948640"
+      },
+      "snapshot_spark": "8218787930216948640",
+      "snapshot_trino": [
+        [
+          "8218787930216948640"
+        ]
+      ],
+      "starrocks": {
+        "errors": [
+          {
+            "error": "ERROR 1064 (HY000) at line 1: Unable to load region from any of the providers in the chain software.amazon.awssdk.regions.providers.DefaultAwsRegionProviderChain@480825b0: [software.amazon.awssdk.regions.providers.SystemSettingsRegionProvider@38553ec0: Unable to load region from system settings. Region must be specified either via environment variable (AWS_REGION) or  system property (aws.region)."
+          },
+          {
+            "error": "ERROR 1064 (HY000) at line 1: Unable to load region from any of the providers in the chain software.amazon.awssdk.regions.providers.DefaultAwsRegionProviderChain@5a20d63b: [software.amazon.awssdk.regions.providers.SystemSettingsRegionProvider@1d9d5b20: Unable to load region from system settings. Region must be specified either via environment variable (AWS_REGION) or  system property (aws.region)."
+          }
+        ],
+        "reason": "External REST catalog DDL succeeds but queries fail: AWS SDK region provider unavailable in FE process; requires aws.region JVM/fe.conf setting, which would need a production service restart.",
+        "status": "unsupported"
+      }
+    },
+    "v2": {
+      "all_match": true,
+      "ceph": {
+        "current_snapshot_id": "6458518193863215460",
+        "metadata_bytes_read": 4309,
+        "metadata_location": "s3://lake-iceberg/warehouse/s54d_s54d1207140101_it/events/metadata/00001-dca6f910-a562-4152-b39e-0a30f821b48d.metadata.json",
+        "metadata_sha256": "86488ff998bbf81684252c9bc7733c35b4f9538ef9dc4cfa41705cfe301c174b",
+        "objects": [
+          {
+            "bytes": 4467,
+            "path": "lake-iceberg/warehouse/s54d_s54d1207140101_it/events/metadata/snap-6458518193863215460-1-4b167720-35b1-42f3-830f-c56b81ab752a.avro",
+            "readable": true,
+            "sha256": "a904cfddcb103c4e312c881b3283f736083924c51f2f04615f7e215f11f65f2f"
+          }
+        ]
+      },
+      "checks": {
+        "spark": {
+          "IT-01_full": {
+            "expected": [
+              [
+                1,
+                "A",
+                "10.50",
+                2,
+                null,
+                "e"
+              ],
+              [
+                2,
+                "A",
+                "20.25",
+                1,
+                "note-a",
+                "e"
+              ],
+              [
+                2,
+                "A",
+                "20.25",
+                1,
+                "note-a",
+                "e"
+              ],
+              [
+                3,
+                "A",
+                "5.00",
+                3,
+                null,
+                "e"
+              ],
+              [
+                4,
+                "B",
+                "100.10",
+                1,
+                "note-b",
+                "e"
+              ],
+              [
+                5,
+                "B",
+                "0.00",
+                0,
+                null,
+                "e"
+              ],
+              [
+                6,
+                "B",
+                "7.75",
+                4,
+                "note-b2",
+                "e"
+              ],
+              [
+                7,
+                "C",
+                "3.33",
+                2,
+                null,
+                "e"
+              ],
+              [
+                8,
+                "C",
+                "3.33",
+                2,
+                null,
+                "e"
+              ],
+              [
+                9,
+                "C",
+                "50.00",
+                1,
+                "note-c",
+                "e"
+              ],
+              [
+                10,
+                "D",
+                "12.00",
+                1,
+                "note-d",
+                "e"
+              ],
+              [
+                11,
+                "D",
+                "8.00",
+                1,
+                null,
+                "e"
+              ]
+            ],
+            "match": true,
+            "observed": [
+              [
+                1,
+                "A",
+                "10.50",
+                2,
+                null,
+                "e"
+              ],
+              [
+                2,
+                "A",
+                "20.25",
+                1,
+                "note-a",
+                "e"
+              ],
+              [
+                2,
+                "A",
+                "20.25",
+                1,
+                "note-a",
+                "e"
+              ],
+              [
+                3,
+                "A",
+                "5.00",
+                3,
+                null,
+                "e"
+              ],
+              [
+                4,
+                "B",
+                "100.10",
+                1,
+                "note-b",
+                "e"
+              ],
+              [
+                5,
+                "B",
+                "0.00",
+                0,
+                null,
+                "e"
+              ],
+              [
+                6,
+                "B",
+                "7.75",
+                4,
+                "note-b2",
+                "e"
+              ],
+              [
+                7,
+                "C",
+                "3.33",
+                2,
+                null,
+                "e"
+              ],
+              [
+                8,
+                "C",
+                "3.33",
+                2,
+                null,
+                "e"
+              ],
+              [
+                9,
+                "C",
+                "50.00",
+                1,
+                "note-c",
+                "e"
+              ],
+              [
+                10,
+                "D",
+                "12.00",
+                1,
+                "note-d",
+                "e"
+              ],
+              [
+                11,
+                "D",
+                "8.00",
+                1,
+                null,
+                "e"
+              ]
+            ]
+          },
+          "IT-03_grouped": {
+            "expected": [
+              [
+                "A",
+                "56.00",
+                4
+              ],
+              [
+                "B",
+                "107.85",
+                3
+              ],
+              [
+                "C",
+                "56.66",
+                3
+              ],
+              [
+                "D",
+                "20.00",
+                2
+              ]
+            ],
+            "match": true,
+            "observed": [
+              [
+                "A",
+                "56.00",
+                4
+              ],
+              [
+                "B",
+                "107.85",
+                3
+              ],
+              [
+                "C",
+                "56.66",
+                3
+              ],
+              [
+                "D",
+                "20.00",
+                2
+              ]
+            ]
+          },
+          "IT-04_join": {
+            "expected": [
+              [
+                1,
+                "A",
+                "Alpha"
+              ],
+              [
+                2,
+                "A",
+                "Alpha"
+              ],
+              [
+                2,
+                "A",
+                "Alpha"
+              ],
+              [
+                3,
+                "A",
+                "Alpha"
+              ],
+              [
+                4,
+                "B",
+                "Beta"
+              ],
+              [
+                5,
+                "B",
+                "Beta"
+              ],
+              [
+                6,
+                "B",
+                "Beta"
+              ],
+              [
+                7,
+                "C",
+                "Gamma"
+              ],
+              [
+                8,
+                "C",
+                "Gamma"
+              ],
+              [
+                9,
+                "C",
+                "Gamma"
+              ],
+              [
+                10,
+                "D",
+                "Delta"
+              ],
+              [
+                11,
+                "D",
+                "Delta"
+              ]
+            ],
+            "match": true,
+            "observed": [
+              [
+                1,
+                "A",
+                "Alpha"
+              ],
+              [
+                2,
+                "A",
+                "Alpha"
+              ],
+              [
+                2,
+                "A",
+                "Alpha"
+              ],
+              [
+                3,
+                "A",
+                "Alpha"
+              ],
+              [
+                4,
+                "B",
+                "Beta"
+              ],
+              [
+                5,
+                "B",
+                "Beta"
+              ],
+              [
+                6,
+                "B",
+                "Beta"
+              ],
+              [
+                7,
+                "C",
+                "Gamma"
+              ],
+              [
+                8,
+                "C",
+                "Gamma"
+              ],
+              [
+                9,
+                "C",
+                "Gamma"
+              ],
+              [
+                10,
+                "D",
+                "Delta"
+              ],
+              [
+                11,
+                "D",
+                "Delta"
+              ]
+            ]
+          },
+          "IT-05_nulls": {
+            "expected": 6,
+            "match": true,
+            "observed": 6
+          },
+          "IT-06_decimal": {
+            "expected": "290.92",
+            "match": true,
+            "observed": "290.92"
+          },
+          "IT-07_distinct": {
+            "expected": 11,
+            "match": true,
+            "observed": 11
+          },
+          "IT-07_multiplicity": {
+            "expected": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                1
+              ],
+              [
+                7,
+                1
+              ],
+              [
+                8,
+                1
+              ],
+              [
+                9,
+                1
+              ],
+              [
+                10,
+                1
+              ],
+              [
+                11,
+                1
+              ]
+            ],
+            "match": true,
+            "observed": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                1
+              ],
+              [
+                7,
+                1
+              ],
+              [
+                8,
+                1
+              ],
+              [
+                9,
+                1
+              ],
+              [
+                10,
+                1
+              ],
+              [
+                11,
+                1
+              ]
+            ]
+          },
+          "IT-08_extra": {
+            "expected": [
+              [
+                1,
+                "e"
+              ],
+              [
+                2,
+                "e"
+              ],
+              [
+                2,
+                "e"
+              ],
+              [
+                3,
+                "e"
+              ],
+              [
+                4,
+                "e"
+              ],
+              [
+                5,
+                "e"
+              ],
+              [
+                6,
+                "e"
+              ],
+              [
+                7,
+                "e"
+              ],
+              [
+                8,
+                "e"
+              ],
+              [
+                9,
+                "e"
+              ],
+              [
+                10,
+                "e"
+              ],
+              [
+                11,
+                "e"
+              ]
+            ],
+            "match": true,
+            "observed": [
+              [
+                1,
+                "e"
+              ],
+              [
+                2,
+                "e"
+              ],
+              [
+                2,
+                "e"
+              ],
+              [
+                3,
+                "e"
+              ],
+              [
+                4,
+                "e"
+              ],
+              [
+                5,
+                "e"
+              ],
+              [
+                6,
+                "e"
+              ],
+              [
+                7,
+                "e"
+              ],
+              [
+                8,
+                "e"
+              ],
+              [
+                9,
+                "e"
+              ],
+              [
+                10,
+                "e"
+              ],
+              [
+                11,
+                "e"
+              ]
+            ]
+          },
+          "IT-09_update": {
+            "expected": "10.50",
+            "match": true,
+            "observed": "10.50"
+          },
+          "IT-10_delete": {
+            "expected": false,
+            "match": true,
+            "observed": false
+          }
+        },
+        "trino": {
+          "IT-01_full": {
+            "expected": [
+              [
+                1,
+                "A",
+                "10.50",
+                2,
+                null,
+                "e"
+              ],
+              [
+                2,
+                "A",
+                "20.25",
+                1,
+                "note-a",
+                "e"
+              ],
+              [
+                2,
+                "A",
+                "20.25",
+                1,
+                "note-a",
+                "e"
+              ],
+              [
+                3,
+                "A",
+                "5.00",
+                3,
+                null,
+                "e"
+              ],
+              [
+                4,
+                "B",
+                "100.10",
+                1,
+                "note-b",
+                "e"
+              ],
+              [
+                5,
+                "B",
+                "0.00",
+                0,
+                null,
+                "e"
+              ],
+              [
+                6,
+                "B",
+                "7.75",
+                4,
+                "note-b2",
+                "e"
+              ],
+              [
+                7,
+                "C",
+                "3.33",
+                2,
+                null,
+                "e"
+              ],
+              [
+                8,
+                "C",
+                "3.33",
+                2,
+                null,
+                "e"
+              ],
+              [
+                9,
+                "C",
+                "50.00",
+                1,
+                "note-c",
+                "e"
+              ],
+              [
+                10,
+                "D",
+                "12.00",
+                1,
+                "note-d",
+                "e"
+              ],
+              [
+                11,
+                "D",
+                "8.00",
+                1,
+                null,
+                "e"
+              ]
+            ],
+            "match": true,
+            "observed": [
+              [
+                1,
+                "A",
+                "10.50",
+                2,
+                null,
+                "e"
+              ],
+              [
+                2,
+                "A",
+                "20.25",
+                1,
+                "note-a",
+                "e"
+              ],
+              [
+                2,
+                "A",
+                "20.25",
+                1,
+                "note-a",
+                "e"
+              ],
+              [
+                3,
+                "A",
+                "5.00",
+                3,
+                null,
+                "e"
+              ],
+              [
+                4,
+                "B",
+                "100.10",
+                1,
+                "note-b",
+                "e"
+              ],
+              [
+                5,
+                "B",
+                "0.00",
+                0,
+                null,
+                "e"
+              ],
+              [
+                6,
+                "B",
+                "7.75",
+                4,
+                "note-b2",
+                "e"
+              ],
+              [
+                7,
+                "C",
+                "3.33",
+                2,
+                null,
+                "e"
+              ],
+              [
+                8,
+                "C",
+                "3.33",
+                2,
+                null,
+                "e"
+              ],
+              [
+                9,
+                "C",
+                "50.00",
+                1,
+                "note-c",
+                "e"
+              ],
+              [
+                10,
+                "D",
+                "12.00",
+                1,
+                "note-d",
+                "e"
+              ],
+              [
+                11,
+                "D",
+                "8.00",
+                1,
+                null,
+                "e"
+              ]
+            ]
+          },
+          "IT-03_grouped": {
+            "expected": [
+              [
+                "A",
+                "56.00",
+                4
+              ],
+              [
+                "B",
+                "107.85",
+                3
+              ],
+              [
+                "C",
+                "56.66",
+                3
+              ],
+              [
+                "D",
+                "20.00",
+                2
+              ]
+            ],
+            "match": true,
+            "observed": [
+              [
+                "A",
+                "56.00",
+                4
+              ],
+              [
+                "B",
+                "107.85",
+                3
+              ],
+              [
+                "C",
+                "56.66",
+                3
+              ],
+              [
+                "D",
+                "20.00",
+                2
+              ]
+            ]
+          },
+          "IT-04_join": {
+            "expected": [
+              [
+                1,
+                "A",
+                "Alpha"
+              ],
+              [
+                2,
+                "A",
+                "Alpha"
+              ],
+              [
+                2,
+                "A",
+                "Alpha"
+              ],
+              [
+                3,
+                "A",
+                "Alpha"
+              ],
+              [
+                4,
+                "B",
+                "Beta"
+              ],
+              [
+                5,
+                "B",
+                "Beta"
+              ],
+              [
+                6,
+                "B",
+                "Beta"
+              ],
+              [
+                7,
+                "C",
+                "Gamma"
+              ],
+              [
+                8,
+                "C",
+                "Gamma"
+              ],
+              [
+                9,
+                "C",
+                "Gamma"
+              ],
+              [
+                10,
+                "D",
+                "Delta"
+              ],
+              [
+                11,
+                "D",
+                "Delta"
+              ]
+            ],
+            "match": true,
+            "observed": [
+              [
+                1,
+                "A",
+                "Alpha"
+              ],
+              [
+                2,
+                "A",
+                "Alpha"
+              ],
+              [
+                2,
+                "A",
+                "Alpha"
+              ],
+              [
+                3,
+                "A",
+                "Alpha"
+              ],
+              [
+                4,
+                "B",
+                "Beta"
+              ],
+              [
+                5,
+                "B",
+                "Beta"
+              ],
+              [
+                6,
+                "B",
+                "Beta"
+              ],
+              [
+                7,
+                "C",
+                "Gamma"
+              ],
+              [
+                8,
+                "C",
+                "Gamma"
+              ],
+              [
+                9,
+                "C",
+                "Gamma"
+              ],
+              [
+                10,
+                "D",
+                "Delta"
+              ],
+              [
+                11,
+                "D",
+                "Delta"
+              ]
+            ]
+          },
+          "IT-05_nulls": {
+            "expected": 6,
+            "match": true,
+            "observed": 6
+          },
+          "IT-06_decimal": {
+            "expected": "290.92",
+            "match": true,
+            "observed": "290.92"
+          },
+          "IT-07_distinct": {
+            "expected": 11,
+            "match": true,
+            "observed": 11
+          },
+          "IT-07_multiplicity": {
+            "expected": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                1
+              ],
+              [
+                7,
+                1
+              ],
+              [
+                8,
+                1
+              ],
+              [
+                9,
+                1
+              ],
+              [
+                10,
+                1
+              ],
+              [
+                11,
+                1
+              ]
+            ],
+            "match": true,
+            "observed": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                1
+              ],
+              [
+                7,
+                1
+              ],
+              [
+                8,
+                1
+              ],
+              [
+                9,
+                1
+              ],
+              [
+                10,
+                1
+              ],
+              [
+                11,
+                1
+              ]
+            ]
+          },
+          "IT-08_extra": {
+            "expected": [
+              [
+                1,
+                "e"
+              ],
+              [
+                2,
+                "e"
+              ],
+              [
+                2,
+                "e"
+              ],
+              [
+                3,
+                "e"
+              ],
+              [
+                4,
+                "e"
+              ],
+              [
+                5,
+                "e"
+              ],
+              [
+                6,
+                "e"
+              ],
+              [
+                7,
+                "e"
+              ],
+              [
+                8,
+                "e"
+              ],
+              [
+                9,
+                "e"
+              ],
+              [
+                10,
+                "e"
+              ],
+              [
+                11,
+                "e"
+              ]
+            ],
+            "match": true,
+            "observed": [
+              [
+                1,
+                "e"
+              ],
+              [
+                2,
+                "e"
+              ],
+              [
+                2,
+                "e"
+              ],
+              [
+                3,
+                "e"
+              ],
+              [
+                4,
+                "e"
+              ],
+              [
+                5,
+                "e"
+              ],
+              [
+                6,
+                "e"
+              ],
+              [
+                7,
+                "e"
+              ],
+              [
+                8,
+                "e"
+              ],
+              [
+                9,
+                "e"
+              ],
+              [
+                10,
+                "e"
+              ],
+              [
+                11,
+                "e"
+              ]
+            ]
+          },
+          "IT-09_update": {
+            "expected": "10.50",
+            "match": true,
+            "observed": "10.50"
+          },
+          "IT-10_delete": {
+            "expected": false,
+            "match": true,
+            "observed": false
+          }
+        }
+      },
+      "outputs_sha256": {
+        "spark": "6f238fcf94996ac7d0136516fb13e17a0e1672bc9eb9ba31a9c874a4ad58d6b5",
+        "starrocks": "64bc1301a202f02b88cfdf04bffd65e6d154fd5d99757924d62fd02ef541d7b0",
+        "trino": "c02a25dbcbf692e7d624f4a793e02191dd239e9551c366af151ba4059a8198fd"
+      },
+      "snapshot_rest": {
+        "current_snapshot_id": "6458518193863215460",
+        "metadata_location": "s3://lake-iceberg/warehouse/s54d_s54d1207140101_it/events/metadata/00001-dca6f910-a562-4152-b39e-0a30f821b48d.metadata.json",
+        "snapshot_id": "6458518193863215460"
+      },
+      "snapshot_spark": "6458518193863215460",
+      "snapshot_trino": [
+        [
+          "8218787930216948640"
+        ],
+        [
+          "6458518193863215460"
+        ]
+      ],
+      "starrocks": {
+        "errors": [
+          {
+            "error": "ERROR 1064 (HY000) at line 1: Getting analyzing error. Detail message: Column 'extra' cannot be resolved.\n"
+          },
+          {
+            "error": "ERROR 1064 (HY000) at line 1: Unable to load region from any of the providers in the chain software.amazon.awssdk.regions.providers.DefaultAwsRegionProviderChain@379cdb1: [software.amazon.awssdk.regions.providers.SystemSettingsRegionProvider@462179fd: Unable to load region from system settings. Region must be specified either via environment variable (AWS_REGION) or  system property (aws.region).,"
+          }
+        ],
+        "reason": "External REST catalog DDL succeeds but queries fail: AWS SDK region provider unavailable in FE process; requires aws.region JVM/fe.conf setting, which would need a production service restart.",
+        "status": "unsupported"
+      }
+    },
+    "v3": {
+      "all_match": true,
+      "ceph": {
+        "current_snapshot_id": "6572808184698196050",
+        "metadata_bytes_read": 7041,
+        "metadata_location": "s3://lake-iceberg/warehouse/s54d_s54d1207140101_it/events/metadata/00003-d295999f-c140-4aa6-b7df-6dab4bf70731.metadata.json",
+        "metadata_sha256": "8e8b216c8f09fbd90c93b2b91c5113f2374ec8389d7da4289aa03689355be7e7",
+        "objects": [
+          {
+            "bytes": 4559,
+            "path": "lake-iceberg/warehouse/s54d_s54d1207140101_it/events/metadata/snap-6572808184698196050-1-03fbc0f2-f711-4d20-80ea-3e5d7e616568.avro",
+            "readable": true,
+            "sha256": "8c55d5261b75442d755312fc804dc5b2a44327bba818d16d55d349e6b0797512"
+          }
+        ]
+      },
+      "checks": {
+        "spark": {
+          "IT-01_full": {
+            "expected": [
+              [
+                1,
+                "A",
+                "99.99",
+                2,
+                null,
+                "e"
+              ],
+              [
+                2,
+                "A",
+                "20.25",
+                1,
+                "note-a",
+                "e"
+              ],
+              [
+                2,
+                "A",
+                "20.25",
+                1,
+                "note-a",
+                "e"
+              ],
+              [
+                3,
+                "A",
+                "5.00",
+                3,
+                null,
+                "e"
+              ],
+              [
+                4,
+                "B",
+                "100.10",
+                1,
+                "note-b",
+                "e"
+              ],
+              [
+                5,
+                "B",
+                "0.00",
+                0,
+                null,
+                "e"
+              ],
+              [
+                6,
+                "B",
+                "7.75",
+                4,
+                "note-b2",
+                "e"
+              ],
+              [
+                7,
+                "C",
+                "3.33",
+                2,
+                null,
+                "e"
+              ],
+              [
+                8,
+                "C",
+                "3.33",
+                2,
+                null,
+                "e"
+              ],
+              [
+                9,
+                "C",
+                "50.00",
+                1,
+                "note-c",
+                "e"
+              ],
+              [
+                10,
+                "D",
+                "12.00",
+                1,
+                "note-d",
+                "e"
+              ]
+            ],
+            "match": true,
+            "observed": [
+              [
+                1,
+                "A",
+                "99.99",
+                2,
+                null,
+                "e"
+              ],
+              [
+                2,
+                "A",
+                "20.25",
+                1,
+                "note-a",
+                "e"
+              ],
+              [
+                2,
+                "A",
+                "20.25",
+                1,
+                "note-a",
+                "e"
+              ],
+              [
+                3,
+                "A",
+                "5.00",
+                3,
+                null,
+                "e"
+              ],
+              [
+                4,
+                "B",
+                "100.10",
+                1,
+                "note-b",
+                "e"
+              ],
+              [
+                5,
+                "B",
+                "0.00",
+                0,
+                null,
+                "e"
+              ],
+              [
+                6,
+                "B",
+                "7.75",
+                4,
+                "note-b2",
+                "e"
+              ],
+              [
+                7,
+                "C",
+                "3.33",
+                2,
+                null,
+                "e"
+              ],
+              [
+                8,
+                "C",
+                "3.33",
+                2,
+                null,
+                "e"
+              ],
+              [
+                9,
+                "C",
+                "50.00",
+                1,
+                "note-c",
+                "e"
+              ],
+              [
+                10,
+                "D",
+                "12.00",
+                1,
+                "note-d",
+                "e"
+              ]
+            ]
+          },
+          "IT-03_grouped": {
+            "expected": [
+              [
+                "A",
+                "145.49",
+                4
+              ],
+              [
+                "B",
+                "107.85",
+                3
+              ],
+              [
+                "C",
+                "56.66",
+                3
+              ],
+              [
+                "D",
+                "12.00",
+                1
+              ]
+            ],
+            "match": true,
+            "observed": [
+              [
+                "A",
+                "145.49",
+                4
+              ],
+              [
+                "B",
+                "107.85",
+                3
+              ],
+              [
+                "C",
+                "56.66",
+                3
+              ],
+              [
+                "D",
+                "12.00",
+                1
+              ]
+            ]
+          },
+          "IT-04_join": {
+            "expected": [
+              [
+                1,
+                "A",
+                "Alpha"
+              ],
+              [
+                2,
+                "A",
+                "Alpha"
+              ],
+              [
+                2,
+                "A",
+                "Alpha"
+              ],
+              [
+                3,
+                "A",
+                "Alpha"
+              ],
+              [
+                4,
+                "B",
+                "Beta"
+              ],
+              [
+                5,
+                "B",
+                "Beta"
+              ],
+              [
+                6,
+                "B",
+                "Beta"
+              ],
+              [
+                7,
+                "C",
+                "Gamma"
+              ],
+              [
+                8,
+                "C",
+                "Gamma"
+              ],
+              [
+                9,
+                "C",
+                "Gamma"
+              ],
+              [
+                10,
+                "D",
+                "Delta"
+              ]
+            ],
+            "match": true,
+            "observed": [
+              [
+                1,
+                "A",
+                "Alpha"
+              ],
+              [
+                2,
+                "A",
+                "Alpha"
+              ],
+              [
+                2,
+                "A",
+                "Alpha"
+              ],
+              [
+                3,
+                "A",
+                "Alpha"
+              ],
+              [
+                4,
+                "B",
+                "Beta"
+              ],
+              [
+                5,
+                "B",
+                "Beta"
+              ],
+              [
+                6,
+                "B",
+                "Beta"
+              ],
+              [
+                7,
+                "C",
+                "Gamma"
+              ],
+              [
+                8,
+                "C",
+                "Gamma"
+              ],
+              [
+                9,
+                "C",
+                "Gamma"
+              ],
+              [
+                10,
+                "D",
+                "Delta"
+              ]
+            ]
+          },
+          "IT-05_nulls": {
+            "expected": 5,
+            "match": true,
+            "observed": 5
+          },
+          "IT-06_decimal": {
+            "expected": "461.90",
+            "match": true,
+            "observed": "461.90"
+          },
+          "IT-07_distinct": {
+            "expected": 10,
+            "match": true,
+            "observed": 10
+          },
+          "IT-07_multiplicity": {
+            "expected": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                1
+              ],
+              [
+                7,
+                1
+              ],
+              [
+                8,
+                1
+              ],
+              [
+                9,
+                1
+              ],
+              [
+                10,
+                1
+              ]
+            ],
+            "match": true,
+            "observed": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                1
+              ],
+              [
+                7,
+                1
+              ],
+              [
+                8,
+                1
+              ],
+              [
+                9,
+                1
+              ],
+              [
+                10,
+                1
+              ]
+            ]
+          },
+          "IT-08_extra": {
+            "expected": [
+              [
+                1,
+                "e"
+              ],
+              [
+                2,
+                "e"
+              ],
+              [
+                2,
+                "e"
+              ],
+              [
+                3,
+                "e"
+              ],
+              [
+                4,
+                "e"
+              ],
+              [
+                5,
+                "e"
+              ],
+              [
+                6,
+                "e"
+              ],
+              [
+                7,
+                "e"
+              ],
+              [
+                8,
+                "e"
+              ],
+              [
+                9,
+                "e"
+              ],
+              [
+                10,
+                "e"
+              ]
+            ],
+            "match": true,
+            "observed": [
+              [
+                1,
+                "e"
+              ],
+              [
+                2,
+                "e"
+              ],
+              [
+                2,
+                "e"
+              ],
+              [
+                3,
+                "e"
+              ],
+              [
+                4,
+                "e"
+              ],
+              [
+                5,
+                "e"
+              ],
+              [
+                6,
+                "e"
+              ],
+              [
+                7,
+                "e"
+              ],
+              [
+                8,
+                "e"
+              ],
+              [
+                9,
+                "e"
+              ],
+              [
+                10,
+                "e"
+              ]
+            ]
+          },
+          "IT-09_update": {
+            "expected": "99.99",
+            "match": true,
+            "observed": "99.99"
+          },
+          "IT-10_delete": {
+            "expected": true,
+            "match": true,
+            "observed": true
+          }
+        },
+        "trino": {
+          "IT-01_full": {
+            "expected": [
+              [
+                1,
+                "A",
+                "99.99",
+                2,
+                null,
+                "e"
+              ],
+              [
+                2,
+                "A",
+                "20.25",
+                1,
+                "note-a",
+                "e"
+              ],
+              [
+                2,
+                "A",
+                "20.25",
+                1,
+                "note-a",
+                "e"
+              ],
+              [
+                3,
+                "A",
+                "5.00",
+                3,
+                null,
+                "e"
+              ],
+              [
+                4,
+                "B",
+                "100.10",
+                1,
+                "note-b",
+                "e"
+              ],
+              [
+                5,
+                "B",
+                "0.00",
+                0,
+                null,
+                "e"
+              ],
+              [
+                6,
+                "B",
+                "7.75",
+                4,
+                "note-b2",
+                "e"
+              ],
+              [
+                7,
+                "C",
+                "3.33",
+                2,
+                null,
+                "e"
+              ],
+              [
+                8,
+                "C",
+                "3.33",
+                2,
+                null,
+                "e"
+              ],
+              [
+                9,
+                "C",
+                "50.00",
+                1,
+                "note-c",
+                "e"
+              ],
+              [
+                10,
+                "D",
+                "12.00",
+                1,
+                "note-d",
+                "e"
+              ]
+            ],
+            "match": true,
+            "observed": [
+              [
+                1,
+                "A",
+                "99.99",
+                2,
+                null,
+                "e"
+              ],
+              [
+                2,
+                "A",
+                "20.25",
+                1,
+                "note-a",
+                "e"
+              ],
+              [
+                2,
+                "A",
+                "20.25",
+                1,
+                "note-a",
+                "e"
+              ],
+              [
+                3,
+                "A",
+                "5.00",
+                3,
+                null,
+                "e"
+              ],
+              [
+                4,
+                "B",
+                "100.10",
+                1,
+                "note-b",
+                "e"
+              ],
+              [
+                5,
+                "B",
+                "0.00",
+                0,
+                null,
+                "e"
+              ],
+              [
+                6,
+                "B",
+                "7.75",
+                4,
+                "note-b2",
+                "e"
+              ],
+              [
+                7,
+                "C",
+                "3.33",
+                2,
+                null,
+                "e"
+              ],
+              [
+                8,
+                "C",
+                "3.33",
+                2,
+                null,
+                "e"
+              ],
+              [
+                9,
+                "C",
+                "50.00",
+                1,
+                "note-c",
+                "e"
+              ],
+              [
+                10,
+                "D",
+                "12.00",
+                1,
+                "note-d",
+                "e"
+              ]
+            ]
+          },
+          "IT-03_grouped": {
+            "expected": [
+              [
+                "A",
+                "145.49",
+                4
+              ],
+              [
+                "B",
+                "107.85",
+                3
+              ],
+              [
+                "C",
+                "56.66",
+                3
+              ],
+              [
+                "D",
+                "12.00",
+                1
+              ]
+            ],
+            "match": true,
+            "observed": [
+              [
+                "A",
+                "145.49",
+                4
+              ],
+              [
+                "B",
+                "107.85",
+                3
+              ],
+              [
+                "C",
+                "56.66",
+                3
+              ],
+              [
+                "D",
+                "12.00",
+                1
+              ]
+            ]
+          },
+          "IT-04_join": {
+            "expected": [
+              [
+                1,
+                "A",
+                "Alpha"
+              ],
+              [
+                2,
+                "A",
+                "Alpha"
+              ],
+              [
+                2,
+                "A",
+                "Alpha"
+              ],
+              [
+                3,
+                "A",
+                "Alpha"
+              ],
+              [
+                4,
+                "B",
+                "Beta"
+              ],
+              [
+                5,
+                "B",
+                "Beta"
+              ],
+              [
+                6,
+                "B",
+                "Beta"
+              ],
+              [
+                7,
+                "C",
+                "Gamma"
+              ],
+              [
+                8,
+                "C",
+                "Gamma"
+              ],
+              [
+                9,
+                "C",
+                "Gamma"
+              ],
+              [
+                10,
+                "D",
+                "Delta"
+              ]
+            ],
+            "match": true,
+            "observed": [
+              [
+                1,
+                "A",
+                "Alpha"
+              ],
+              [
+                2,
+                "A",
+                "Alpha"
+              ],
+              [
+                2,
+                "A",
+                "Alpha"
+              ],
+              [
+                3,
+                "A",
+                "Alpha"
+              ],
+              [
+                4,
+                "B",
+                "Beta"
+              ],
+              [
+                5,
+                "B",
+                "Beta"
+              ],
+              [
+                6,
+                "B",
+                "Beta"
+              ],
+              [
+                7,
+                "C",
+                "Gamma"
+              ],
+              [
+                8,
+                "C",
+                "Gamma"
+              ],
+              [
+                9,
+                "C",
+                "Gamma"
+              ],
+              [
+                10,
+                "D",
+                "Delta"
+              ]
+            ]
+          },
+          "IT-05_nulls": {
+            "expected": 5,
+            "match": true,
+            "observed": 5
+          },
+          "IT-06_decimal": {
+            "expected": "461.90",
+            "match": true,
+            "observed": "461.90"
+          },
+          "IT-07_distinct": {
+            "expected": 10,
+            "match": true,
+            "observed": 10
+          },
+          "IT-07_multiplicity": {
+            "expected": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                1
+              ],
+              [
+                7,
+                1
+              ],
+              [
+                8,
+                1
+              ],
+              [
+                9,
+                1
+              ],
+              [
+                10,
+                1
+              ]
+            ],
+            "match": true,
+            "observed": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                1
+              ],
+              [
+                7,
+                1
+              ],
+              [
+                8,
+                1
+              ],
+              [
+                9,
+                1
+              ],
+              [
+                10,
+                1
+              ]
+            ]
+          },
+          "IT-08_extra": {
+            "expected": [
+              [
+                1,
+                "e"
+              ],
+              [
+                2,
+                "e"
+              ],
+              [
+                2,
+                "e"
+              ],
+              [
+                3,
+                "e"
+              ],
+              [
+                4,
+                "e"
+              ],
+              [
+                5,
+                "e"
+              ],
+              [
+                6,
+                "e"
+              ],
+              [
+                7,
+                "e"
+              ],
+              [
+                8,
+                "e"
+              ],
+              [
+                9,
+                "e"
+              ],
+              [
+                10,
+                "e"
+              ]
+            ],
+            "match": true,
+            "observed": [
+              [
+                1,
+                "e"
+              ],
+              [
+                2,
+                "e"
+              ],
+              [
+                2,
+                "e"
+              ],
+              [
+                3,
+                "e"
+              ],
+              [
+                4,
+                "e"
+              ],
+              [
+                5,
+                "e"
+              ],
+              [
+                6,
+                "e"
+              ],
+              [
+                7,
+                "e"
+              ],
+              [
+                8,
+                "e"
+              ],
+              [
+                9,
+                "e"
+              ],
+              [
+                10,
+                "e"
+              ]
+            ]
+          },
+          "IT-09_update": {
+            "expected": "99.99",
+            "match": true,
+            "observed": "99.99"
+          },
+          "IT-10_delete": {
+            "expected": true,
+            "match": true,
+            "observed": true
+          }
+        }
+      },
+      "outputs_sha256": {
+        "spark": "93062d650f1f272977f292cdcfcfd95bdc3f1f65425bd772689410eac8368873",
+        "starrocks": "49d78e374189033a5bb5c4b4e2033ae64907ff3b5c7a24b915e76e7a5d8c66ac",
+        "trino": "f9e6d7b36ada1fe4d278696278b5482370b29fb0033809b28ff79b1555c1bdf4"
+      },
+      "snapshot_rest": {
+        "current_snapshot_id": "6572808184698196050",
+        "metadata_location": "s3://lake-iceberg/warehouse/s54d_s54d1207140101_it/events/metadata/00003-d295999f-c140-4aa6-b7df-6dab4bf70731.metadata.json",
+        "snapshot_id": "6572808184698196050"
+      },
+      "snapshot_spark": "6572808184698196050",
+      "snapshot_trino": [
+        [
+          "8218787930216948640"
+        ],
+        [
+          "6458518193863215460"
+        ],
+        [
+          "5359093191269446737"
+        ],
+        [
+          "6572808184698196050"
+        ]
+      ],
+      "starrocks": {
+        "errors": [
+          {
+            "error": "ERROR 1064 (HY000) at line 1: Getting analyzing error. Detail message: Column 'extra' cannot be resolved.\n"
+          },
+          {
+            "error": "ERROR 1064 (HY000) at line 1: Unable to load region from any of the providers in the chain software.amazon.awssdk.regions.providers.DefaultAwsRegionProviderChain@550bbb74: [software.amazon.awssdk.regions.providers.SystemSettingsRegionProvider@4abb9281: Unable to load region from system settings. Region must be specified either via environment variable (AWS_REGION) or  system property (aws.region)."
+          }
+        ],
+        "reason": "External REST catalog DDL succeeds but queries fail: AWS SDK region provider unavailable in FE process; requires aws.region JVM/fe.conf setting, which would need a production service restart.",
+        "status": "unsupported"
+      }
+    }
+  },
+  "table": "lakehouse.s54d_s54d1207140101_it.events"
+}

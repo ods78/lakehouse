@@ -1,0 +1,65 @@
+{
+  "comparison": {
+    "Q0": {
+      "accepted": [],
+      "all_checks_pass": true,
+      "quarantined_or_rejected": [
+        "i00",
+        "i01",
+        "i02",
+        "i03",
+        "i04",
+        "igrpA",
+        "igrpB",
+        "igrpC",
+        "inegA",
+        "inegB"
+      ]
+    },
+    "Q1": {
+      "accepted": [
+        "i00",
+        "i01",
+        "i02",
+        "i03",
+        "i04",
+        "igrpC"
+      ],
+      "all_checks_pass": true,
+      "quarantined_or_rejected": [
+        "igrpA",
+        "igrpB",
+        "inegA",
+        "inegB"
+      ]
+    }
+  },
+  "generated_at": "2026-12-05T05:10:26.901112+00:00",
+  "partial_acceptance_permitted": true,
+  "runs": [
+    {
+      "checks": {
+        "all_cases_accounted": true,
+        "ceph_metadata_objects_verified": true,
+        "dispositions_match_independent_oracle": true,
+        "final_values_and_multiplicities_match": true,
+        "iceberg_clickhouse_trino_outputs_identical": true,
+        "kafka_partition_offset_captured": true,
+        "snapshots_recorded_in_spark_and_trino": true
+      },
+      "run_id": "s54a1205050607"
+    },
+    {
+      "checks": {
+        "all_cases_accounted": true,
+        "ceph_metadata_objects_verified": true,
+        "dispositions_match_independent_oracle": true,
+        "final_values_and_multiplicities_match": true,
+        "iceberg_clickhouse_trino_outputs_identical": true,
+        "kafka_partition_offset_captured": true,
+        "snapshots_recorded_in_spark_and_trino": true
+      },
+      "run_id": "s54a1205050634"
+    }
+  ]
+}

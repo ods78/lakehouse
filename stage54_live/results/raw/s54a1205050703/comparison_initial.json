@@ -1,0 +1,97 @@
+{
+  "all_checks_pass": true,
+  "checks": {
+    "all_cases_accounted": true,
+    "ceph_metadata_objects_verified": true,
+    "dispositions_match_independent_oracle": true,
+    "final_values_and_multiplicities_match": true,
+    "iceberg_clickhouse_trino_outputs_identical": true,
+    "kafka_partition_offset_captured": true,
+    "snapshots_recorded_in_spark_and_trino": true
+  },
+  "configuration": "C2",
+  "expected": {
+    "final_values": {
+      "e900301": 100,
+      "e900304": 200,
+      "e900306": 300
+    },
+    "multiplicity": {
+      "e900301": 1,
+      "e900304": 1,
+      "e900306": 1
+    },
+    "state_expectations": {
+      "r01": "accepted",
+      "r02": "quarantined",
+      "r03": "quarantined",
+      "r04": "accepted",
+      "r05": "quarantined",
+      "r06": "accepted"
+    }
+  },
+  "group": "replay",
+  "observed": {
+    "actual_multiplicity": {
+      "e900301": 1,
+      "e900304": 1,
+      "e900306": 1
+    },
+    "actual_values": {
+      "e900301": 100,
+      "e900304": 200,
+      "e900306": 300
+    },
+    "clickhouse_rows": 3,
+    "dispositions": {
+      "r01": "accepted",
+      "r02": "quarantined",
+      "r03": "quarantined",
+      "r04": "accepted",
+      "r05": "quarantined",
+      "r06": "accepted"
+    },
+    "iceberg_rows": 3,
+    "iceberg_snapshots_spark": [
+      {
+        "committed_at": "2026-12-05 05:07:25.934000",
+        "snapshot_id": "2613998872355126713",
+        "table": "events"
+      },
+      {
+        "committed_at": "2026-12-05 05:07:26.414000",
+        "snapshot_id": "6286108175767202611",
+        "table": "quarantine"
+      },
+      {
+        "committed_at": "2026-12-05 05:07:26.786000",
+        "snapshot_id": "6728287426413308933",
+        "table": "replay_ledger"
+      },
+      {
+        "committed_at": "2026-12-05 05:07:27.167000",
+        "snapshot_id": "6156107790753354222",
+        "table": "case_dispositions"
+      }
+    ],
+    "iceberg_snapshots_trino": [
+      {
+        "committed_at": "2026-12-05 06:07:25.934000+01:00",
+        "snapshot_id": "2613998872355126713"
+      }
+    ],
+    "trino_rows": 3
+  },
+  "phase": "initial",
+  "run_id": "s54a1205050703",
+  "timings_s": {
+    "kafka_produce_consume": 7.167988,
+    "kafka_read": 6.158670844,
+    "persistent_write": 5.352121762,
+    "query_verification": 2.095688462,
+    "serving_write_and_read": 0.057048,
+    "spark_startup": 1.721080205,
+    "trino_query_verification": 0.146319,
+    "validation": 0.000323486
+  }
+}

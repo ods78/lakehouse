@@ -1,0 +1,268 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lakehouse.local/schemas/environment.schema.json",
+  "title": "LakeHouse research environment manifest (schema version 2)",
+  "description": "Sanitized inventory / historical / prospective experiment manifests. Explicit unknown values are permitted in inventory manifests; essential unknowns are gated at validation level 3.",
+  "type": "object",
+  "required": [
+    "schema_version", "manifest_class", "environment_id", "capture_date_utc",
+    "historical_environment_verified", "evidence_status", "classification",
+    "hosts", "orchestrator", "services", "network", "workload",
+    "experimental_resource_budget", "artifact_hashes", "review_status"
+  ],
+  "properties": {
+    "schema_version": { "const": 2 },
+    "manifest_class": { "$ref": "#/$defs/manifestClass" },
+    "experiment_id": { "$ref": "#/$defs/labelOrUnknown" },
+    "environment_id": { "type": "string", "minLength": 1 },
+    "capture_date_utc": { "type": "string", "format": "date-time" },
+    "historical_environment_verified": { "type": "boolean" },
+    "evidence_status": { "$ref": "#/$defs/evidenceStatus" },
+    "classification": { "$ref": "#/$defs/classification" },
+    "baseline": { "$ref": "#/$defs/labelOrUnknown" },
+    "hosts": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/host" } },
+    "orchestrator": { "$ref": "#/$defs/orchestrator" },
+    "services": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/service" } },
+    "network": { "$ref": "#/$defs/network" },
+    "workload": { "$ref": "#/$defs/workload" },
+    "experimental_resource_budget": { "$ref": "#/$defs/budget" },
+    "experimental_protocol": { "type": "object" },
+    "historical_evidence": { "type": "array", "items": { "type": "object" } },
+    "reported_original_parameters": { "$ref": "#/$defs/sourcedValue" },
+    "architecture_only_parameters": { "$ref": "#/$defs/sourcedValue" },
+    "artifact_hashes": { "type": "array", "items": { "$ref": "#/$defs/artifact" } },
+    "deviations_from_original": { "type": "array", "items": { "type": "string" } },
+    "review_status": {
+      "enum": ["inventory_capture", "historical_reference", "experiment_ready", "incomplete"]
+    },
+    "capture_notes": { "type": "array", "items": { "type": "string" } }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "manifest_class": { "const": "prospective_experiment" } }, "required": ["manifest_class"] },
+      "then": { "required": ["experimental_protocol"] }
+    },
+    {
+      "if": { "properties": { "manifest_class": { "const": "historical_benchmark" } }, "required": ["manifest_class"] },
+      "then": { "required": ["historical_evidence"] }
+    }
+  ],
+  "$defs": {
+    "manifestClass": {
+      "enum": ["inventory", "historical_benchmark", "prospective_experiment"]
+    },
+    "evidenceStatus": {
+      "enum": [
+        "verified_current", "reported_unverified", "not_measured", "not_verified",
+        "not_applicable", "unknown", "not_specified", "not_established",
+        "unlimited", "current_inventory_only"
+      ]
+    },
+    "unknownStrings": {
+      "enum": ["not_measured", "not_verified", "not_specified", "unknown",
+               "not_applicable", "not_established", "unlimited"]
+    },
+    "labelOrUnknown": {
+      "anyOf": [
+        { "type": "string", "minLength": 1 },
+        { "$ref": "#/$defs/unknownStrings" }
+      ]
+    },
+    "byteCount": {
+      "anyOf": [
+        { "type": "integer", "minimum": 0 },
+        { "$ref": "#/$defs/unknownStrings" }
+      ]
+    },
+    "coreCount": {
+      "anyOf": [
+        { "type": "number", "minimum": 0 },
+        { "$ref": "#/$defs/unknownStrings" }
+      ]
+    },
+    "sha256Hex": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "classification": {
+      "type": "object",
+      "required": ["class", "original_benchmark_participation"],
+      "properties": {
+        "class": { "$ref": "#/$defs/manifestClass" },
+        "original_benchmark_participation": { "$ref": "#/$defs/evidenceStatus" },
+        "note": { "type": "string" }
+      }
+    },
+    "host": {
+      "type": "object",
+      "required": [
+        "alias", "capture_refs", "observed_hardware", "host_capacity",
+        "effective_constraints", "runtime_observed", "observed_container_count"
+      ],
+      "properties": {
+        "alias": { "type": "string", "minLength": 1 },
+        "capture_refs": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+        "observed_hardware": { "$ref": "#/$defs/observedHardware" },
+        "host_capacity": { "$ref": "#/$defs/hostCapacity" },
+        "effective_constraints": { "$ref": "#/$defs/effectiveConstraints" },
+        "runtime_observed": { "type": "string", "minLength": 1 },
+        "runtime_version": { "$ref": "#/$defs/labelOrUnknown" },
+        "observed_container_count": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "observedHardware": {
+      "type": "object",
+      "required": [
+        "os", "kernel", "architecture", "cpu_model", "logical_cpus_visible",
+        "affinity_cpu_count", "memory_bytes_reported", "status"
+      ],
+      "properties": {
+        "os": { "type": "string", "minLength": 1 },
+        "kernel": { "type": "string", "minLength": 1 },
+        "architecture": { "type": "string", "minLength": 1 },
+        "cpu_model": { "type": "string", "minLength": 1 },
+        "logical_cpus_visible": { "$ref": "#/$defs/coreCount" },
+        "affinity_cpu_count": { "$ref": "#/$defs/coreCount" },
+        "memory_bytes_reported": { "$ref": "#/$defs/byteCount" },
+        "status": { "$ref": "#/$defs/evidenceStatus" }
+      }
+    },
+    "hostCapacity": {
+      "type": "object",
+      "required": [
+        "logical_cpus_visible", "affinity_cpu_count", "memory_bytes_reported",
+        "persistent_storage_bytes", "status"
+      ],
+      "properties": {
+        "logical_cpus_visible": { "$ref": "#/$defs/coreCount" },
+        "affinity_cpu_count": { "$ref": "#/$defs/coreCount" },
+        "memory_bytes_reported": { "$ref": "#/$defs/byteCount" },
+        "persistent_storage_bytes": { "$ref": "#/$defs/byteCount" },
+        "status": { "$ref": "#/$defs/evidenceStatus" },
+        "note": { "type": "string" }
+      }
+    },
+    "effectiveConstraints": {
+      "type": "object",
+      "required": ["scope", "status"],
+      "properties": {
+        "scope": { "type": "string", "minLength": 1 },
+        "cpu_max": {},
+        "memory_max": {},
+        "cpuset_cpus_effective": {},
+        "status": { "$ref": "#/$defs/evidenceStatus" }
+      }
+    },
+    "orchestrator": {
+      "type": "object",
+      "required": ["name", "version", "status"],
+      "properties": {
+        "name": { "$ref": "#/$defs/labelOrUnknown" },
+        "version": { "$ref": "#/$defs/labelOrUnknown" },
+        "role": { "type": "string" },
+        "status": { "$ref": "#/$defs/evidenceStatus" }
+      }
+    },
+    "service": {
+      "type": "object",
+      "required": [
+        "alias", "component", "version", "host_alias", "configured_cpu_limit_cores",
+        "configured_memory_limit_bytes", "replica_count", "configuration_sha256"
+      ],
+      "properties": {
+        "alias": { "type": "string", "minLength": 1 },
+        "component": { "type": "string", "minLength": 1 },
+        "version": { "$ref": "#/$defs/labelOrUnknown" },
+        "host_alias": { "type": "string", "minLength": 1 },
+        "configured_cpu_limit_cores": { "$ref": "#/$defs/coreCount" },
+        "configured_memory_limit_bytes": { "$ref": "#/$defs/byteCount" },
+        "replica_count": { "type": "integer", "minimum": 0 },
+        "configuration_sha256": { "$ref": "#/$defs/sha256Hex" },
+        "original_benchmark_participation": { "$ref": "#/$defs/evidenceStatus" }
+      }
+    },
+    "network": {
+      "type": "object",
+      "required": [
+        "bandwidth_bps", "http_app_round_trip_ms", "http_app_round_trip_provenance",
+        "topology_description", "topology_status"
+      ],
+      "not": { "required": ["measured_rtt_ms", "rtt_ms", "icmp_rtt_ms"] },
+      "properties": {
+        "bandwidth_bps": {
+          "anyOf": [
+            { "type": "number", "minimum": 0 },
+            { "$ref": "#/$defs/unknownStrings" }
+          ]
+        },
+        "bandwidth_bps_status": { "$ref": "#/$defs/evidenceStatus" },
+        "http_app_round_trip_ms": {
+          "anyOf": [
+            { "type": "number", "minimum": 0 },
+            { "$ref": "#/$defs/unknownStrings" }
+          ]
+        },
+        "http_app_round_trip_provenance": {
+          "type": "object",
+          "required": ["unit", "method", "status"],
+          "properties": {
+            "unit": { "const": "ms" },
+            "method": { "type": "string", "minLength": 1 },
+            "samples_s": { "type": "array", "items": { "type": "number", "minimum": 0 } },
+            "redactions": { "type": "array", "items": { "type": "string" } },
+            "status": { "$ref": "#/$defs/evidenceStatus" }
+          }
+        },
+        "topology_description": { "type": "string", "minLength": 1 },
+        "topology_status": { "$ref": "#/$defs/evidenceStatus" }
+      }
+    },
+    "workload": {
+      "type": "object",
+      "required": [
+        "generator_host_alias", "dataset_manifest_sha256", "query_bundle_sha256",
+        "cache_policy", "measurement_boundary", "clock_sync_method", "status"
+      ],
+      "properties": {
+        "generator_host_alias": { "$ref": "#/$defs/labelOrUnknown" },
+        "dataset_manifest_sha256": { "$ref": "#/$defs/sha256Hex" },
+        "query_bundle_sha256": { "$ref": "#/$defs/sha256Hex" },
+        "cache_policy": { "anyOf": [{ "type": "string", "minLength": 1 }, { "$ref": "#/$defs/unknownStrings" }] },
+        "measurement_boundary": { "type": "string", "minLength": 1 },
+        "clock_sync_method": { "anyOf": [{ "type": "string", "minLength": 1 }, { "$ref": "#/$defs/unknownStrings" }] },
+        "status": { "$ref": "#/$defs/evidenceStatus" }
+      }
+    },
+    "budget": {
+      "type": "object",
+      "required": [
+        "status", "cpu_cores", "memory_bytes", "persistent_storage_bytes",
+        "shared_services_accounting"
+      ],
+      "properties": {
+        "status": { "$ref": "#/$defs/evidenceStatus" },
+        "cpu_cores": { "$ref": "#/$defs/coreCount" },
+        "memory_bytes": { "$ref": "#/$defs/byteCount" },
+        "persistent_storage_bytes": { "$ref": "#/$defs/byteCount" },
+        "shared_services_accounting": { "anyOf": [{ "type": "string", "minLength": 1 }, { "$ref": "#/$defs/unknownStrings" }] },
+        "note": { "type": "string" }
+      }
+    },
+    "sourcedValue": {
+      "type": "object",
+      "required": ["value", "status"],
+      "properties": {
+        "value": { "type": "object" },
+        "status": { "$ref": "#/$defs/evidenceStatus" }
+      }
+    },
+    "artifact": {
+      "type": "object",
+      "required": ["file", "sha256", "scope", "status"],
+      "properties": {
+        "file": { "type": "string", "minLength": 1 },
+        "sha256": { "$ref": "#/$defs/sha256Hex" },
+        "scope": { "enum": ["packaged", "external_reference"] },
+        "status": { "$ref": "#/$defs/evidenceStatus" },
+        "description": { "type": "string" }
+      }
+    }
+  }
+}

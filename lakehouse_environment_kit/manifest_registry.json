@@ -1,0 +1,26 @@
+{
+  "scope": "Classification registry for preserved environment manifests. Does not modify any manifest.",
+  "entries": {
+    "enviroment.json": {
+      "manifest_class": "inventory",
+      "role": "blank template (original filename retained verbatim)",
+      "historical_environment_verified": false,
+      "schema_version": 1,
+      "note": "Template; unchanged."
+    },
+    "environment.partial.json": {
+      "manifest_class": "historical_benchmark",
+      "role": "partially reconstructed historical benchmark manifest",
+      "historical_environment_verified": false,
+      "schema_version": 1,
+      "note": "Preserved byte-for-byte. Missing fields are explicit nulls and remain unknowns; it is not proof of a historical environment."
+    },
+    "environment.current.json": {
+      "manifest_class": "inventory",
+      "role": "sanitized current live-service inventory",
+      "historical_environment_verified": false,
+      "schema_version": 2,
+      "note": "Current deployment evidence only; no service is claimed to have participated in the original benchmarks."
+    }
+  }
+}

@@ -1,0 +1,1349 @@
+{
+  "Q0_vs_Q1": {
+    "compared_scenarios": [
+      "dataset_level_integrity_violation",
+      "mixed_valid_invalid",
+      "duplicate_event_identity"
+    ],
+    "results": {
+      "dataset_level_integrity_violation": {
+        "C2": {
+          "batch_rejected": false,
+          "published_event_ids": [
+            "e900011"
+          ],
+          "quarantined_case_ids": [
+            "sc05a",
+            "sc05b"
+          ]
+        },
+        "Q0": {
+          "batch_rejected": true,
+          "published_event_ids": [],
+          "quarantined_case_ids": [
+            "sc05a",
+            "sc05b",
+            "sc05c"
+          ]
+        },
+        "Q1": {
+          "batch_rejected": false,
+          "published_event_ids": [
+            "e900011"
+          ],
+          "quarantined_case_ids": [
+            "sc05a",
+            "sc05b"
+          ]
+        }
+      },
+      "duplicate_event_identity": {
+        "C2": {
+          "batch_rejected": false,
+          "published_event_ids": [
+            "e900005",
+            "e900006"
+          ],
+          "quarantined_case_ids": [
+            "sc03a"
+          ]
+        },
+        "Q0": {
+          "batch_rejected": true,
+          "published_event_ids": [],
+          "quarantined_case_ids": [
+            "sc03a",
+            "sc03b",
+            "sc03c",
+            "sc03d"
+          ]
+        },
+        "Q1": {
+          "batch_rejected": false,
+          "published_event_ids": [
+            "e900005",
+            "e900006"
+          ],
+          "quarantined_case_ids": [
+            "sc03a"
+          ]
+        }
+      },
+      "mixed_valid_invalid": {
+        "C2": {
+          "batch_rejected": false,
+          "published_event_ids": [
+            "e900012"
+          ],
+          "quarantined_case_ids": [
+            "sc06b",
+            "sc06c",
+            "sc06d",
+            "sc06e"
+          ]
+        },
+        "Q0": {
+          "batch_rejected": true,
+          "published_event_ids": [],
+          "quarantined_case_ids": [
+            "sc06a",
+            "sc06b",
+            "sc06c",
+            "sc06d",
+            "sc06e"
+          ]
+        },
+        "Q1": {
+          "batch_rejected": false,
+          "published_event_ids": [
+            "e900012"
+          ],
+          "quarantined_case_ids": [
+            "sc06b",
+            "sc06c",
+            "sc06d",
+            "sc06e"
+          ]
+        }
+      }
+    }
+  },
+  "generated_at": "2026-12-02T06:33:07.953238+00:00",
+  "oracle": "oracle/scenarios_oracle.json (predeclared before execution)",
+  "quarantine_record_fields": [
+    "case_id",
+    "event_id",
+    "original_payload",
+    "original_wire",
+    "violation_category",
+    "rule_ids",
+    "contract_version",
+    "processing_timestamp",
+    "experiment",
+    "run_id",
+    "source_partition",
+    "source_offset",
+    "replay_status"
+  ],
+  "scenarios": {
+    "compatible_schema_evolution": {
+      "C2": {
+        "all_checks_pass": true,
+        "checks": {
+          "batch_rejection_matches": true,
+          "detection_matches": true,
+          "final_values_match": true,
+          "multiplicity_match": true,
+          "no_exposure_after_matches": true,
+          "no_exposure_during_matches": true,
+          "no_unintended_duplicates": true,
+          "publication_matches": true,
+          "quarantine_matches": true,
+          "reconciliation_matches": true,
+          "visibility_matches": true
+        },
+        "expected": {
+          "description": "Optional field city added; BACKWARD-compatible schema evolution.",
+          "expected_batch_rejected": false,
+          "expected_detected_invalid_case_ids": [],
+          "expected_final_values": {
+            "e900001": 100,
+            "e900002": 200
+          },
+          "expected_multiplicity": {
+            "e900001": 1,
+            "e900002": 1
+          },
+          "expected_no_invalid_exposure_after": true,
+          "expected_no_invalid_exposure_during": true,
+          "expected_published_event_ids": [
+            "e900001",
+            "e900002"
+          ],
+          "expected_quarantined_case_ids": [],
+          "expected_reconciled": true,
+          "expected_replay_correct": true,
+          "expected_serving_visibility_final": true,
+          "scenario": "compatible_schema_evolution"
+        },
+        "observed": {
+          "batch_rejected": false,
+          "detected_invalid_case_ids": [],
+          "failure_injected": false,
+          "final_values": {
+            "e900001": 100,
+            "e900002": 200
+          },
+          "multiplicity": {
+            "e900001": 1,
+            "e900002": 1
+          },
+          "no_invalid_exposure_after": true,
+          "no_invalid_exposure_during": true,
+          "published_event_ids": [
+            "e900001",
+            "e900002"
+          ],
+          "quarantined_case_ids": [],
+          "reconciled": true,
+          "replay_correct": true,
+          "serving_rows": 2,
+          "serving_visibility_final": true,
+          "unintended_duplicate_effects": 0
+        }
+      }
+    },
+    "corrected_event_replay": {
+      "C2": {
+        "all_checks_pass": true,
+        "checks": {
+          "batch_rejection_matches": true,
+          "detection_matches": true,
+          "final_values_match": true,
+          "multiplicity_match": true,
+          "no_exposure_after_matches": true,
+          "no_exposure_during_matches": true,
+          "no_unintended_duplicates": true,
+          "publication_matches": true,
+          "quarantine_matches": true,
+          "reconciliation_matches": true,
+          "visibility_matches": true
+        },
+        "expected": {
+          "description": "Initial event then corrected event with higher correction version.",
+          "expected_batch_rejected": false,
+          "expected_detected_invalid_case_ids": [],
+          "expected_final_values": {
+            "e900017": 175
+          },
+          "expected_multiplicity": {
+            "e900017": 1
+          },
+          "expected_no_invalid_exposure_after": true,
+          "expected_no_invalid_exposure_during": true,
+          "expected_published_event_ids": [
+            "e900017"
+          ],
+          "expected_quarantined_case_ids": [],
+          "expected_reconciled": true,
+          "expected_replay_correct": true,
+          "expected_serving_visibility_final": true,
+          "scenario": "corrected_event_replay"
+        },
+        "observed": {
+          "batch_rejected": false,
+          "detected_invalid_case_ids": [],
+          "failure_injected": false,
+          "final_values": {
+            "e900017": 175
+          },
+          "multiplicity": {
+            "e900017": 1
+          },
+          "no_invalid_exposure_after": true,
+          "no_invalid_exposure_during": true,
+          "published_event_ids": [
+            "e900017"
+          ],
+          "quarantined_case_ids": [],
+          "reconciled": true,
+          "replay_correct": true,
+          "serving_rows": 1,
+          "serving_visibility_final": true,
+          "unintended_duplicate_effects": 0
+        }
+      }
+    },
+    "dataset_level_integrity_violation": {
+      "C2": {
+        "all_checks_pass": true,
+        "checks": {
+          "batch_rejection_matches": true,
+          "detection_matches": true,
+          "final_values_match": true,
+          "multiplicity_match": true,
+          "no_exposure_after_matches": true,
+          "no_exposure_during_matches": true,
+          "no_unintended_duplicates": true,
+          "publication_matches": true,
+          "quarantine_matches": true,
+          "reconciliation_matches": true,
+          "visibility_matches": true
+        },
+        "expected": {
+          "by_configuration": {
+            "Q0": {
+              "expected_batch_rejected": true,
+              "expected_detected_invalid_case_ids": [],
+              "expected_final_values": {},
+              "expected_multiplicity": {},
+              "expected_published_event_ids": [],
+              "expected_quarantined_case_ids": [
+                "sc05a",
+                "sc05b",
+                "sc05c"
+              ],
+              "note": "Whole-batch rejection suppresses valid publication without classifying valid rows individually."
+            }
+          },
+          "description": "Group G1 unbalanced (10+20 != 100); G2 balanced; no partial G1 publication.",
+          "expected_batch_rejected": false,
+          "expected_detected_invalid_case_ids": [
+            "sc05a",
+            "sc05b"
+          ],
+          "expected_final_values": {
+            "e900011": 300
+          },
+          "expected_multiplicity": {
+            "e900011": 1
+          },
+          "expected_no_invalid_exposure_after": true,
+          "expected_no_invalid_exposure_during": true,
+          "expected_published_event_ids": [
+            "e900011"
+          ],
+          "expected_quarantined_case_ids": [
+            "sc05a",
+            "sc05b"
+          ],
+          "expected_reconciled": true,
+          "expected_replay_correct": true,
+          "expected_serving_visibility_final": true,
+          "scenario": "dataset_level_integrity_violation"
+        },
+        "observed": {
+          "batch_rejected": false,
+          "detected_invalid_case_ids": [
+            "sc05a",
+            "sc05b"
+          ],
+          "failure_injected": false,
+          "final_values": {
+            "e900011": 300
+          },
+          "multiplicity": {
+            "e900011": 1
+          },
+          "no_invalid_exposure_after": true,
+          "no_invalid_exposure_during": true,
+          "published_event_ids": [
+            "e900011"
+          ],
+          "quarantined_case_ids": [
+            "sc05a",
+            "sc05b"
+          ],
+          "reconciled": true,
+          "replay_correct": true,
+          "serving_rows": 1,
+          "serving_visibility_final": true,
+          "unintended_duplicate_effects": 0
+        }
+      },
+      "Q0": {
+        "all_checks_pass": true,
+        "checks": {
+          "batch_rejection_matches": true,
+          "detection_matches": true,
+          "final_values_match": true,
+          "multiplicity_match": true,
+          "no_exposure_after_matches": true,
+          "no_exposure_during_matches": true,
+          "no_unintended_duplicates": true,
+          "publication_matches": true,
+          "quarantine_matches": true,
+          "reconciliation_matches": true,
+          "visibility_matches": true
+        },
+        "expected": {
+          "by_configuration": {
+            "Q0": {
+              "expected_batch_rejected": true,
+              "expected_detected_invalid_case_ids": [],
+              "expected_final_values": {},
+              "expected_multiplicity": {},
+              "expected_published_event_ids": [],
+              "expected_quarantined_case_ids": [
+                "sc05a",
+                "sc05b",
+                "sc05c"
+              ],
+              "note": "Whole-batch rejection suppresses valid publication without classifying valid rows individually."
+            }
+          },
+          "description": "Group G1 unbalanced (10+20 != 100); G2 balanced; no partial G1 publication.",
+          "expected_batch_rejected": true,
+          "expected_detected_invalid_case_ids": [],
+          "expected_final_values": {},
+          "expected_multiplicity": {},
+          "expected_no_invalid_exposure_after": true,
+          "expected_no_invalid_exposure_during": true,
+          "expected_published_event_ids": [],
+          "expected_quarantined_case_ids": [
+            "sc05a",
+            "sc05b",
+            "sc05c"
+          ],
+          "expected_reconciled": true,
+          "expected_replay_correct": true,
+          "expected_serving_visibility_final": true,
+          "note": "Whole-batch rejection suppresses valid publication without classifying valid rows individually.",
+          "scenario": "dataset_level_integrity_violation"
+        },
+        "observed": {
+          "batch_rejected": true,
+          "detected_invalid_case_ids": [],
+          "failure_injected": false,
+          "final_values": {},
+          "multiplicity": {},
+          "no_invalid_exposure_after": true,
+          "no_invalid_exposure_during": true,
+          "published_event_ids": [],
+          "quarantined_case_ids": [
+            "sc05a",
+            "sc05b",
+            "sc05c"
+          ],
+          "reconciled": true,
+          "replay_correct": true,
+          "serving_rows": 0,
+          "serving_visibility_final": true,
+          "unintended_duplicate_effects": 0
+        }
+      },
+      "Q1": {
+        "all_checks_pass": true,
+        "checks": {
+          "batch_rejection_matches": true,
+          "detection_matches": true,
+          "final_values_match": true,
+          "multiplicity_match": true,
+          "no_exposure_after_matches": true,
+          "no_exposure_during_matches": true,
+          "no_unintended_duplicates": true,
+          "publication_matches": true,
+          "quarantine_matches": true,
+          "reconciliation_matches": true,
+          "visibility_matches": true
+        },
+        "expected": {
+          "by_configuration": {
+            "Q0": {
+              "expected_batch_rejected": true,
+              "expected_detected_invalid_case_ids": [],
+              "expected_final_values": {},
+              "expected_multiplicity": {},
+              "expected_published_event_ids": [],
+              "expected_quarantined_case_ids": [
+                "sc05a",
+                "sc05b",
+                "sc05c"
+              ],
+              "note": "Whole-batch rejection suppresses valid publication without classifying valid rows individually."
+            }
+          },
+          "description": "Group G1 unbalanced (10+20 != 100); G2 balanced; no partial G1 publication.",
+          "expected_batch_rejected": false,
+          "expected_detected_invalid_case_ids": [
+            "sc05a",
+            "sc05b"
+          ],
+          "expected_final_values": {
+            "e900011": 300
+          },
+          "expected_multiplicity": {
+            "e900011": 1
+          },
+          "expected_no_invalid_exposure_after": true,
+          "expected_no_invalid_exposure_during": true,
+          "expected_published_event_ids": [
+            "e900011"
+          ],
+          "expected_quarantined_case_ids": [
+            "sc05a",
+            "sc05b"
+          ],
+          "expected_reconciled": true,
+          "expected_replay_correct": true,
+          "expected_serving_visibility_final": true,
+          "scenario": "dataset_level_integrity_violation"
+        },
+        "observed": {
+          "batch_rejected": false,
+          "detected_invalid_case_ids": [
+            "sc05a",
+            "sc05b"
+          ],
+          "failure_injected": false,
+          "final_values": {
+            "e900011": 300
+          },
+          "multiplicity": {
+            "e900011": 1
+          },
+          "no_invalid_exposure_after": true,
+          "no_invalid_exposure_during": true,
+          "published_event_ids": [
+            "e900011"
+          ],
+          "quarantined_case_ids": [
+            "sc05a",
+            "sc05b"
+          ],
+          "reconciled": true,
+          "replay_correct": true,
+          "serving_rows": 1,
+          "serving_visibility_final": true,
+          "unintended_duplicate_effects": 0
+        }
+      }
+    },
+    "delayed_publication": {
+      "C2": {
+        "all_checks_pass": true,
+        "checks": {
+          "batch_rejection_matches": true,
+          "detection_matches": true,
+          "final_values_match": true,
+          "multiplicity_match": true,
+          "no_exposure_after_matches": true,
+          "no_exposure_during_matches": true,
+          "no_unintended_duplicates": true,
+          "publication_matches": true,
+          "quarantine_matches": true,
+          "reconciliation_matches": true,
+          "visibility_matches": true
+        },
+        "expected": {
+          "description": "Visibility released only after reconciliation; delay injected.",
+          "expected_batch_rejected": false,
+          "expected_detected_invalid_case_ids": [],
+          "expected_final_values": {
+            "e900019": 100,
+            "e900020": 200
+          },
+          "expected_multiplicity": {
+            "e900019": 1,
+            "e900020": 1
+          },
+          "expected_no_invalid_exposure_after": true,
+          "expected_no_invalid_exposure_during": true,
+          "expected_published_event_ids": [
+            "e900019",
+            "e900020"
+          ],
+          "expected_quarantined_case_ids": [],
+          "expected_reconciled": true,
+          "expected_replay_correct": true,
+          "expected_serving_visibility_final": true,
+          "scenario": "delayed_publication"
+        },
+        "observed": {
+          "batch_rejected": false,
+          "detected_invalid_case_ids": [],
+          "failure_injected": false,
+          "final_values": {
+            "e900019": 100,
+            "e900020": 200
+          },
+          "multiplicity": {
+            "e900019": 1,
+            "e900020": 1
+          },
+          "no_invalid_exposure_after": true,
+          "no_invalid_exposure_during": true,
+          "published_event_ids": [
+            "e900019",
+            "e900020"
+          ],
+          "quarantined_case_ids": [],
+          "reconciled": true,
+          "replay_correct": true,
+          "serving_rows": 2,
+          "serving_visibility_final": true,
+          "unintended_duplicate_effects": 0
+        }
+      }
+    },
+    "duplicate_event_identity": {
+      "C2": {
+        "all_checks_pass": true,
+        "checks": {
+          "batch_rejection_matches": true,
+          "detection_matches": true,
+          "final_values_match": true,
+          "multiplicity_match": true,
+          "no_exposure_after_matches": true,
+          "no_exposure_during_matches": true,
+          "no_unintended_duplicates": true,
+          "publication_matches": true,
+          "quarantine_matches": true,
+          "reconciliation_matches": true,
+          "visibility_matches": true
+        },
+        "expected": {
+          "by_configuration": {
+            "Q0": {
+              "expected_batch_rejected": true,
+              "expected_detected_invalid_case_ids": [],
+              "expected_final_values": {},
+              "expected_multiplicity": {},
+              "expected_published_event_ids": [],
+              "expected_quarantined_case_ids": [
+                "sc03a",
+                "sc03b",
+                "sc03c",
+                "sc03d"
+              ]
+            }
+          },
+          "description": "Conflicting duplicate at identity version 0 plus a legitimate correction; independent event e900006.",
+          "expected_batch_rejected": false,
+          "expected_detected_invalid_case_ids": [
+            "sc03a"
+          ],
+          "expected_final_values": {
+            "e900005": 200,
+            "e900006": 300
+          },
+          "expected_multiplicity": {
+            "e900005": 1,
+            "e900006": 1
+          },
+          "expected_no_invalid_exposure_after": true,
+          "expected_no_invalid_exposure_during": true,
+          "expected_published_event_ids": [
+            "e900005",
+            "e900006"
+          ],
+          "expected_quarantined_case_ids": [
+            "sc03a"
+          ],
+          "expected_reconciled": true,
+          "expected_replay_correct": true,
+          "expected_serving_visibility_final": true,
+          "scenario": "duplicate_event_identity"
+        },
+        "observed": {
+          "batch_rejected": false,
+          "detected_invalid_case_ids": [
+            "sc03a"
+          ],
+          "failure_injected": false,
+          "final_values": {
+            "e900005": 200,
+            "e900006": 300
+          },
+          "multiplicity": {
+            "e900005": 1,
+            "e900006": 1
+          },
+          "no_invalid_exposure_after": true,
+          "no_invalid_exposure_during": true,
+          "published_event_ids": [
+            "e900005",
+            "e900006"
+          ],
+          "quarantined_case_ids": [
+            "sc03a"
+          ],
+          "reconciled": true,
+          "replay_correct": true,
+          "serving_rows": 2,
+          "serving_visibility_final": true,
+          "unintended_duplicate_effects": 0
+        }
+      },
+      "Q0": {
+        "all_checks_pass": true,
+        "checks": {
+          "batch_rejection_matches": true,
+          "detection_matches": true,
+          "final_values_match": true,
+          "multiplicity_match": true,
+          "no_exposure_after_matches": true,
+          "no_exposure_during_matches": true,
+          "no_unintended_duplicates": true,
+          "publication_matches": true,
+          "quarantine_matches": true,
+          "reconciliation_matches": true,
+          "visibility_matches": true
+        },
+        "expected": {
+          "by_configuration": {
+            "Q0": {
+              "expected_batch_rejected": true,
+              "expected_detected_invalid_case_ids": [],
+              "expected_final_values": {},
+              "expected_multiplicity": {},
+              "expected_published_event_ids": [],
+              "expected_quarantined_case_ids": [
+                "sc03a",
+                "sc03b",
+                "sc03c",
+                "sc03d"
+              ]
+            }
+          },
+          "description": "Conflicting duplicate at identity version 0 plus a legitimate correction; independent event e900006.",
+          "expected_batch_rejected": true,
+          "expected_detected_invalid_case_ids": [],
+          "expected_final_values": {},
+          "expected_multiplicity": {},
+          "expected_no_invalid_exposure_after": true,
+          "expected_no_invalid_exposure_during": true,
+          "expected_published_event_ids": [],
+          "expected_quarantined_case_ids": [
+            "sc03a",
+            "sc03b",
+            "sc03c",
+            "sc03d"
+          ],
+          "expected_reconciled": true,
+          "expected_replay_correct": true,
+          "expected_serving_visibility_final": true,
+          "scenario": "duplicate_event_identity"
+        },
+        "observed": {
+          "batch_rejected": true,
+          "detected_invalid_case_ids": [],
+          "failure_injected": false,
+          "final_values": {},
+          "multiplicity": {},
+          "no_invalid_exposure_after": true,
+          "no_invalid_exposure_during": true,
+          "published_event_ids": [],
+          "quarantined_case_ids": [
+            "sc03a",
+            "sc03b",
+            "sc03c",
+            "sc03d"
+          ],
+          "reconciled": true,
+          "replay_correct": true,
+          "serving_rows": 0,
+          "serving_visibility_final": true,
+          "unintended_duplicate_effects": 0
+        }
+      },
+      "Q1": {
+        "all_checks_pass": true,
+        "checks": {
+          "batch_rejection_matches": true,
+          "detection_matches": true,
+          "final_values_match": true,
+          "multiplicity_match": true,
+          "no_exposure_after_matches": true,
+          "no_exposure_during_matches": true,
+          "no_unintended_duplicates": true,
+          "publication_matches": true,
+          "quarantine_matches": true,
+          "reconciliation_matches": true,
+          "visibility_matches": true
+        },
+        "expected": {
+          "by_configuration": {
+            "Q0": {
+              "expected_batch_rejected": true,
+              "expected_detected_invalid_case_ids": [],
+              "expected_final_values": {},
+              "expected_multiplicity": {},
+              "expected_published_event_ids": [],
+              "expected_quarantined_case_ids": [
+                "sc03a",
+                "sc03b",
+                "sc03c",
+                "sc03d"
+              ]
+            }
+          },
+          "description": "Conflicting duplicate at identity version 0 plus a legitimate correction; independent event e900006.",
+          "expected_batch_rejected": false,
+          "expected_detected_invalid_case_ids": [
+            "sc03a"
+          ],
+          "expected_final_values": {
+            "e900005": 200,
+            "e900006": 300
+          },
+          "expected_multiplicity": {
+            "e900005": 1,
+            "e900006": 1
+          },
+          "expected_no_invalid_exposure_after": true,
+          "expected_no_invalid_exposure_during": true,
+          "expected_published_event_ids": [
+            "e900005",
+            "e900006"
+          ],
+          "expected_quarantined_case_ids": [
+            "sc03a"
+          ],
+          "expected_reconciled": true,
+          "expected_replay_correct": true,
+          "expected_serving_visibility_final": true,
+          "scenario": "duplicate_event_identity"
+        },
+        "observed": {
+          "batch_rejected": false,
+          "detected_invalid_case_ids": [
+            "sc03a"
+          ],
+          "failure_injected": false,
+          "final_values": {
+            "e900005": 200,
+            "e900006": 300
+          },
+          "multiplicity": {
+            "e900005": 1,
+            "e900006": 1
+          },
+          "no_invalid_exposure_after": true,
+          "no_invalid_exposure_during": true,
+          "published_event_ids": [
+            "e900005",
+            "e900006"
+          ],
+          "quarantined_case_ids": [
+            "sc03a"
+          ],
+          "reconciled": true,
+          "replay_correct": true,
+          "serving_rows": 2,
+          "serving_visibility_final": true,
+          "unintended_duplicate_effects": 0
+        }
+      }
+    },
+    "failure_between_persistent_and_serving_writes": {
+      "C2": {
+        "all_checks_pass": true,
+        "checks": {
+          "batch_rejection_matches": true,
+          "detection_matches": true,
+          "final_values_match": true,
+          "multiplicity_match": true,
+          "no_exposure_after_matches": true,
+          "no_exposure_during_matches": true,
+          "no_unintended_duplicates": true,
+          "publication_matches": true,
+          "quarantine_matches": true,
+          "reconciliation_matches": true,
+          "visibility_matches": true
+        },
+        "expected": {
+          "description": "Serving write fails after Silver commit; reconciliation repairs and gates visibility.",
+          "expected_batch_rejected": false,
+          "expected_detected_invalid_case_ids": [],
+          "expected_final_values": {
+            "e900021": 100,
+            "e900022": 200
+          },
+          "expected_multiplicity": {
+            "e900021": 1,
+            "e900022": 1
+          },
+          "expected_no_invalid_exposure_after": true,
+          "expected_no_invalid_exposure_during": true,
+          "expected_published_event_ids": [
+            "e900021",
+            "e900022"
+          ],
+          "expected_quarantined_case_ids": [],
+          "expected_reconciled": true,
+          "expected_replay_correct": true,
+          "expected_serving_visibility_final": true,
+          "scenario": "failure_between_persistent_and_serving_writes"
+        },
+        "observed": {
+          "batch_rejected": false,
+          "detected_invalid_case_ids": [],
+          "failure_injected": true,
+          "final_values": {
+            "e900021": 100,
+            "e900022": 200
+          },
+          "multiplicity": {
+            "e900021": 1,
+            "e900022": 1
+          },
+          "no_invalid_exposure_after": true,
+          "no_invalid_exposure_during": true,
+          "published_event_ids": [
+            "e900021",
+            "e900022"
+          ],
+          "quarantined_case_ids": [],
+          "reconciled": true,
+          "replay_correct": true,
+          "serving_rows": 2,
+          "serving_visibility_final": true,
+          "unintended_duplicate_effects": 0
+        }
+      }
+    },
+    "incompatible_schema_evolution": {
+      "C2": {
+        "all_checks_pass": true,
+        "checks": {
+          "batch_rejection_matches": true,
+          "detection_matches": true,
+          "final_values_match": true,
+          "multiplicity_match": true,
+          "no_exposure_after_matches": true,
+          "no_exposure_during_matches": true,
+          "no_unintended_duplicates": true,
+          "publication_matches": true,
+          "quarantine_matches": true,
+          "reconciliation_matches": true,
+          "visibility_matches": true
+        },
+        "expected": {
+          "description": "amount_cents type changed to string; incompatible with registered contract.",
+          "expected_batch_rejected": false,
+          "expected_detected_invalid_case_ids": [
+            "sc02a",
+            "sc02b"
+          ],
+          "expected_final_values": {},
+          "expected_multiplicity": {},
+          "expected_no_invalid_exposure_after": true,
+          "expected_no_invalid_exposure_during": true,
+          "expected_published_event_ids": [],
+          "expected_quarantined_case_ids": [
+            "sc02a",
+            "sc02b"
+          ],
+          "expected_reconciled": true,
+          "expected_replay_correct": true,
+          "expected_serving_visibility_final": true,
+          "scenario": "incompatible_schema_evolution"
+        },
+        "observed": {
+          "batch_rejected": false,
+          "detected_invalid_case_ids": [
+            "sc02a",
+            "sc02b"
+          ],
+          "failure_injected": false,
+          "final_values": {},
+          "multiplicity": {},
+          "no_invalid_exposure_after": true,
+          "no_invalid_exposure_during": true,
+          "published_event_ids": [],
+          "quarantined_case_ids": [
+            "sc02a",
+            "sc02b"
+          ],
+          "reconciled": true,
+          "replay_correct": true,
+          "serving_rows": 0,
+          "serving_visibility_final": true,
+          "unintended_duplicate_effects": 0
+        }
+      }
+    },
+    "mixed_valid_invalid": {
+      "C2": {
+        "all_checks_pass": true,
+        "checks": {
+          "batch_rejection_matches": true,
+          "detection_matches": true,
+          "final_values_match": true,
+          "multiplicity_match": true,
+          "no_exposure_after_matches": true,
+          "no_exposure_during_matches": true,
+          "no_unintended_duplicates": true,
+          "publication_matches": true,
+          "quarantine_matches": true,
+          "reconciliation_matches": true,
+          "visibility_matches": true
+        },
+        "expected": {
+          "by_configuration": {
+            "Q0": {
+              "expected_batch_rejected": true,
+              "expected_detected_invalid_case_ids": [],
+              "expected_final_values": {},
+              "expected_multiplicity": {},
+              "expected_published_event_ids": [],
+              "expected_quarantined_case_ids": [
+                "sc06a",
+                "sc06b",
+                "sc06c",
+                "sc06d",
+                "sc06e"
+              ]
+            }
+          },
+          "description": "Mixture of valid, structural and semantic violations.",
+          "expected_batch_rejected": false,
+          "expected_detected_invalid_case_ids": [
+            "sc06b",
+            "sc06c",
+            "sc06d",
+            "sc06e"
+          ],
+          "expected_final_values": {
+            "e900012": 100
+          },
+          "expected_multiplicity": {
+            "e900012": 1
+          },
+          "expected_no_invalid_exposure_after": true,
+          "expected_no_invalid_exposure_during": true,
+          "expected_published_event_ids": [
+            "e900012"
+          ],
+          "expected_quarantined_case_ids": [
+            "sc06b",
+            "sc06c",
+            "sc06d",
+            "sc06e"
+          ],
+          "expected_reconciled": true,
+          "expected_replay_correct": true,
+          "expected_serving_visibility_final": true,
+          "scenario": "mixed_valid_invalid"
+        },
+        "observed": {
+          "batch_rejected": false,
+          "detected_invalid_case_ids": [
+            "sc06b",
+            "sc06c",
+            "sc06d",
+            "sc06e"
+          ],
+          "failure_injected": false,
+          "final_values": {
+            "e900012": 100
+          },
+          "multiplicity": {
+            "e900012": 1
+          },
+          "no_invalid_exposure_after": true,
+          "no_invalid_exposure_during": true,
+          "published_event_ids": [
+            "e900012"
+          ],
+          "quarantined_case_ids": [
+            "sc06b",
+            "sc06c",
+            "sc06d",
+            "sc06e"
+          ],
+          "reconciled": true,
+          "replay_correct": true,
+          "serving_rows": 1,
+          "serving_visibility_final": true,
+          "unintended_duplicate_effects": 0
+        }
+      },
+      "Q0": {
+        "all_checks_pass": true,
+        "checks": {
+          "batch_rejection_matches": true,
+          "detection_matches": true,
+          "final_values_match": true,
+          "multiplicity_match": true,
+          "no_exposure_after_matches": true,
+          "no_exposure_during_matches": true,
+          "no_unintended_duplicates": true,
+          "publication_matches": true,
+          "quarantine_matches": true,
+          "reconciliation_matches": true,
+          "visibility_matches": true
+        },
+        "expected": {
+          "by_configuration": {
+            "Q0": {
+              "expected_batch_rejected": true,
+              "expected_detected_invalid_case_ids": [],
+              "expected_final_values": {},
+              "expected_multiplicity": {},
+              "expected_published_event_ids": [],
+              "expected_quarantined_case_ids": [
+                "sc06a",
+                "sc06b",
+                "sc06c",
+                "sc06d",
+                "sc06e"
+              ]
+            }
+          },
+          "description": "Mixture of valid, structural and semantic violations.",
+          "expected_batch_rejected": true,
+          "expected_detected_invalid_case_ids": [],
+          "expected_final_values": {},
+          "expected_multiplicity": {},
+          "expected_no_invalid_exposure_after": true,
+          "expected_no_invalid_exposure_during": true,
+          "expected_published_event_ids": [],
+          "expected_quarantined_case_ids": [
+            "sc06a",
+            "sc06b",
+            "sc06c",
+            "sc06d",
+            "sc06e"
+          ],
+          "expected_reconciled": true,
+          "expected_replay_correct": true,
+          "expected_serving_visibility_final": true,
+          "scenario": "mixed_valid_invalid"
+        },
+        "observed": {
+          "batch_rejected": true,
+          "detected_invalid_case_ids": [],
+          "failure_injected": false,
+          "final_values": {},
+          "multiplicity": {},
+          "no_invalid_exposure_after": true,
+          "no_invalid_exposure_during": true,
+          "published_event_ids": [],
+          "quarantined_case_ids": [
+            "sc06a",
+            "sc06b",
+            "sc06c",
+            "sc06d",
+            "sc06e"
+          ],
+          "reconciled": true,
+          "replay_correct": true,
+          "serving_rows": 0,
+          "serving_visibility_final": true,
+          "unintended_duplicate_effects": 0
+        }
+      },
+      "Q1": {
+        "all_checks_pass": true,
+        "checks": {
+          "batch_rejection_matches": true,
+          "detection_matches": true,
+          "final_values_match": true,
+          "multiplicity_match": true,
+          "no_exposure_after_matches": true,
+          "no_exposure_during_matches": true,
+          "no_unintended_duplicates": true,
+          "publication_matches": true,
+          "quarantine_matches": true,
+          "reconciliation_matches": true,
+          "visibility_matches": true
+        },
+        "expected": {
+          "by_configuration": {
+            "Q0": {
+              "expected_batch_rejected": true,
+              "expected_detected_invalid_case_ids": [],
+              "expected_final_values": {},
+              "expected_multiplicity": {},
+              "expected_published_event_ids": [],
+              "expected_quarantined_case_ids": [
+                "sc06a",
+                "sc06b",
+                "sc06c",
+                "sc06d",
+                "sc06e"
+              ]
+            }
+          },
+          "description": "Mixture of valid, structural and semantic violations.",
+          "expected_batch_rejected": false,
+          "expected_detected_invalid_case_ids": [
+            "sc06b",
+            "sc06c",
+            "sc06d",
+            "sc06e"
+          ],
+          "expected_final_values": {
+            "e900012": 100
+          },
+          "expected_multiplicity": {
+            "e900012": 1
+          },
+          "expected_no_invalid_exposure_after": true,
+          "expected_no_invalid_exposure_during": true,
+          "expected_published_event_ids": [
+            "e900012"
+          ],
+          "expected_quarantined_case_ids": [
+            "sc06b",
+            "sc06c",
+            "sc06d",
+            "sc06e"
+          ],
+          "expected_reconciled": true,
+          "expected_replay_correct": true,
+          "expected_serving_visibility_final": true,
+          "scenario": "mixed_valid_invalid"
+        },
+        "observed": {
+          "batch_rejected": false,
+          "detected_invalid_case_ids": [
+            "sc06b",
+            "sc06c",
+            "sc06d",
+            "sc06e"
+          ],
+          "failure_injected": false,
+          "final_values": {
+            "e900012": 100
+          },
+          "multiplicity": {
+            "e900012": 1
+          },
+          "no_invalid_exposure_after": true,
+          "no_invalid_exposure_during": true,
+          "published_event_ids": [
+            "e900012"
+          ],
+          "quarantined_case_ids": [
+            "sc06b",
+            "sc06c",
+            "sc06d",
+            "sc06e"
+          ],
+          "reconciled": true,
+          "replay_correct": true,
+          "serving_rows": 1,
+          "serving_visibility_final": true,
+          "unintended_duplicate_effects": 0
+        }
+      }
+    },
+    "referential_integrity_violation": {
+      "C2": {
+        "all_checks_pass": true,
+        "checks": {
+          "batch_rejection_matches": true,
+          "detection_matches": true,
+          "final_values_match": true,
+          "multiplicity_match": true,
+          "no_exposure_after_matches": true,
+          "no_exposure_during_matches": true,
+          "no_unintended_duplicates": true,
+          "publication_matches": true,
+          "quarantine_matches": true,
+          "reconciliation_matches": true,
+          "visibility_matches": true
+        },
+        "expected": {
+          "description": "customer_id 101 outside synthetic reference domain.",
+          "expected_batch_rejected": false,
+          "expected_detected_invalid_case_ids": [
+            "sc04b"
+          ],
+          "expected_final_values": {
+            "e900007": 100
+          },
+          "expected_multiplicity": {
+            "e900007": 1
+          },
+          "expected_no_invalid_exposure_after": true,
+          "expected_no_invalid_exposure_during": true,
+          "expected_published_event_ids": [
+            "e900007"
+          ],
+          "expected_quarantined_case_ids": [
+            "sc04b"
+          ],
+          "expected_reconciled": true,
+          "expected_replay_correct": true,
+          "expected_serving_visibility_final": true,
+          "scenario": "referential_integrity_violation"
+        },
+        "observed": {
+          "batch_rejected": false,
+          "detected_invalid_case_ids": [
+            "sc04b"
+          ],
+          "failure_injected": false,
+          "final_values": {
+            "e900007": 100
+          },
+          "multiplicity": {
+            "e900007": 1
+          },
+          "no_invalid_exposure_after": true,
+          "no_invalid_exposure_during": true,
+          "published_event_ids": [
+            "e900007"
+          ],
+          "quarantined_case_ids": [
+            "sc04b"
+          ],
+          "reconciled": true,
+          "replay_correct": true,
+          "serving_rows": 1,
+          "serving_visibility_final": true,
+          "unintended_duplicate_effects": 0
+        }
+      }
+    },
+    "repeated_replay": {
+      "C2": {
+        "all_checks_pass": true,
+        "checks": {
+          "batch_rejection_matches": true,
+          "detection_matches": true,
+          "final_values_match": true,
+          "multiplicity_match": true,
+          "no_exposure_after_matches": true,
+          "no_exposure_during_matches": true,
+          "no_unintended_duplicates": true,
+          "publication_matches": true,
+          "quarantine_matches": true,
+          "reconciliation_matches": true,
+          "visibility_matches": true
+        },
+        "expected": {
+          "description": "Identical corrected event delivered three times; idempotency required.",
+          "expected_batch_rejected": false,
+          "expected_detected_invalid_case_ids": [],
+          "expected_final_values": {
+            "e900018": 250
+          },
+          "expected_multiplicity": {
+            "e900018": 1
+          },
+          "expected_no_invalid_exposure_after": true,
+          "expected_no_invalid_exposure_during": true,
+          "expected_published_event_ids": [
+            "e900018"
+          ],
+          "expected_quarantined_case_ids": [],
+          "expected_reconciled": true,
+          "expected_replay_correct": true,
+          "expected_serving_visibility_final": true,
+          "scenario": "repeated_replay"
+        },
+        "observed": {
+          "batch_rejected": false,
+          "detected_invalid_case_ids": [],
+          "failure_injected": false,
+          "final_values": {
+            "e900018": 250
+          },
+          "multiplicity": {
+            "e900018": 1
+          },
+          "no_invalid_exposure_after": true,
+          "no_invalid_exposure_during": true,
+          "published_event_ids": [
+            "e900018"
+          ],
+          "quarantined_case_ids": [],
+          "reconciled": true,
+          "replay_correct": true,
+          "serving_rows": 1,
+          "serving_visibility_final": true,
+          "unintended_duplicate_effects": 0
+        }
+      }
+    }
+  },
+  "summary": {
+    "passed": 16,
+    "runs": 16
+  }
+}

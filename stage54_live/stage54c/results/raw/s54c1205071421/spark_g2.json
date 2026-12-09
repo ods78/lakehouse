@@ -1,0 +1,187 @@
+{
+  "accepted_count": 6,
+  "accepted_rows": [
+    {
+      "amount_cents": 1100,
+      "case_id": "REC-00n",
+      "contract_version": "1.0.0",
+      "correction_version": 1,
+      "customer_id": 1,
+      "event_id": "e910000",
+      "publication_generation": "g2",
+      "source_offset": 6,
+      "source_partition": 0
+    },
+    {
+      "amount_cents": 1101,
+      "case_id": "REC-01n",
+      "contract_version": "1.0.0",
+      "correction_version": 1,
+      "customer_id": 2,
+      "event_id": "e910001",
+      "publication_generation": "g2",
+      "source_offset": 7,
+      "source_partition": 0
+    },
+    {
+      "amount_cents": 1102,
+      "case_id": "REC-02n",
+      "contract_version": "1.0.0",
+      "correction_version": 1,
+      "customer_id": 3,
+      "event_id": "e910002",
+      "publication_generation": "g2",
+      "source_offset": 8,
+      "source_partition": 0
+    },
+    {
+      "amount_cents": 1103,
+      "case_id": "REC-03n",
+      "contract_version": "1.0.0",
+      "correction_version": 1,
+      "customer_id": 4,
+      "event_id": "e910003",
+      "publication_generation": "g2",
+      "source_offset": 9,
+      "source_partition": 0
+    },
+    {
+      "amount_cents": 1104,
+      "case_id": "REC-04n",
+      "contract_version": "1.0.0",
+      "correction_version": 1,
+      "customer_id": 5,
+      "event_id": "e910004",
+      "publication_generation": "g2",
+      "source_offset": 10,
+      "source_partition": 0
+    },
+    {
+      "amount_cents": 1105,
+      "case_id": "REC-05n",
+      "contract_version": "1.0.0",
+      "correction_version": 1,
+      "customer_id": 6,
+      "event_id": "e910005",
+      "publication_generation": "g2",
+      "source_offset": 11,
+      "source_partition": 0
+    }
+  ],
+  "adapter_wall_s": 18.480349601,
+  "batch_blocked": false,
+  "configuration": "C2",
+  "current_snapshot_id": "2564279451055888565",
+  "data_files": [
+    [
+      "s3://lake-iceberg/warehouse/s54c_s54c1205071421_rec_03/events/data/00000-1-46dafdc7-f028-4965-9a36-f51c7ff0a4c5-0-00001.parquet",
+      3
+    ],
+    [
+      "s3://lake-iceberg/warehouse/s54c_s54c1205071421_rec_03/events/data/00001-2-46dafdc7-f028-4965-9a36-f51c7ff0a4c5-0-00001.parquet",
+      3
+    ]
+  ],
+  "dataset_result": {
+    "affected_event_ids": [],
+    "affected_groups": [],
+    "batch_blocked": false,
+    "evaluated": true,
+    "failed": false,
+    "idempotent_duplicates": [],
+    "rules": [],
+    "scope": "none"
+  },
+  "full_iceberg_output": [
+    [
+      "e910000",
+      "REC-00n",
+      1,
+      1100,
+      1,
+      "1.0.0",
+      "g2",
+      0,
+      6
+    ],
+    [
+      "e910001",
+      "REC-01n",
+      2,
+      1101,
+      1,
+      "1.0.0",
+      "g2",
+      0,
+      7
+    ],
+    [
+      "e910002",
+      "REC-02n",
+      3,
+      1102,
+      1,
+      "1.0.0",
+      "g2",
+      0,
+      8
+    ],
+    [
+      "e910003",
+      "REC-03n",
+      4,
+      1103,
+      1,
+      "1.0.0",
+      "g2",
+      0,
+      9
+    ],
+    [
+      "e910004",
+      "REC-04n",
+      5,
+      1104,
+      1,
+      "1.0.0",
+      "g2",
+      0,
+      10
+    ],
+    [
+      "e910005",
+      "REC-05n",
+      6,
+      1105,
+      1,
+      "1.0.0",
+      "g2",
+      0,
+      11
+    ]
+  ],
+  "generation": "g2",
+  "manifests": [
+    "s3://lake-iceberg/warehouse/s54c_s54c1205071421_rec_03/events/metadata/0f5a4aa0-d933-4522-82dd-1d148640513e-m0.avro"
+  ],
+  "namespace": "s54c_s54c1205071421_rec_03",
+  "run_id": "s54c1205071421",
+  "snapshots": [
+    {
+      "manifest_list": "s3://lake-iceberg/warehouse/s54c_s54c1205071421_rec_03/events/metadata/snap-2727930577530657742-1-7cca19de-76fa-48b8-82c8-5d7943c8d163.avro",
+      "snapshot_id": "2727930577530657742"
+    },
+    {
+      "manifest_list": "s3://lake-iceberg/warehouse/s54c_s54c1205071421_rec_03/events/metadata/snap-2564279451055888565-1-0f5a4aa0-d933-4522-82dd-1d148640513e.avro",
+      "snapshot_id": "2564279451055888565"
+    }
+  ],
+  "spark_returncode": 0,
+  "timings_s": {
+    "kafka_read": 6.050028424,
+    "persistent_write": 4.160414425,
+    "query_verification": 2.694847134,
+    "spark_startup": 1.695189648,
+    "validation": 0.0
+  }
+}

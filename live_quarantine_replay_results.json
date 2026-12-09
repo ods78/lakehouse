@@ -1,0 +1,407 @@
+{
+  "all_checks_pass": true,
+  "expected_final_values": {
+    "e900301": 150,
+    "e900302": 250,
+    "e900303": 350,
+    "e900304": 200,
+    "e900306": 400
+  },
+  "final_values": {
+    "e900301": 150,
+    "e900302": 250,
+    "e900303": 350,
+    "e900304": 200,
+    "e900306": 400
+  },
+  "generated_at": "2026-12-05T05:10:26.894785+00:00",
+  "kafka_partition_offset_records": {
+    "all_phases": 14,
+    "initial": 6
+  },
+  "multiplicities": {
+    "e900301": 1,
+    "e900302": 1,
+    "e900303": 1,
+    "e900304": 1,
+    "e900306": 1
+  },
+  "phase_results": [
+    {
+      "all_checks_pass": true,
+      "checks": {
+        "all_cases_accounted": true,
+        "ceph_metadata_objects_verified": true,
+        "dispositions_match_independent_oracle": true,
+        "final_values_and_multiplicities_match": true,
+        "iceberg_clickhouse_trino_outputs_identical": true,
+        "kafka_partition_offset_captured": true,
+        "snapshots_recorded_in_spark_and_trino": true
+      },
+      "phase": "initial",
+      "timings_s": {
+        "kafka_produce_consume": 7.167988,
+        "kafka_read": 6.158670844,
+        "persistent_write": 5.352121762,
+        "query_verification": 2.095688462,
+        "serving_write_and_read": 0.057048,
+        "spark_startup": 1.721080205,
+        "trino_query_verification": 0.146319,
+        "validation": 0.000323486
+      }
+    },
+    {
+      "all_checks_pass": true,
+      "checks": {
+        "all_cases_accounted": true,
+        "ceph_metadata_objects_verified": true,
+        "dispositions_match_independent_oracle": true,
+        "final_values_and_multiplicities_match": true,
+        "iceberg_clickhouse_trino_outputs_identical": true,
+        "kafka_partition_offset_captured": true,
+        "snapshots_recorded_in_spark_and_trino": true
+      },
+      "phase": "corrections",
+      "timings_s": {
+        "kafka_produce_consume": 6.949807,
+        "kafka_read": 6.028906845,
+        "persistent_write": 5.146538404,
+        "query_verification": 2.186608655,
+        "serving_write_and_read": 0.041669,
+        "spark_startup": 1.650834962,
+        "trino_query_verification": 0.143504,
+        "validation": 0.000733954
+      }
+    },
+    {
+      "all_checks_pass": true,
+      "checks": {
+        "all_cases_accounted": true,
+        "ceph_metadata_objects_verified": true,
+        "dispositions_match_independent_oracle": true,
+        "final_values_and_multiplicities_match": true,
+        "iceberg_clickhouse_trino_outputs_identical": true,
+        "kafka_partition_offset_captured": true,
+        "snapshots_recorded_in_spark_and_trino": true
+      },
+      "phase": "out_of_order",
+      "timings_s": {
+        "kafka_produce_consume": 7.088716,
+        "kafka_read": 6.11551519,
+        "persistent_write": 5.187194151,
+        "query_verification": 2.099930842,
+        "serving_write_and_read": 0.03655,
+        "spark_startup": 1.606386385,
+        "trino_query_verification": 0.156715,
+        "validation": 0.000906348
+      }
+    },
+    {
+      "all_checks_pass": true,
+      "checks": {
+        "all_cases_accounted": true,
+        "ceph_metadata_objects_verified": true,
+        "dispositions_match_independent_oracle": true,
+        "final_values_and_multiplicities_match": true,
+        "iceberg_clickhouse_trino_outputs_identical": true,
+        "kafka_partition_offset_captured": true,
+        "snapshots_recorded_in_spark_and_trino": true
+      },
+      "phase": "invalid_correction",
+      "timings_s": {
+        "kafka_produce_consume": 7.068371,
+        "kafka_read": 6.053608185,
+        "persistent_write": 5.145728316,
+        "query_verification": 2.154415528,
+        "serving_write_and_read": 0.042121,
+        "spark_startup": 1.517325764,
+        "trino_query_verification": 0.137619,
+        "validation": 0.000906449
+      }
+    }
+  ],
+  "quarantine_records": [
+    {
+      "case_id": "r02",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "event_id": "e900302",
+      "experiment": "stage54b",
+      "original_payload": {
+        "amount_cents": -1,
+        "case_id": "r02",
+        "correction_version": 0,
+        "customer_id": 2,
+        "event_id": "e900302"
+      },
+      "phase": "invalid_correction",
+      "rule_ids": [
+        "NUM_001"
+      ],
+      "run_id": "s54a1205050703",
+      "source_offset": 1,
+      "source_partition": 0,
+      "violation_category": "record_level"
+    },
+    {
+      "case_id": "r03",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "event_id": "e900303",
+      "experiment": "stage54b",
+      "original_payload": {
+        "amount_cents": 100,
+        "case_id": "r03",
+        "correction_version": 0,
+        "customer_id": 101,
+        "event_id": "e900303"
+      },
+      "phase": "invalid_correction",
+      "rule_ids": [
+        "DOM_001",
+        "REF_001"
+      ],
+      "run_id": "s54a1205050703",
+      "source_offset": 2,
+      "source_partition": 0,
+      "violation_category": "record_level"
+    },
+    {
+      "case_id": "r05",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "event_id": "e900305",
+      "experiment": "stage54b",
+      "original_payload": {
+        "amount_cents": -5,
+        "case_id": "r05",
+        "correction_version": 0,
+        "customer_id": 5,
+        "event_id": "e900305"
+      },
+      "phase": "invalid_correction",
+      "rule_ids": [
+        "NUM_001"
+      ],
+      "run_id": "s54a1205050703",
+      "source_offset": 4,
+      "source_partition": 0,
+      "violation_category": "record_level"
+    },
+    {
+      "case_id": "r14",
+      "contract_version": "1.0.0",
+      "correction_version": 1,
+      "event_id": "e900305",
+      "experiment": "stage54b",
+      "original_payload": {
+        "amount_cents": -5,
+        "case_id": "r14",
+        "correction_version": 1,
+        "customer_id": 5,
+        "event_id": "e900305"
+      },
+      "phase": "invalid_correction",
+      "rule_ids": [
+        "NUM_001"
+      ],
+      "run_id": "s54a1205050703",
+      "source_offset": 9,
+      "source_partition": 0,
+      "violation_category": "record_level"
+    },
+    {
+      "case_id": "r31",
+      "contract_version": "1.0.0",
+      "correction_version": 2,
+      "event_id": "e900305",
+      "experiment": "stage54b",
+      "original_payload": {
+        "amount_cents": -9,
+        "case_id": "r31",
+        "correction_version": 2,
+        "customer_id": 5,
+        "event_id": "e900305"
+      },
+      "phase": "invalid_correction",
+      "rule_ids": [
+        "NUM_001"
+      ],
+      "run_id": "s54a1205050703",
+      "source_offset": 13,
+      "source_partition": 0,
+      "violation_category": "record_level"
+    }
+  ],
+  "replay_ledger_records": [
+    {
+      "case_id": "r01",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "superseded_by_correction",
+      "event_id": "e900301",
+      "experiment": "stage54b",
+      "phase": "invalid_correction",
+      "run_id": "s54a1205050703",
+      "source_offset": 0,
+      "source_partition": 0
+    },
+    {
+      "case_id": "r02",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "rejected_invalid",
+      "event_id": "e900302",
+      "experiment": "stage54b",
+      "phase": "invalid_correction",
+      "run_id": "s54a1205050703",
+      "source_offset": 1,
+      "source_partition": 0
+    },
+    {
+      "case_id": "r03",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "rejected_invalid",
+      "event_id": "e900303",
+      "experiment": "stage54b",
+      "phase": "invalid_correction",
+      "run_id": "s54a1205050703",
+      "source_offset": 2,
+      "source_partition": 0
+    },
+    {
+      "case_id": "r04",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "accepted",
+      "event_id": "e900304",
+      "experiment": "stage54b",
+      "phase": "invalid_correction",
+      "run_id": "s54a1205050703",
+      "source_offset": 3,
+      "source_partition": 0
+    },
+    {
+      "case_id": "r05",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "rejected_invalid",
+      "event_id": "e900305",
+      "experiment": "stage54b",
+      "phase": "invalid_correction",
+      "run_id": "s54a1205050703",
+      "source_offset": 4,
+      "source_partition": 0
+    },
+    {
+      "case_id": "r06",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "superseded_by_correction",
+      "event_id": "e900306",
+      "experiment": "stage54b",
+      "phase": "invalid_correction",
+      "run_id": "s54a1205050703",
+      "source_offset": 5,
+      "source_partition": 0
+    },
+    {
+      "case_id": "r11",
+      "contract_version": "1.0.0",
+      "correction_version": 1,
+      "decision": "accepted_correction",
+      "event_id": "e900301",
+      "experiment": "stage54b",
+      "phase": "invalid_correction",
+      "run_id": "s54a1205050703",
+      "source_offset": 6,
+      "source_partition": 0
+    },
+    {
+      "case_id": "r12",
+      "contract_version": "1.0.0",
+      "correction_version": 1,
+      "decision": "accepted_correction",
+      "event_id": "e900302",
+      "experiment": "stage54b",
+      "phase": "invalid_correction",
+      "run_id": "s54a1205050703",
+      "source_offset": 7,
+      "source_partition": 0
+    },
+    {
+      "case_id": "r13",
+      "contract_version": "1.0.0",
+      "correction_version": 1,
+      "decision": "accepted_correction",
+      "event_id": "e900303",
+      "experiment": "stage54b",
+      "phase": "invalid_correction",
+      "run_id": "s54a1205050703",
+      "source_offset": 8,
+      "source_partition": 0
+    },
+    {
+      "case_id": "r14",
+      "contract_version": "1.0.0",
+      "correction_version": 1,
+      "decision": "rejected_invalid",
+      "event_id": "e900305",
+      "experiment": "stage54b",
+      "phase": "invalid_correction",
+      "run_id": "s54a1205050703",
+      "source_offset": 9,
+      "source_partition": 0
+    },
+    {
+      "case_id": "r15",
+      "contract_version": "1.0.0",
+      "correction_version": 1,
+      "decision": "accepted_correction",
+      "event_id": "e900306",
+      "experiment": "stage54b",
+      "phase": "invalid_correction",
+      "run_id": "s54a1205050703",
+      "source_offset": 10,
+      "source_partition": 0
+    },
+    {
+      "case_id": "r16",
+      "contract_version": "1.0.0",
+      "correction_version": 1,
+      "decision": "ignored_idempotent",
+      "event_id": "e900301",
+      "experiment": "stage54b",
+      "phase": "invalid_correction",
+      "run_id": "s54a1205050703",
+      "source_offset": 11,
+      "source_partition": 0
+    },
+    {
+      "case_id": "r21",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "ignored_out_of_order",
+      "event_id": "e900306",
+      "experiment": "stage54b",
+      "phase": "invalid_correction",
+      "run_id": "s54a1205050703",
+      "source_offset": 12,
+      "source_partition": 0
+    },
+    {
+      "case_id": "r31",
+      "contract_version": "1.0.0",
+      "correction_version": 2,
+      "decision": "rejected_invalid",
+      "event_id": "e900305",
+      "experiment": "stage54b",
+      "phase": "invalid_correction",
+      "run_id": "s54a1205050703",
+      "source_offset": 13,
+      "source_partition": 0
+    }
+  ],
+  "run_id": "s54a1205050703"
+}

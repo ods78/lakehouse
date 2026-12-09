@@ -1,0 +1,1467 @@
+{
+  "accepted_rows": [
+    {
+      "amount_cents": 100,
+      "case_id": "d000",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "customer_id": 1,
+      "event_id": "e000001",
+      "parse_degraded": false,
+      "source_offset": 0,
+      "source_partition": 0
+    },
+    {
+      "amount_cents": 101,
+      "case_id": "d001",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "customer_id": 2,
+      "event_id": "e000002",
+      "parse_degraded": false,
+      "source_offset": 1,
+      "source_partition": 0
+    },
+    {
+      "amount_cents": 102,
+      "case_id": "d002",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "customer_id": 3,
+      "event_id": "e000003",
+      "parse_degraded": false,
+      "source_offset": 2,
+      "source_partition": 0
+    },
+    {
+      "amount_cents": 103,
+      "case_id": "d003",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "customer_id": 4,
+      "event_id": "e000004",
+      "parse_degraded": false,
+      "source_offset": 3,
+      "source_partition": 0
+    },
+    {
+      "amount_cents": 104,
+      "case_id": "d004",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "customer_id": 5,
+      "event_id": "e000005",
+      "parse_degraded": false,
+      "source_offset": 4,
+      "source_partition": 0
+    },
+    {
+      "amount_cents": 105,
+      "case_id": "d005",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "customer_id": 6,
+      "event_id": "e000006",
+      "parse_degraded": false,
+      "source_offset": 5,
+      "source_partition": 0
+    },
+    {
+      "amount_cents": 106,
+      "case_id": "d006",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "customer_id": 7,
+      "event_id": "e000007",
+      "parse_degraded": false,
+      "source_offset": 6,
+      "source_partition": 0
+    },
+    {
+      "amount_cents": 107,
+      "case_id": "d007",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "customer_id": 8,
+      "event_id": "e000008",
+      "parse_degraded": false,
+      "source_offset": 7,
+      "source_partition": 0
+    },
+    {
+      "amount_cents": 108,
+      "case_id": "d008",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "customer_id": 9,
+      "event_id": "e000009",
+      "parse_degraded": false,
+      "source_offset": 8,
+      "source_partition": 0
+    },
+    {
+      "amount_cents": 109,
+      "case_id": "d009",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "customer_id": 10,
+      "event_id": "e000010",
+      "parse_degraded": false,
+      "source_offset": 9,
+      "source_partition": 0
+    },
+    {
+      "amount_cents": 110,
+      "case_id": "d010",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "customer_id": 11,
+      "event_id": "e000011",
+      "parse_degraded": false,
+      "source_offset": 10,
+      "source_partition": 0
+    },
+    {
+      "amount_cents": 150,
+      "case_id": "ddupB",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "customer_id": 40,
+      "event_id": "e900101",
+      "parse_degraded": false,
+      "source_offset": 36,
+      "source_partition": 0
+    },
+    {
+      "amount_cents": 300,
+      "case_id": "dgrpC",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "customer_id": 52,
+      "event_id": "e900104",
+      "parse_degraded": false,
+      "source_offset": 39,
+      "source_partition": 0
+    }
+  ],
+  "adapter_wall_s": 18.961002,
+  "batch_blocked": false,
+  "case_count": 40,
+  "configuration": "C2",
+  "dataset_result": {
+    "affected_event_ids": [
+      "e900101#ddupA",
+      "e900102",
+      "e900103"
+    ],
+    "affected_groups": [
+      "G1"
+    ],
+    "batch_blocked": false,
+    "evaluated": true,
+    "failed": true,
+    "idempotent_duplicates": [],
+    "rules": [
+      {
+        "category": "dataset_identity",
+        "detail": "conflicting_event_identity_versions",
+        "ids": [
+          "e900101"
+        ],
+        "rule_id": "DSET_001"
+      },
+      {
+        "category": "dataset_integrity",
+        "detail": "transaction_group_unbalanced",
+        "groups": [
+          "G1"
+        ],
+        "rule_id": "DSET_002"
+      }
+    ],
+    "scope": "group"
+  },
+  "dispositions": {
+    "d000": "accepted",
+    "d001": "accepted",
+    "d002": "accepted",
+    "d003": "accepted",
+    "d004": "accepted",
+    "d005": "accepted",
+    "d006": "accepted",
+    "d007": "accepted",
+    "d008": "accepted",
+    "d009": "accepted",
+    "d010": "accepted",
+    "ddupA": "quarantined",
+    "ddupB": "accepted",
+    "dgrpA": "quarantined",
+    "dgrpB": "quarantined",
+    "dgrpC": "accepted",
+    "dm00": "quarantined",
+    "dm01": "quarantined",
+    "dm02": "quarantined",
+    "dm03": "quarantined",
+    "dm04": "quarantined",
+    "dm05": "quarantined",
+    "dn00": "quarantined",
+    "dn01": "quarantined",
+    "dn02": "quarantined",
+    "dn03": "quarantined",
+    "dn04": "quarantined",
+    "dn05": "quarantined",
+    "du00": "quarantined",
+    "du01": "quarantined",
+    "du02": "quarantined",
+    "du03": "quarantined",
+    "du04": "quarantined",
+    "du05": "quarantined",
+    "dw00": "quarantined",
+    "dw01": "quarantined",
+    "dw02": "quarantined",
+    "dw03": "quarantined",
+    "dw04": "quarantined",
+    "dw05": "quarantined"
+  },
+  "full_normalized_iceberg_output": [
+    [
+      "e000001",
+      "d000",
+      1,
+      100,
+      0,
+      0,
+      0
+    ],
+    [
+      "e000002",
+      "d001",
+      2,
+      101,
+      0,
+      0,
+      1
+    ],
+    [
+      "e000003",
+      "d002",
+      3,
+      102,
+      0,
+      0,
+      2
+    ],
+    [
+      "e000004",
+      "d003",
+      4,
+      103,
+      0,
+      0,
+      3
+    ],
+    [
+      "e000005",
+      "d004",
+      5,
+      104,
+      0,
+      0,
+      4
+    ],
+    [
+      "e000006",
+      "d005",
+      6,
+      105,
+      0,
+      0,
+      5
+    ],
+    [
+      "e000007",
+      "d006",
+      7,
+      106,
+      0,
+      0,
+      6
+    ],
+    [
+      "e000008",
+      "d007",
+      8,
+      107,
+      0,
+      0,
+      7
+    ],
+    [
+      "e000009",
+      "d008",
+      9,
+      108,
+      0,
+      0,
+      8
+    ],
+    [
+      "e000010",
+      "d009",
+      10,
+      109,
+      0,
+      0,
+      9
+    ],
+    [
+      "e000011",
+      "d010",
+      11,
+      110,
+      0,
+      0,
+      10
+    ],
+    [
+      "e900101",
+      "ddupB",
+      40,
+      150,
+      0,
+      0,
+      36
+    ],
+    [
+      "e900104",
+      "dgrpC",
+      52,
+      300,
+      0,
+      0,
+      39
+    ]
+  ],
+  "group": "diagnostic",
+  "iceberg_count": 13,
+  "iceberg_snapshots": [
+    {
+      "committed_at": "2026-12-05 05:06:00.736000",
+      "snapshot_id": "6165580080664061615",
+      "table": "events"
+    },
+    {
+      "committed_at": "2026-12-05 05:06:01.220000",
+      "snapshot_id": "5403677041567389015",
+      "table": "quarantine"
+    },
+    {
+      "committed_at": "2026-12-05 05:06:01.558000",
+      "snapshot_id": "6485416664039280322",
+      "table": "replay_ledger"
+    },
+    {
+      "committed_at": "2026-12-05 05:06:01.934000",
+      "snapshot_id": "7870126767079390021",
+      "table": "case_dispositions"
+    }
+  ],
+  "namespace": "s54b_s54a1205050538_c2",
+  "phase": "main",
+  "quarantine_rows": [
+    {
+      "case_id": "dm00",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "event_id": "e000012",
+      "experiment": "stage54b",
+      "original_payload": {
+        "case_id": "dm00",
+        "correction_version": 0,
+        "customer_id": 10,
+        "event_id": "e000012"
+      },
+      "phase": "main",
+      "rule_ids": [
+        "STRUCT_010"
+      ],
+      "run_id": "s54a1205050538",
+      "source_offset": 11,
+      "source_partition": 0,
+      "violation_category": "record_level"
+    },
+    {
+      "case_id": "dm01",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "event_id": "e000013",
+      "experiment": "stage54b",
+      "original_payload": {
+        "case_id": "dm01",
+        "correction_version": 0,
+        "customer_id": 10,
+        "event_id": "e000013"
+      },
+      "phase": "main",
+      "rule_ids": [
+        "STRUCT_010"
+      ],
+      "run_id": "s54a1205050538",
+      "source_offset": 12,
+      "source_partition": 0,
+      "violation_category": "record_level"
+    },
+    {
+      "case_id": "dm02",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "event_id": "e000014",
+      "experiment": "stage54b",
+      "original_payload": {
+        "case_id": "dm02",
+        "correction_version": 0,
+        "customer_id": 10,
+        "event_id": "e000014"
+      },
+      "phase": "main",
+      "rule_ids": [
+        "STRUCT_010"
+      ],
+      "run_id": "s54a1205050538",
+      "source_offset": 13,
+      "source_partition": 0,
+      "violation_category": "record_level"
+    },
+    {
+      "case_id": "dm03",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "event_id": "e000015",
+      "experiment": "stage54b",
+      "original_payload": {
+        "case_id": "dm03",
+        "correction_version": 0,
+        "customer_id": 10,
+        "event_id": "e000015"
+      },
+      "phase": "main",
+      "rule_ids": [
+        "STRUCT_010"
+      ],
+      "run_id": "s54a1205050538",
+      "source_offset": 14,
+      "source_partition": 0,
+      "violation_category": "record_level"
+    },
+    {
+      "case_id": "dm04",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "event_id": "e000016",
+      "experiment": "stage54b",
+      "original_payload": {
+        "case_id": "dm04",
+        "correction_version": 0,
+        "customer_id": 10,
+        "event_id": "e000016"
+      },
+      "phase": "main",
+      "rule_ids": [
+        "STRUCT_010"
+      ],
+      "run_id": "s54a1205050538",
+      "source_offset": 15,
+      "source_partition": 0,
+      "violation_category": "record_level"
+    },
+    {
+      "case_id": "dm05",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "event_id": "e000017",
+      "experiment": "stage54b",
+      "original_payload": {
+        "case_id": "dm05",
+        "correction_version": 0,
+        "customer_id": 10,
+        "event_id": "e000017"
+      },
+      "phase": "main",
+      "rule_ids": [
+        "STRUCT_010"
+      ],
+      "run_id": "s54a1205050538",
+      "source_offset": 16,
+      "source_partition": 0,
+      "violation_category": "record_level"
+    },
+    {
+      "case_id": "dw00",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "event_id": "e000018",
+      "experiment": "stage54b",
+      "original_payload": {
+        "amount_cents": "not-an-integer",
+        "case_id": "dw00",
+        "correction_version": 0,
+        "customer_id": 20,
+        "event_id": "e000018"
+      },
+      "phase": "main",
+      "rule_ids": [
+        "STRUCT_013"
+      ],
+      "run_id": "s54a1205050538",
+      "source_offset": 17,
+      "source_partition": 0,
+      "violation_category": "record_level"
+    },
+    {
+      "case_id": "dw01",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "event_id": "e000019",
+      "experiment": "stage54b",
+      "original_payload": {
+        "amount_cents": "not-an-integer",
+        "case_id": "dw01",
+        "correction_version": 0,
+        "customer_id": 20,
+        "event_id": "e000019"
+      },
+      "phase": "main",
+      "rule_ids": [
+        "STRUCT_013"
+      ],
+      "run_id": "s54a1205050538",
+      "source_offset": 18,
+      "source_partition": 0,
+      "violation_category": "record_level"
+    },
+    {
+      "case_id": "dw02",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "event_id": "e000020",
+      "experiment": "stage54b",
+      "original_payload": {
+        "amount_cents": "not-an-integer",
+        "case_id": "dw02",
+        "correction_version": 0,
+        "customer_id": 20,
+        "event_id": "e000020"
+      },
+      "phase": "main",
+      "rule_ids": [
+        "STRUCT_013"
+      ],
+      "run_id": "s54a1205050538",
+      "source_offset": 19,
+      "source_partition": 0,
+      "violation_category": "record_level"
+    },
+    {
+      "case_id": "dw03",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "event_id": "e000021",
+      "experiment": "stage54b",
+      "original_payload": {
+        "amount_cents": "not-an-integer",
+        "case_id": "dw03",
+        "correction_version": 0,
+        "customer_id": 20,
+        "event_id": "e000021"
+      },
+      "phase": "main",
+      "rule_ids": [
+        "STRUCT_013"
+      ],
+      "run_id": "s54a1205050538",
+      "source_offset": 20,
+      "source_partition": 0,
+      "violation_category": "record_level"
+    },
+    {
+      "case_id": "dw04",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "event_id": "e000022",
+      "experiment": "stage54b",
+      "original_payload": {
+        "amount_cents": "not-an-integer",
+        "case_id": "dw04",
+        "correction_version": 0,
+        "customer_id": 20,
+        "event_id": "e000022"
+      },
+      "phase": "main",
+      "rule_ids": [
+        "STRUCT_013"
+      ],
+      "run_id": "s54a1205050538",
+      "source_offset": 21,
+      "source_partition": 0,
+      "violation_category": "record_level"
+    },
+    {
+      "case_id": "dw05",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "event_id": "e000023",
+      "experiment": "stage54b",
+      "original_payload": {
+        "amount_cents": "not-an-integer",
+        "case_id": "dw05",
+        "correction_version": 0,
+        "customer_id": 20,
+        "event_id": "e000023"
+      },
+      "phase": "main",
+      "rule_ids": [
+        "STRUCT_013"
+      ],
+      "run_id": "s54a1205050538",
+      "source_offset": 22,
+      "source_partition": 0,
+      "violation_category": "record_level"
+    },
+    {
+      "case_id": "dn00",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "event_id": "e000024",
+      "experiment": "stage54b",
+      "original_payload": {
+        "amount_cents": -1,
+        "case_id": "dn00",
+        "correction_version": 0,
+        "customer_id": 30,
+        "event_id": "e000024"
+      },
+      "phase": "main",
+      "rule_ids": [
+        "NUM_001"
+      ],
+      "run_id": "s54a1205050538",
+      "source_offset": 23,
+      "source_partition": 0,
+      "violation_category": "record_level"
+    },
+    {
+      "case_id": "dn01",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "event_id": "e000025",
+      "experiment": "stage54b",
+      "original_payload": {
+        "amount_cents": -1,
+        "case_id": "dn01",
+        "correction_version": 0,
+        "customer_id": 30,
+        "event_id": "e000025"
+      },
+      "phase": "main",
+      "rule_ids": [
+        "NUM_001"
+      ],
+      "run_id": "s54a1205050538",
+      "source_offset": 24,
+      "source_partition": 0,
+      "violation_category": "record_level"
+    },
+    {
+      "case_id": "dn02",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "event_id": "e000026",
+      "experiment": "stage54b",
+      "original_payload": {
+        "amount_cents": -1,
+        "case_id": "dn02",
+        "correction_version": 0,
+        "customer_id": 30,
+        "event_id": "e000026"
+      },
+      "phase": "main",
+      "rule_ids": [
+        "NUM_001"
+      ],
+      "run_id": "s54a1205050538",
+      "source_offset": 25,
+      "source_partition": 0,
+      "violation_category": "record_level"
+    },
+    {
+      "case_id": "dn03",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "event_id": "e000027",
+      "experiment": "stage54b",
+      "original_payload": {
+        "amount_cents": -1,
+        "case_id": "dn03",
+        "correction_version": 0,
+        "customer_id": 30,
+        "event_id": "e000027"
+      },
+      "phase": "main",
+      "rule_ids": [
+        "NUM_001"
+      ],
+      "run_id": "s54a1205050538",
+      "source_offset": 26,
+      "source_partition": 0,
+      "violation_category": "record_level"
+    },
+    {
+      "case_id": "dn04",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "event_id": "e000028",
+      "experiment": "stage54b",
+      "original_payload": {
+        "amount_cents": -1,
+        "case_id": "dn04",
+        "correction_version": 0,
+        "customer_id": 30,
+        "event_id": "e000028"
+      },
+      "phase": "main",
+      "rule_ids": [
+        "NUM_001"
+      ],
+      "run_id": "s54a1205050538",
+      "source_offset": 27,
+      "source_partition": 0,
+      "violation_category": "record_level"
+    },
+    {
+      "case_id": "dn05",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "event_id": "e000029",
+      "experiment": "stage54b",
+      "original_payload": {
+        "amount_cents": -1,
+        "case_id": "dn05",
+        "correction_version": 0,
+        "customer_id": 30,
+        "event_id": "e000029"
+      },
+      "phase": "main",
+      "rule_ids": [
+        "NUM_001"
+      ],
+      "run_id": "s54a1205050538",
+      "source_offset": 28,
+      "source_partition": 0,
+      "violation_category": "record_level"
+    },
+    {
+      "case_id": "du00",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "event_id": "e000030",
+      "experiment": "stage54b",
+      "original_payload": {
+        "amount_cents": 100,
+        "case_id": "du00",
+        "correction_version": 0,
+        "customer_id": 101,
+        "event_id": "e000030"
+      },
+      "phase": "main",
+      "rule_ids": [
+        "DOM_001",
+        "REF_001"
+      ],
+      "run_id": "s54a1205050538",
+      "source_offset": 29,
+      "source_partition": 0,
+      "violation_category": "record_level"
+    },
+    {
+      "case_id": "du01",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "event_id": "e000031",
+      "experiment": "stage54b",
+      "original_payload": {
+        "amount_cents": 100,
+        "case_id": "du01",
+        "correction_version": 0,
+        "customer_id": 101,
+        "event_id": "e000031"
+      },
+      "phase": "main",
+      "rule_ids": [
+        "DOM_001",
+        "REF_001"
+      ],
+      "run_id": "s54a1205050538",
+      "source_offset": 30,
+      "source_partition": 0,
+      "violation_category": "record_level"
+    },
+    {
+      "case_id": "du02",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "event_id": "e000032",
+      "experiment": "stage54b",
+      "original_payload": {
+        "amount_cents": 100,
+        "case_id": "du02",
+        "correction_version": 0,
+        "customer_id": 101,
+        "event_id": "e000032"
+      },
+      "phase": "main",
+      "rule_ids": [
+        "DOM_001",
+        "REF_001"
+      ],
+      "run_id": "s54a1205050538",
+      "source_offset": 31,
+      "source_partition": 0,
+      "violation_category": "record_level"
+    },
+    {
+      "case_id": "du03",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "event_id": "e000033",
+      "experiment": "stage54b",
+      "original_payload": {
+        "amount_cents": 100,
+        "case_id": "du03",
+        "correction_version": 0,
+        "customer_id": 101,
+        "event_id": "e000033"
+      },
+      "phase": "main",
+      "rule_ids": [
+        "DOM_001",
+        "REF_001"
+      ],
+      "run_id": "s54a1205050538",
+      "source_offset": 32,
+      "source_partition": 0,
+      "violation_category": "record_level"
+    },
+    {
+      "case_id": "du04",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "event_id": "e000034",
+      "experiment": "stage54b",
+      "original_payload": {
+        "amount_cents": 100,
+        "case_id": "du04",
+        "correction_version": 0,
+        "customer_id": 101,
+        "event_id": "e000034"
+      },
+      "phase": "main",
+      "rule_ids": [
+        "DOM_001",
+        "REF_001"
+      ],
+      "run_id": "s54a1205050538",
+      "source_offset": 33,
+      "source_partition": 0,
+      "violation_category": "record_level"
+    },
+    {
+      "case_id": "du05",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "event_id": "e000035",
+      "experiment": "stage54b",
+      "original_payload": {
+        "amount_cents": 100,
+        "case_id": "du05",
+        "correction_version": 0,
+        "customer_id": 101,
+        "event_id": "e000035"
+      },
+      "phase": "main",
+      "rule_ids": [
+        "DOM_001",
+        "REF_001"
+      ],
+      "run_id": "s54a1205050538",
+      "source_offset": 34,
+      "source_partition": 0,
+      "violation_category": "record_level"
+    },
+    {
+      "case_id": "ddupA",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "event_id": "e900101",
+      "experiment": "stage54b",
+      "original_payload": {
+        "amount_cents": 100,
+        "case_id": "ddupA",
+        "correction_version": 0,
+        "customer_id": 40,
+        "event_id": "e900101",
+        "identity_tag": "conflict"
+      },
+      "phase": "main",
+      "rule_ids": [
+        "DSET_001",
+        "DSET_002"
+      ],
+      "run_id": "s54a1205050538",
+      "source_offset": 35,
+      "source_partition": 0,
+      "violation_category": "dataset_level"
+    },
+    {
+      "case_id": "dgrpA",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "event_id": "e900102",
+      "experiment": "stage54b",
+      "original_payload": {
+        "amount_cents": 10,
+        "case_id": "dgrpA",
+        "correction_version": 0,
+        "customer_id": 50,
+        "event_id": "e900102",
+        "group_total": 100,
+        "transaction_group": "G1"
+      },
+      "phase": "main",
+      "rule_ids": [
+        "DSET_001",
+        "DSET_002"
+      ],
+      "run_id": "s54a1205050538",
+      "source_offset": 37,
+      "source_partition": 0,
+      "violation_category": "dataset_level"
+    },
+    {
+      "case_id": "dgrpB",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "event_id": "e900103",
+      "experiment": "stage54b",
+      "original_payload": {
+        "amount_cents": 20,
+        "case_id": "dgrpB",
+        "correction_version": 0,
+        "customer_id": 51,
+        "event_id": "e900103",
+        "group_total": 100,
+        "transaction_group": "G1"
+      },
+      "phase": "main",
+      "rule_ids": [
+        "DSET_001",
+        "DSET_002"
+      ],
+      "run_id": "s54a1205050538",
+      "source_offset": 38,
+      "source_partition": 0,
+      "violation_category": "dataset_level"
+    }
+  ],
+  "replay_ledger": [
+    {
+      "case_id": "d000",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "accepted",
+      "event_id": "e000001",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050538",
+      "source_offset": 0,
+      "source_partition": 0
+    },
+    {
+      "case_id": "d001",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "accepted",
+      "event_id": "e000002",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050538",
+      "source_offset": 1,
+      "source_partition": 0
+    },
+    {
+      "case_id": "d002",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "accepted",
+      "event_id": "e000003",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050538",
+      "source_offset": 2,
+      "source_partition": 0
+    },
+    {
+      "case_id": "d003",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "accepted",
+      "event_id": "e000004",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050538",
+      "source_offset": 3,
+      "source_partition": 0
+    },
+    {
+      "case_id": "d004",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "accepted",
+      "event_id": "e000005",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050538",
+      "source_offset": 4,
+      "source_partition": 0
+    },
+    {
+      "case_id": "d005",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "accepted",
+      "event_id": "e000006",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050538",
+      "source_offset": 5,
+      "source_partition": 0
+    },
+    {
+      "case_id": "d006",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "accepted",
+      "event_id": "e000007",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050538",
+      "source_offset": 6,
+      "source_partition": 0
+    },
+    {
+      "case_id": "d007",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "accepted",
+      "event_id": "e000008",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050538",
+      "source_offset": 7,
+      "source_partition": 0
+    },
+    {
+      "case_id": "d008",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "accepted",
+      "event_id": "e000009",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050538",
+      "source_offset": 8,
+      "source_partition": 0
+    },
+    {
+      "case_id": "d009",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "accepted",
+      "event_id": "e000010",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050538",
+      "source_offset": 9,
+      "source_partition": 0
+    },
+    {
+      "case_id": "d010",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "accepted",
+      "event_id": "e000011",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050538",
+      "source_offset": 10,
+      "source_partition": 0
+    },
+    {
+      "case_id": "dm00",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "rejected_invalid",
+      "event_id": "e000012",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050538",
+      "source_offset": 11,
+      "source_partition": 0
+    },
+    {
+      "case_id": "dm01",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "rejected_invalid",
+      "event_id": "e000013",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050538",
+      "source_offset": 12,
+      "source_partition": 0
+    },
+    {
+      "case_id": "dm02",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "rejected_invalid",
+      "event_id": "e000014",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050538",
+      "source_offset": 13,
+      "source_partition": 0
+    },
+    {
+      "case_id": "dm03",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "rejected_invalid",
+      "event_id": "e000015",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050538",
+      "source_offset": 14,
+      "source_partition": 0
+    },
+    {
+      "case_id": "dm04",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "rejected_invalid",
+      "event_id": "e000016",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050538",
+      "source_offset": 15,
+      "source_partition": 0
+    },
+    {
+      "case_id": "dm05",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "rejected_invalid",
+      "event_id": "e000017",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050538",
+      "source_offset": 16,
+      "source_partition": 0
+    },
+    {
+      "case_id": "dw00",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "rejected_invalid",
+      "event_id": "e000018",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050538",
+      "source_offset": 17,
+      "source_partition": 0
+    },
+    {
+      "case_id": "dw01",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "rejected_invalid",
+      "event_id": "e000019",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050538",
+      "source_offset": 18,
+      "source_partition": 0
+    },
+    {
+      "case_id": "dw02",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "rejected_invalid",
+      "event_id": "e000020",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050538",
+      "source_offset": 19,
+      "source_partition": 0
+    },
+    {
+      "case_id": "dw03",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "rejected_invalid",
+      "event_id": "e000021",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050538",
+      "source_offset": 20,
+      "source_partition": 0
+    },
+    {
+      "case_id": "dw04",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "rejected_invalid",
+      "event_id": "e000022",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050538",
+      "source_offset": 21,
+      "source_partition": 0
+    },
+    {
+      "case_id": "dw05",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "rejected_invalid",
+      "event_id": "e000023",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050538",
+      "source_offset": 22,
+      "source_partition": 0
+    },
+    {
+      "case_id": "dn00",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "rejected_invalid",
+      "event_id": "e000024",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050538",
+      "source_offset": 23,
+      "source_partition": 0
+    },
+    {
+      "case_id": "dn01",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "rejected_invalid",
+      "event_id": "e000025",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050538",
+      "source_offset": 24,
+      "source_partition": 0
+    },
+    {
+      "case_id": "dn02",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "rejected_invalid",
+      "event_id": "e000026",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050538",
+      "source_offset": 25,
+      "source_partition": 0
+    },
+    {
+      "case_id": "dn03",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "rejected_invalid",
+      "event_id": "e000027",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050538",
+      "source_offset": 26,
+      "source_partition": 0
+    },
+    {
+      "case_id": "dn04",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "rejected_invalid",
+      "event_id": "e000028",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050538",
+      "source_offset": 27,
+      "source_partition": 0
+    },
+    {
+      "case_id": "dn05",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "rejected_invalid",
+      "event_id": "e000029",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050538",
+      "source_offset": 28,
+      "source_partition": 0
+    },
+    {
+      "case_id": "du00",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "rejected_invalid",
+      "event_id": "e000030",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050538",
+      "source_offset": 29,
+      "source_partition": 0
+    },
+    {
+      "case_id": "du01",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "rejected_invalid",
+      "event_id": "e000031",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050538",
+      "source_offset": 30,
+      "source_partition": 0
+    },
+    {
+      "case_id": "du02",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "rejected_invalid",
+      "event_id": "e000032",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050538",
+      "source_offset": 31,
+      "source_partition": 0
+    },
+    {
+      "case_id": "du03",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "rejected_invalid",
+      "event_id": "e000033",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050538",
+      "source_offset": 32,
+      "source_partition": 0
+    },
+    {
+      "case_id": "du04",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "rejected_invalid",
+      "event_id": "e000034",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050538",
+      "source_offset": 33,
+      "source_partition": 0
+    },
+    {
+      "case_id": "du05",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "rejected_invalid",
+      "event_id": "e000035",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050538",
+      "source_offset": 34,
+      "source_partition": 0
+    },
+    {
+      "case_id": "ddupA",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "rejected_dataset",
+      "event_id": "e900101",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050538",
+      "source_offset": 35,
+      "source_partition": 0
+    },
+    {
+      "case_id": "ddupB",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "accepted",
+      "event_id": "e900101",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050538",
+      "source_offset": 36,
+      "source_partition": 0
+    },
+    {
+      "case_id": "dgrpA",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "rejected_dataset",
+      "event_id": "e900102",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050538",
+      "source_offset": 37,
+      "source_partition": 0
+    },
+    {
+      "case_id": "dgrpB",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "rejected_dataset",
+      "event_id": "e900103",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050538",
+      "source_offset": 38,
+      "source_partition": 0
+    },
+    {
+      "case_id": "dgrpC",
+      "contract_version": "1.0.0",
+      "correction_version": 0,
+      "decision": "accepted",
+      "event_id": "e900104",
+      "experiment": "stage54b",
+      "phase": "main",
+      "run_id": "s54a1205050538",
+      "source_offset": 39,
+      "source_partition": 0
+    }
+  ],
+  "run_id": "s54a1205050538",
+  "spark_returncode": 0,
+  "timings_s": {
+    "kafka_read": 6.170657958,
+    "persistent_write": 5.290322867,
+    "query_verification": 2.096317499,
+    "spark_startup": 1.650560056,
+    "validation": 0.000776103
+  },
+  "topic": "stage54b.s54a1205050538.events"
+}

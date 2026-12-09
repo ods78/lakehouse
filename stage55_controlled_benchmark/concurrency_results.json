@@ -1,0 +1,743 @@
+{
+  "generated_at": "2026-12-07T17:16:29+00:00",
+  "run_id": "s55t1",
+  "environment_mode": "shared-environment observational pilot",
+  "unit": "one 60 s mixed-workload run",
+  "note": "concurrency here is the number of client virtual users issuing mixed queries; it is not an engine queue configuration and no engine limit was changed",
+  "cells": {
+    "B1_100000_c1": {
+      "size": 100000,
+      "config": "B1",
+      "concurrency": 1,
+      "runs": 5,
+      "requests": 1402,
+      "success": 1402,
+      "failed": 0,
+      "correct": 1402,
+      "success_rate": 1.0,
+      "correct_rate": 1.0,
+      "median_latency_s": 0.184679,
+      "p95_latency_s": 0.232149,
+      "p99_latency_s": 0.263149,
+      "success_throughput_rps": 4.73,
+      "correct_throughput_rps": 4.73,
+      "actual_elapsed_s": 60.019721,
+      "per_run_success_throughput_rps": [
+        4.667,
+        4.417,
+        4.73,
+        4.748,
+        4.788
+      ],
+      "per_run_median_latency_s": [
+        0.187496,
+        0.196364,
+        0.183957,
+        0.184679,
+        0.181195
+      ]
+    },
+    "B1_100000_c10": {
+      "size": 100000,
+      "config": "B1",
+      "concurrency": 10,
+      "runs": 5,
+      "requests": 7726,
+      "success": 7726,
+      "failed": 0,
+      "correct": 7726,
+      "success_rate": 1.0,
+      "correct_rate": 1.0,
+      "median_latency_s": 0.264617,
+      "p95_latency_s": 0.604553,
+      "p99_latency_s": 0.772362,
+      "success_throughput_rps": 25.434,
+      "correct_throughput_rps": 25.434,
+      "actual_elapsed_s": 60.188864,
+      "per_run_success_throughput_rps": [
+        25.434,
+        27.625,
+        21.841,
+        22.446,
+        28.952
+      ],
+      "per_run_median_latency_s": [
+        0.225858,
+        0.264617,
+        0.306365,
+        0.361385,
+        0.238216
+      ]
+    },
+    "B1_100000_c50": {
+      "size": 100000,
+      "config": "B1",
+      "concurrency": 50,
+      "runs": 5,
+      "requests": 6177,
+      "success": 6177,
+      "failed": 0,
+      "correct": 6177,
+      "success_rate": 1.0,
+      "correct_rate": 1.0,
+      "median_latency_s": 2.302948,
+      "p95_latency_s": 3.393774,
+      "p99_latency_s": 3.827127,
+      "success_throughput_rps": 20.333,
+      "correct_throughput_rps": 20.333,
+      "actual_elapsed_s": 61.003821,
+      "per_run_success_throughput_rps": [
+        21.622,
+        16.741,
+        20.333,
+        23.417,
+        19.113
+      ],
+      "per_run_median_latency_s": [
+        2.017603,
+        2.715824,
+        2.302948,
+        1.908403,
+        2.514013
+      ]
+    },
+    "B2_100000_c1": {
+      "size": 100000,
+      "config": "B2",
+      "concurrency": 1,
+      "runs": 5,
+      "requests": 3687,
+      "success": 3687,
+      "failed": 0,
+      "correct": 3687,
+      "success_rate": 1.0,
+      "correct_rate": 1.0,
+      "median_latency_s": 0.02972,
+      "p95_latency_s": 0.044576,
+      "p99_latency_s": 0.050162,
+      "success_throughput_rps": 12.293,
+      "correct_throughput_rps": 12.293,
+      "actual_elapsed_s": 60.0,
+      "per_run_success_throughput_rps": [
+        12.2,
+        12.133,
+        12.3,
+        12.517,
+        12.293
+      ],
+      "per_run_median_latency_s": [
+        0.030289,
+        0.030525,
+        0.02972,
+        0.028403,
+        0.029582
+      ]
+    },
+    "B2_100000_c10": {
+      "size": 100000,
+      "config": "B2",
+      "concurrency": 10,
+      "runs": 5,
+      "requests": 38325,
+      "success": 38325,
+      "failed": 0,
+      "correct": 38325,
+      "success_rate": 1.0,
+      "correct_rate": 1.0,
+      "median_latency_s": 0.026311,
+      "p95_latency_s": 0.039865,
+      "p99_latency_s": 0.04622,
+      "success_throughput_rps": 126.867,
+      "correct_throughput_rps": 126.867,
+      "actual_elapsed_s": 60.02335,
+      "per_run_success_throughput_rps": [
+        126.867,
+        126.082,
+        131.199,
+        127.823,
+        126.561
+      ],
+      "per_run_median_latency_s": [
+        0.026311,
+        0.026324,
+        0.02373,
+        0.025774,
+        0.026328
+      ]
+    },
+    "B2_100000_c50": {
+      "size": 100000,
+      "config": "B2",
+      "concurrency": 50,
+      "runs": 5,
+      "requests": 125665,
+      "success": 125665,
+      "failed": 0,
+      "correct": 125665,
+      "success_rate": 1.0,
+      "correct_rate": 1.0,
+      "median_latency_s": 0.038679,
+      "p95_latency_s": 0.165626,
+      "p99_latency_s": 0.246426,
+      "success_throughput_rps": 416.005,
+      "correct_throughput_rps": 416.005,
+      "actual_elapsed_s": 60.044953,
+      "per_run_success_throughput_rps": [
+        416.005,
+        429.412,
+        405.81,
+        450.312,
+        390.545
+      ],
+      "per_run_median_latency_s": [
+        0.038679,
+        0.038083,
+        0.039991,
+        0.037324,
+        0.04375
+      ]
+    },
+    "B3_100000_c1": {
+      "size": 100000,
+      "config": "B3",
+      "concurrency": 1,
+      "runs": 5,
+      "requests": 1946,
+      "success": 1946,
+      "failed": 0,
+      "correct": 1946,
+      "success_rate": 1.0,
+      "correct_rate": 1.0,
+      "median_latency_s": 0.031881,
+      "p95_latency_s": 0.23203,
+      "p99_latency_s": 0.254265,
+      "success_throughput_rps": 6.515,
+      "correct_throughput_rps": 6.515,
+      "actual_elapsed_s": 60.077448,
+      "per_run_success_throughput_rps": [
+        6.309,
+        6.112,
+        6.787,
+        6.661,
+        6.515
+      ],
+      "per_run_median_latency_s": [
+        0.085818,
+        0.096861,
+        0.030398,
+        0.031412,
+        0.031881
+      ]
+    },
+    "B3_100000_c10": {
+      "size": 100000,
+      "config": "B3",
+      "concurrency": 10,
+      "runs": 5,
+      "requests": 14500,
+      "success": 14500,
+      "failed": 0,
+      "correct": 14500,
+      "success_rate": 1.0,
+      "correct_rate": 1.0,
+      "median_latency_s": 0.074813,
+      "p95_latency_s": 0.399724,
+      "p99_latency_s": 0.572457,
+      "success_throughput_rps": 43.488,
+      "correct_throughput_rps": 43.488,
+      "actual_elapsed_s": 60.546756,
+      "per_run_success_throughput_rps": [
+        37.074,
+        53.462,
+        43.488,
+        38.796,
+        53.298
+      ],
+      "per_run_median_latency_s": [
+        0.078239,
+        0.065906,
+        0.074813,
+        0.093056,
+        0.061061
+      ]
+    },
+    "B3_100000_c50": {
+      "size": 100000,
+      "config": "B3",
+      "concurrency": 50,
+      "runs": 5,
+      "requests": 11717,
+      "success": 11717,
+      "failed": 0,
+      "correct": 11717,
+      "success_rate": 1.0,
+      "correct_rate": 1.0,
+      "median_latency_s": 0.366508,
+      "p95_latency_s": 3.359602,
+      "p99_latency_s": 3.869189,
+      "success_throughput_rps": 35.828,
+      "correct_throughput_rps": 35.828,
+      "actual_elapsed_s": 60.900269,
+      "per_run_success_throughput_rps": [
+        35.828,
+        30.821,
+        33.694,
+        45.707,
+        45.886
+      ],
+      "per_run_median_latency_s": [
+        1.511506,
+        1.57962,
+        0.229084,
+        0.319955,
+        0.366508
+      ]
+    },
+    "B1_2000000_c1": {
+      "size": 2000000,
+      "config": "B1",
+      "concurrency": 1,
+      "runs": 5,
+      "requests": 1152,
+      "success": 1152,
+      "failed": 0,
+      "correct": 1152,
+      "success_rate": 1.0,
+      "correct_rate": 1.0,
+      "median_latency_s": 0.220539,
+      "p95_latency_s": 0.345531,
+      "p99_latency_s": 0.368066,
+      "success_throughput_rps": 3.867,
+      "correct_throughput_rps": 3.867,
+      "actual_elapsed_s": 60.106951,
+      "per_run_success_throughput_rps": [
+        3.84,
+        3.883,
+        3.867,
+        3.598,
+        3.976
+      ],
+      "per_run_median_latency_s": [
+        0.222694,
+        0.212515,
+        0.220539,
+        0.241977,
+        0.216127
+      ]
+    },
+    "B1_2000000_c10": {
+      "size": 2000000,
+      "config": "B1",
+      "concurrency": 10,
+      "runs": 5,
+      "requests": 2717,
+      "success": 2717,
+      "failed": 0,
+      "correct": 2717,
+      "success_rate": 1.0,
+      "correct_rate": 1.0,
+      "median_latency_s": 1.390725,
+      "p95_latency_s": 2.626473,
+      "p99_latency_s": 3.025098,
+      "success_throughput_rps": 6.603,
+      "correct_throughput_rps": 6.603,
+      "actual_elapsed_s": 60.458721,
+      "per_run_success_throughput_rps": [
+        13.957,
+        6.603,
+        4.714,
+        5.789,
+        13.778
+      ],
+      "per_run_median_latency_s": [
+        0.679744,
+        1.390725,
+        2.254377,
+        1.560984,
+        0.684098
+      ]
+    },
+    "B1_2000000_c50": {
+      "size": 2000000,
+      "config": "B1",
+      "concurrency": 50,
+      "runs": 5,
+      "requests": 2167,
+      "success": 2167,
+      "failed": 0,
+      "correct": 2167,
+      "success_rate": 1.0,
+      "correct_rate": 1.0,
+      "median_latency_s": 5.312841,
+      "p95_latency_s": 8.948219,
+      "p99_latency_s": 9.838375,
+      "success_throughput_rps": 7.974,
+      "correct_throughput_rps": 7.974,
+      "actual_elapsed_s": 62.57388,
+      "per_run_success_throughput_rps": [
+        10.097,
+        7.974,
+        4.399,
+        9.253,
+        2.977
+      ],
+      "per_run_median_latency_s": [
+        4.501569,
+        5.312841,
+        9.014938,
+        4.810789,
+        14.066947
+      ]
+    },
+    "B2_2000000_c1": {
+      "size": 2000000,
+      "config": "B2",
+      "concurrency": 1,
+      "runs": 5,
+      "requests": 3371,
+      "success": 3371,
+      "failed": 0,
+      "correct": 3371,
+      "success_rate": 1.0,
+      "correct_rate": 1.0,
+      "median_latency_s": 0.035343,
+      "p95_latency_s": 0.056545,
+      "p99_latency_s": 0.062398,
+      "success_throughput_rps": 11.3,
+      "correct_throughput_rps": 11.3,
+      "actual_elapsed_s": 60.0,
+      "per_run_success_throughput_rps": [
+        11.283,
+        10.883,
+        11.3,
+        11.366,
+        11.347
+      ],
+      "per_run_median_latency_s": [
+        0.035949,
+        0.038307,
+        0.035326,
+        0.035343,
+        0.03518
+      ]
+    },
+    "B2_2000000_c10": {
+      "size": 2000000,
+      "config": "B2",
+      "concurrency": 10,
+      "runs": 5,
+      "requests": 15786,
+      "success": 15786,
+      "failed": 0,
+      "correct": 15786,
+      "success_rate": 1.0,
+      "correct_rate": 1.0,
+      "median_latency_s": 0.073062,
+      "p95_latency_s": 0.299524,
+      "p99_latency_s": 0.412914,
+      "success_throughput_rps": 50.992,
+      "correct_throughput_rps": 50.992,
+      "actual_elapsed_s": 60.084399,
+      "per_run_success_throughput_rps": [
+        49.837,
+        55.888,
+        50.992,
+        50.824,
+        55.05
+      ],
+      "per_run_median_latency_s": [
+        0.092845,
+        0.073062,
+        0.068995,
+        0.068811,
+        0.077002
+      ]
+    },
+    "B2_2000000_c50": {
+      "size": 2000000,
+      "config": "B2",
+      "concurrency": 50,
+      "runs": 5,
+      "requests": 15888,
+      "success": 15888,
+      "failed": 0,
+      "correct": 15888,
+      "success_rate": 1.0,
+      "correct_rate": 1.0,
+      "median_latency_s": 0.751687,
+      "p95_latency_s": 1.663014,
+      "p99_latency_s": 2.213976,
+      "success_throughput_rps": 53.774,
+      "correct_throughput_rps": 53.774,
+      "actual_elapsed_s": 60.642864,
+      "per_run_success_throughput_rps": [
+        47.813,
+        53.87,
+        54.725,
+        51.755,
+        53.774
+      ],
+      "per_run_median_latency_s": [
+        0.833009,
+        0.747156,
+        0.740787,
+        0.778408,
+        0.751687
+      ]
+    },
+    "B3_2000000_c1": {
+      "size": 2000000,
+      "config": "B3",
+      "concurrency": 1,
+      "runs": 5,
+      "requests": 1507,
+      "success": 1507,
+      "failed": 0,
+      "correct": 1507,
+      "success_rate": 1.0,
+      "correct_rate": 1.0,
+      "median_latency_s": 0.105881,
+      "p95_latency_s": 0.330775,
+      "p99_latency_s": 0.365475,
+      "success_throughput_rps": 5.133,
+      "correct_throughput_rps": 5.133,
+      "actual_elapsed_s": 60.0,
+      "per_run_success_throughput_rps": [
+        5.133,
+        4.633,
+        5.413,
+        4.767,
+        5.167
+      ],
+      "per_run_median_latency_s": [
+        0.108489,
+        0.067396,
+        0.059477,
+        0.118319,
+        0.105881
+      ]
+    },
+    "B3_2000000_c10": {
+      "size": 2000000,
+      "config": "B3",
+      "concurrency": 10,
+      "runs": 5,
+      "requests": 4269,
+      "success": 4269,
+      "failed": 0,
+      "correct": 4269,
+      "success_rate": 1.0,
+      "correct_rate": 1.0,
+      "median_latency_s": 0.185178,
+      "p95_latency_s": 1.872996,
+      "p99_latency_s": 2.177071,
+      "success_throughput_rps": 13.615,
+      "correct_throughput_rps": 13.615,
+      "actual_elapsed_s": 60.852523,
+      "per_run_success_throughput_rps": [
+        20.689,
+        8.771,
+        13.615,
+        21.9,
+        5.284
+      ],
+      "per_run_median_latency_s": [
+        0.270153,
+        0.064112,
+        0.185178,
+        0.2334,
+        0.060233
+      ]
+    },
+    "B3_2000000_c50": {
+      "size": 2000000,
+      "config": "B3",
+      "concurrency": 50,
+      "runs": 5,
+      "requests": 3713,
+      "success": 3713,
+      "failed": 0,
+      "correct": 3713,
+      "success_rate": 1.0,
+      "correct_rate": 1.0,
+      "median_latency_s": 3.193472,
+      "p95_latency_s": 9.330462,
+      "p99_latency_s": 10.169847,
+      "success_throughput_rps": 13.285,
+      "correct_throughput_rps": 13.285,
+      "actual_elapsed_s": 63.422333,
+      "per_run_success_throughput_rps": [
+        8.64,
+        5.255,
+        14.436,
+        17.124,
+        13.285
+      ],
+      "per_run_median_latency_s": [
+        0.063129,
+        8.192177,
+        3.193472,
+        0.392911,
+        4.068432
+      ]
+    }
+  },
+  "scaling": {
+    "B1_100000": {
+      "1": {
+        "success_throughput_rps": 4.73,
+        "median_latency_s": 0.184679,
+        "throughput_vs_c1": 1.0,
+        "latency_vs_c1": 1.0,
+        "correct_rate": 1.0,
+        "failed": 0
+      },
+      "10": {
+        "success_throughput_rps": 25.434,
+        "median_latency_s": 0.264617,
+        "throughput_vs_c1": 5.3772,
+        "latency_vs_c1": 1.4328,
+        "correct_rate": 1.0,
+        "failed": 0
+      },
+      "50": {
+        "success_throughput_rps": 20.333,
+        "median_latency_s": 2.302948,
+        "throughput_vs_c1": 4.2987,
+        "latency_vs_c1": 12.47,
+        "correct_rate": 1.0,
+        "failed": 0
+      }
+    },
+    "B2_100000": {
+      "1": {
+        "success_throughput_rps": 12.293,
+        "median_latency_s": 0.02972,
+        "throughput_vs_c1": 1.0,
+        "latency_vs_c1": 1.0,
+        "correct_rate": 1.0,
+        "failed": 0
+      },
+      "10": {
+        "success_throughput_rps": 126.867,
+        "median_latency_s": 0.026311,
+        "throughput_vs_c1": 10.3203,
+        "latency_vs_c1": 0.8853,
+        "correct_rate": 1.0,
+        "failed": 0
+      },
+      "50": {
+        "success_throughput_rps": 416.005,
+        "median_latency_s": 0.038679,
+        "throughput_vs_c1": 33.8408,
+        "latency_vs_c1": 1.3014,
+        "correct_rate": 1.0,
+        "failed": 0
+      }
+    },
+    "B3_100000": {
+      "1": {
+        "success_throughput_rps": 6.515,
+        "median_latency_s": 0.031881,
+        "throughput_vs_c1": 1.0,
+        "latency_vs_c1": 1.0,
+        "correct_rate": 1.0,
+        "failed": 0
+      },
+      "10": {
+        "success_throughput_rps": 43.488,
+        "median_latency_s": 0.074813,
+        "throughput_vs_c1": 6.6751,
+        "latency_vs_c1": 2.3466,
+        "correct_rate": 1.0,
+        "failed": 0
+      },
+      "50": {
+        "success_throughput_rps": 35.828,
+        "median_latency_s": 0.366508,
+        "throughput_vs_c1": 5.4993,
+        "latency_vs_c1": 11.4961,
+        "correct_rate": 1.0,
+        "failed": 0
+      }
+    },
+    "B1_2000000": {
+      "1": {
+        "success_throughput_rps": 3.867,
+        "median_latency_s": 0.220539,
+        "throughput_vs_c1": 1.0,
+        "latency_vs_c1": 1.0,
+        "correct_rate": 1.0,
+        "failed": 0
+      },
+      "10": {
+        "success_throughput_rps": 6.603,
+        "median_latency_s": 1.390725,
+        "throughput_vs_c1": 1.7075,
+        "latency_vs_c1": 6.306,
+        "correct_rate": 1.0,
+        "failed": 0
+      },
+      "50": {
+        "success_throughput_rps": 7.974,
+        "median_latency_s": 5.312841,
+        "throughput_vs_c1": 2.0621,
+        "latency_vs_c1": 24.0903,
+        "correct_rate": 1.0,
+        "failed": 0
+      }
+    },
+    "B2_2000000": {
+      "1": {
+        "success_throughput_rps": 11.3,
+        "median_latency_s": 0.035343,
+        "throughput_vs_c1": 1.0,
+        "latency_vs_c1": 1.0,
+        "correct_rate": 1.0,
+        "failed": 0
+      },
+      "10": {
+        "success_throughput_rps": 50.992,
+        "median_latency_s": 0.073062,
+        "throughput_vs_c1": 4.5126,
+        "latency_vs_c1": 2.0672,
+        "correct_rate": 1.0,
+        "failed": 0
+      },
+      "50": {
+        "success_throughput_rps": 53.774,
+        "median_latency_s": 0.751687,
+        "throughput_vs_c1": 4.7588,
+        "latency_vs_c1": 21.2683,
+        "correct_rate": 1.0,
+        "failed": 0
+      }
+    },
+    "B3_2000000": {
+      "1": {
+        "success_throughput_rps": 5.133,
+        "median_latency_s": 0.105881,
+        "throughput_vs_c1": 1.0,
+        "latency_vs_c1": 1.0,
+        "correct_rate": 1.0,
+        "failed": 0
+      },
+      "10": {
+        "success_throughput_rps": 13.615,
+        "median_latency_s": 0.185178,
+        "throughput_vs_c1": 2.6524,
+        "latency_vs_c1": 1.7489,
+        "correct_rate": 1.0,
+        "failed": 0
+      },
+      "50": {
+        "success_throughput_rps": 13.285,
+        "median_latency_s": 3.193472,
+        "throughput_vs_c1": 2.5882,
+        "latency_vs_c1": 30.161,
+        "correct_rate": 1.0,
+        "failed": 0
+      }
+    }
+  }
+}

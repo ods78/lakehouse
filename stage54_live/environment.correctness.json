@@ -1,0 +1,30 @@
+{
+  "fixture": "synthetic cases from contract_validation/workloads.py",
+  "generated_at": "2026-12-05T05:10:26.918905+00:00",
+  "host": {
+    "cpu_count_logical": 32,
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "python_version": "3.10.12"
+  },
+  "isolation": "run-specific Kafka topic, Iceberg namespace, S3 bucket and ClickHouse database; all removed after each run",
+  "no_production_modification": true,
+  "oracle": "contract_validation/oracle/live_stage54b_oracle.json (independent, predeclared)",
+  "phase": "stage54b",
+  "prerequisites": {
+    "documented_configuration": "met",
+    "full_normalized_outputs": "met",
+    "independent_expected_outcomes": "met",
+    "isolated_data": "met",
+    "traceable_observations": "met"
+  },
+  "readiness": "ready_for_distributed_contract_validation",
+  "services": {
+    "ceph_rgw": "lakehouse-ceph-rgw",
+    "clickhouse": "lakehouse-clickhouse",
+    "iceberg_rest": "lakehouse-iceberg-rest",
+    "kafka": "lakehouse-kafka",
+    "schema_registry": "lakehouse-schema-registry",
+    "spark": "lakehouse-spark-master",
+    "trino": "lakehouse-trino"
+  }
+}

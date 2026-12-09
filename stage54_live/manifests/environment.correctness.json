@@ -1,0 +1,74 @@
+{
+  "fixture_hashes": {
+    "inputs.jsonl": "eebc1be2e4651ebbf376b23398df9d053c0b994955cebfa27ba8f3bea6f382b0",
+    "oracle.jsonl": "7b3523df1f0ea427ae15e259251bd84e53a11a1dfdeb36048f68a92d0aded0f9"
+  },
+  "generated_at": "2026-12-02T07:51:06.262945+00:00",
+  "host": {
+    "cpu_count_logical": 32,
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "python_version": "3.10.12"
+  },
+  "no_production_modification": true,
+  "prerequisites": {
+    "documented_configuration": {
+      "detail": "live_adapter_manifest.json records adapters and isolation names.",
+      "status": "met"
+    },
+    "isolated_data": {
+      "detail": "Fresh topic, subject, namespace, bucket and database per run; synthetic fixture only.",
+      "status": "met"
+    },
+    "known_expected_outcomes": {
+      "detail": "Independent oracle labels from contract_benchmark_kit used only for expected valid count, never by validation.",
+      "status": "met"
+    },
+    "traceable_observations": {
+      "detail": "Raw per-test JSON under results/raw/<run_id>/.",
+      "status": "met"
+    }
+  },
+  "purpose": "Stage 5.4.A correctness/integration prerequisites and readiness",
+  "readiness": {
+    "caveats": [
+      "Single run per test; no repetition-based inference.",
+      "StarRocks external Iceberg catalog is unsupported in the deployed FE."
+    ],
+    "status": "ready_for_integration_smoke"
+  },
+  "run_id": "s54a1202074809",
+  "services": {
+    "ceph_rgw": {
+      "container": "lakehouse-ceph-rgw",
+      "host_port": 18800
+    },
+    "clickhouse": {
+      "container": "lakehouse-clickhouse",
+      "host_port": 18123
+    },
+    "iceberg_rest": {
+      "container": "lakehouse-iceberg-rest",
+      "host_port": 18181
+    },
+    "kafka": {
+      "container": "lakehouse-kafka",
+      "host_port": 19092
+    },
+    "schema_registry": {
+      "container": "lakehouse-schema-registry",
+      "host_port": 18081
+    },
+    "spark": {
+      "container": "lakehouse-spark-master",
+      "host_port": 17077
+    },
+    "starrocks": {
+      "container": "lakehouse-starrocks-fe",
+      "host_port": 19030
+    },
+    "trino": {
+      "container": "lakehouse-trino",
+      "host_port": 18430
+    }
+  }
+}

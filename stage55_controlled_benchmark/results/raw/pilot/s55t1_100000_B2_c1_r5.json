@@ -1,0 +1,766 @@
+{
+  "generated_at": "2026-12-07T16:12:01+00:00",
+  "run_id": "s55t1",
+  "size": 100000,
+  "config": "B2",
+  "concurrency": 1,
+  "repetition": 5,
+  "seed": 5677,
+  "planned_duration_s": 60.0,
+  "warmup_s": 5,
+  "think_time_s": 0.05,
+  "mixture": {
+    "W1": 0.25,
+    "W2": 0.15,
+    "W3": 0.25,
+    "W4": 0.15,
+    "W5": 0.2
+  },
+  "actual_elapsed_s": 60.036525,
+  "requests": 738,
+  "success": 738,
+  "failed": 0,
+  "correct": 738,
+  "success_throughput_rps": 12.293,
+  "correct_throughput_rps": 12.293,
+  "client_visible": {
+    "n": 738,
+    "median_s": 0.029582,
+    "mean_s": 0.030677,
+    "min_s": 0.01519,
+    "max_s": 0.065305,
+    "p95_s": 0.044576,
+    "p99_s": 0.049067,
+    "stdev_s": 0.007422
+  },
+  "correct_client_visible": {
+    "n": 738,
+    "median_s": 0.029582,
+    "mean_s": 0.030677,
+    "min_s": 0.01519,
+    "max_s": 0.065305,
+    "p95_s": 0.044576,
+    "p99_s": 0.049067,
+    "stdev_s": 0.007422
+  },
+  "per_class": {
+    "W1": {
+      "requests": 161,
+      "success": 161,
+      "failed": 0,
+      "correct": 161,
+      "client_visible": {
+        "n": 161,
+        "median_s": 0.025024,
+        "mean_s": 0.024811,
+        "min_s": 0.016524,
+        "max_s": 0.032139,
+        "p95_s": 0.029953,
+        "p99_s": 0.031975,
+        "stdev_s": 0.003105
+      },
+      "engine_reported": {
+        "n": 161,
+        "median_s": 0.020322,
+        "mean_s": 0.020254,
+        "min_s": 0.013707,
+        "max_s": 0.027134,
+        "p95_s": 0.024918,
+        "p99_s": 0.027111,
+        "stdev_s": 0.00283
+      }
+    },
+    "W2": {
+      "requests": 102,
+      "success": 102,
+      "failed": 0,
+      "correct": 102,
+      "client_visible": {
+        "n": 102,
+        "median_s": 0.023434,
+        "mean_s": 0.023417,
+        "min_s": 0.01519,
+        "max_s": 0.032942,
+        "p95_s": 0.029401,
+        "p99_s": 0.032253,
+        "stdev_s": 0.003376
+      },
+      "engine_reported": {
+        "n": 102,
+        "median_s": 0.019273,
+        "mean_s": 0.019108,
+        "min_s": 0.011676,
+        "max_s": 0.028285,
+        "p95_s": 0.025149,
+        "p99_s": 0.027521,
+        "stdev_s": 0.003179
+      }
+    },
+    "W3": {
+      "requests": 199,
+      "success": 199,
+      "failed": 0,
+      "correct": 199,
+      "client_visible": {
+        "n": 199,
+        "median_s": 0.029683,
+        "mean_s": 0.029593,
+        "min_s": 0.01796,
+        "max_s": 0.040919,
+        "p95_s": 0.034954,
+        "p99_s": 0.036856,
+        "stdev_s": 0.003584
+      },
+      "engine_reported": {
+        "n": 199,
+        "median_s": 0.02499,
+        "mean_s": 0.024818,
+        "min_s": 0.015222,
+        "max_s": 0.035633,
+        "p95_s": 0.029979,
+        "p99_s": 0.031629,
+        "stdev_s": 0.003307
+      }
+    },
+    "W4": {
+      "requests": 137,
+      "success": 137,
+      "failed": 0,
+      "correct": 137,
+      "client_visible": {
+        "n": 137,
+        "median_s": 0.042448,
+        "mean_s": 0.042206,
+        "min_s": 0.031681,
+        "max_s": 0.054305,
+        "p95_s": 0.049067,
+        "p99_s": 0.051323,
+        "stdev_s": 0.004248
+      },
+      "engine_reported": {
+        "n": 137,
+        "median_s": 0.037449,
+        "mean_s": 0.037349,
+        "min_s": 0.0282,
+        "max_s": 0.04898,
+        "p95_s": 0.044543,
+        "p99_s": 0.047206,
+        "stdev_s": 0.004068
+      }
+    },
+    "W5": {
+      "requests": 139,
+      "success": 139,
+      "failed": 0,
+      "correct": 139,
+      "client_visible": {
+        "n": 139,
+        "median_s": 0.032708,
+        "mean_s": 0.032986,
+        "min_s": 0.023992,
+        "max_s": 0.065305,
+        "p95_s": 0.038024,
+        "p99_s": 0.040994,
+        "stdev_s": 0.004506
+      },
+      "engine_reported": {
+        "n": 139,
+        "median_s": 0.028359,
+        "mean_s": 0.028036,
+        "min_s": 0.019641,
+        "max_s": 0.035854,
+        "p95_s": 0.032981,
+        "p99_s": 0.035615,
+        "stdev_s": 0.003429
+      }
+    }
+  },
+  "thread_status": [
+    {
+      "vu": 0,
+      "requests": 738
+    }
+  ],
+  "client_cpu_delta": {
+    "user_s": 3.741,
+    "system_s": 0.241,
+    "max_rss_kb": 127472
+  },
+  "client_controls": {
+    "cpu_affinity": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "address_space_bytes": 4294967296
+  },
+  "resources": {
+    "samples": 33,
+    "sampling_interval_s": 1.0,
+    "observed_sampling_wall_s": 64.273,
+    "containers": {
+      "lakehouse-clickhouse": {
+        "samples": 33,
+        "sampled_seconds": 64.273,
+        "cpu_percent_mean": 79.18,
+        "cpu_percent_max": 145.27,
+        "cpu_seconds_integrated": 51.723,
+        "mem_used_mean_bytes": 2129002273,
+        "mem_used_max_bytes": 2268816474,
+        "net_in_delta_bytes": 1000000,
+        "net_out_delta_bytes": 1000000,
+        "blk_read_delta_bytes": 0,
+        "blk_write_delta_bytes": 0,
+        "net_in_cumulative_bytes": 227000000,
+        "net_out_cumulative_bytes": 422000000,
+        "pids_max": 1728,
+        "counter_note": "delta = last minus first observation within this run; cumulative counters start at container creation"
+      }
+    },
+    "host_load_start": [
+      12.2646484375,
+      11.3349609375,
+      12.5595703125
+    ],
+    "host_load_end": [
+      5.890625,
+      9.67431640625,
+      11.90380859375
+    ],
+    "host_mem_available_start": 79695241216,
+    "host_mem_available_end": 80231325696,
+    "raw_samples": [
+      {
+        "t_s": 1.206,
+        "rows": [
+          {
+            "name": "lakehouse-clickhouse",
+            "cpu_percent": 145.27,
+            "mem_used_bytes": 2268816474.112,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 226000000.0,
+            "net_out_bytes": 421000000.0,
+            "blk_read_bytes": 177000000.0,
+            "blk_write_bytes": 507000000000.0,
+            "pids": 1728
+          }
+        ]
+      },
+      {
+        "t_s": 3.213,
+        "rows": [
+          {
+            "name": "lakehouse-clickhouse",
+            "cpu_percent": 145.14,
+            "mem_used_bytes": 2193654546.432,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 226000000.0,
+            "net_out_bytes": 421000000.0,
+            "blk_read_bytes": 177000000.0,
+            "blk_write_bytes": 507000000000.0,
+            "pids": 1728
+          }
+        ]
+      },
+      {
+        "t_s": 5.223,
+        "rows": [
+          {
+            "name": "lakehouse-clickhouse",
+            "cpu_percent": 133.77,
+            "mem_used_bytes": 2195802030.08,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 226000000.0,
+            "net_out_bytes": 421000000.0,
+            "blk_read_bytes": 177000000.0,
+            "blk_write_bytes": 507000000000.0,
+            "pids": 1728
+          }
+        ]
+      },
+      {
+        "t_s": 7.232,
+        "rows": [
+          {
+            "name": "lakehouse-clickhouse",
+            "cpu_percent": 126.48,
+            "mem_used_bytes": 2145336164.352,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 226000000.0,
+            "net_out_bytes": 421000000.0,
+            "blk_read_bytes": 177000000.0,
+            "blk_write_bytes": 507000000000.0,
+            "pids": 1728
+          }
+        ]
+      },
+      {
+        "t_s": 9.243,
+        "rows": [
+          {
+            "name": "lakehouse-clickhouse",
+            "cpu_percent": 60.97,
+            "mem_used_bytes": 2113123909.632,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 226000000.0,
+            "net_out_bytes": 421000000.0,
+            "blk_read_bytes": 177000000.0,
+            "blk_write_bytes": 507000000000.0,
+            "pids": 1728
+          }
+        ]
+      },
+      {
+        "t_s": 11.248,
+        "rows": [
+          {
+            "name": "lakehouse-clickhouse",
+            "cpu_percent": 60.72,
+            "mem_used_bytes": 2099165265.92,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 227000000.0,
+            "net_out_bytes": 421000000.0,
+            "blk_read_bytes": 177000000.0,
+            "blk_write_bytes": 507000000000.0,
+            "pids": 1728
+          }
+        ]
+      },
+      {
+        "t_s": 13.258,
+        "rows": [
+          {
+            "name": "lakehouse-clickhouse",
+            "cpu_percent": 64.21,
+            "mem_used_bytes": 2109902684.16,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 227000000.0,
+            "net_out_bytes": 421000000.0,
+            "blk_read_bytes": 177000000.0,
+            "blk_write_bytes": 507000000000.0,
+            "pids": 1728
+          }
+        ]
+      },
+      {
+        "t_s": 15.268,
+        "rows": [
+          {
+            "name": "lakehouse-clickhouse",
+            "cpu_percent": 93.99,
+            "mem_used_bytes": 2107755200.512,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 227000000.0,
+            "net_out_bytes": 421000000.0,
+            "blk_read_bytes": 177000000.0,
+            "blk_write_bytes": 507000000000.0,
+            "pids": 1728
+          }
+        ]
+      },
+      {
+        "t_s": 17.278,
+        "rows": [
+          {
+            "name": "lakehouse-clickhouse",
+            "cpu_percent": 57.84,
+            "mem_used_bytes": 2109902684.16,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 227000000.0,
+            "net_out_bytes": 421000000.0,
+            "blk_read_bytes": 177000000.0,
+            "blk_write_bytes": 507000000000.0,
+            "pids": 1728
+          }
+        ]
+      },
+      {
+        "t_s": 19.286,
+        "rows": [
+          {
+            "name": "lakehouse-clickhouse",
+            "cpu_percent": 57.89,
+            "mem_used_bytes": 2103460233.216,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 227000000.0,
+            "net_out_bytes": 421000000.0,
+            "blk_read_bytes": 177000000.0,
+            "blk_write_bytes": 507000000000.0,
+            "pids": 1728
+          }
+        ]
+      },
+      {
+        "t_s": 21.295,
+        "rows": [
+          {
+            "name": "lakehouse-clickhouse",
+            "cpu_percent": 130.82,
+            "mem_used_bytes": 2114197651.456,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 227000000.0,
+            "net_out_bytes": 421000000.0,
+            "blk_read_bytes": 177000000.0,
+            "blk_write_bytes": 507000000000.0,
+            "pids": 1728
+          }
+        ]
+      },
+      {
+        "t_s": 23.304,
+        "rows": [
+          {
+            "name": "lakehouse-clickhouse",
+            "cpu_percent": 55.05,
+            "mem_used_bytes": 2119566360.576,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 227000000.0,
+            "net_out_bytes": 421000000.0,
+            "blk_read_bytes": 177000000.0,
+            "blk_write_bytes": 507000000000.0,
+            "pids": 1728
+          }
+        ]
+      },
+      {
+        "t_s": 25.311,
+        "rows": [
+          {
+            "name": "lakehouse-clickhouse",
+            "cpu_percent": 67.45,
+            "mem_used_bytes": 2141041197.056,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 227000000.0,
+            "net_out_bytes": 421000000.0,
+            "blk_read_bytes": 177000000.0,
+            "blk_write_bytes": 507000000000.0,
+            "pids": 1728
+          }
+        ]
+      },
+      {
+        "t_s": 27.322,
+        "rows": [
+          {
+            "name": "lakehouse-clickhouse",
+            "cpu_percent": 60.06,
+            "mem_used_bytes": 2189359579.136,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 227000000.0,
+            "net_out_bytes": 421000000.0,
+            "blk_read_bytes": 177000000.0,
+            "blk_write_bytes": 507000000000.0,
+            "pids": 1728
+          }
+        ]
+      },
+      {
+        "t_s": 29.33,
+        "rows": [
+          {
+            "name": "lakehouse-clickhouse",
+            "cpu_percent": 77.0,
+            "mem_used_bytes": 2130303778.816,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 227000000.0,
+            "net_out_bytes": 421000000.0,
+            "blk_read_bytes": 177000000.0,
+            "blk_write_bytes": 507000000000.0,
+            "pids": 1728
+          }
+        ]
+      },
+      {
+        "t_s": 31.338,
+        "rows": [
+          {
+            "name": "lakehouse-clickhouse",
+            "cpu_percent": 56.6,
+            "mem_used_bytes": 2104533975.04,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 227000000.0,
+            "net_out_bytes": 421000000.0,
+            "blk_read_bytes": 177000000.0,
+            "blk_write_bytes": 507000000000.0,
+            "pids": 1728
+          }
+        ]
+      },
+      {
+        "t_s": 33.345,
+        "rows": [
+          {
+            "name": "lakehouse-clickhouse",
+            "cpu_percent": 62.62,
+            "mem_used_bytes": 2101312749.568,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 227000000.0,
+            "net_out_bytes": 421000000.0,
+            "blk_read_bytes": 177000000.0,
+            "blk_write_bytes": 507000000000.0,
+            "pids": 1728
+          }
+        ]
+      },
+      {
+        "t_s": 35.356,
+        "rows": [
+          {
+            "name": "lakehouse-clickhouse",
+            "cpu_percent": 134.25,
+            "mem_used_bytes": 2101312749.568,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 227000000.0,
+            "net_out_bytes": 421000000.0,
+            "blk_read_bytes": 177000000.0,
+            "blk_write_bytes": 507000000000.0,
+            "pids": 1728
+          }
+        ]
+      },
+      {
+        "t_s": 37.362,
+        "rows": [
+          {
+            "name": "lakehouse-clickhouse",
+            "cpu_percent": 58.71,
+            "mem_used_bytes": 2124935069.696,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 227000000.0,
+            "net_out_bytes": 422000000.0,
+            "blk_read_bytes": 177000000.0,
+            "blk_write_bytes": 507000000000.0,
+            "pids": 1728
+          }
+        ]
+      },
+      {
+        "t_s": 39.37,
+        "rows": [
+          {
+            "name": "lakehouse-clickhouse",
+            "cpu_percent": 54.97,
+            "mem_used_bytes": 2102386491.392,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 227000000.0,
+            "net_out_bytes": 422000000.0,
+            "blk_read_bytes": 177000000.0,
+            "blk_write_bytes": 507000000000.0,
+            "pids": 1728
+          }
+        ]
+      },
+      {
+        "t_s": 41.381,
+        "rows": [
+          {
+            "name": "lakehouse-clickhouse",
+            "cpu_percent": 61.17,
+            "mem_used_bytes": 2109902684.16,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 227000000.0,
+            "net_out_bytes": 422000000.0,
+            "blk_read_bytes": 177000000.0,
+            "blk_write_bytes": 507000000000.0,
+            "pids": 1728
+          }
+        ]
+      },
+      {
+        "t_s": 43.391,
+        "rows": [
+          {
+            "name": "lakehouse-clickhouse",
+            "cpu_percent": 68.84,
+            "mem_used_bytes": 2107755200.512,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 227000000.0,
+            "net_out_bytes": 422000000.0,
+            "blk_read_bytes": 177000000.0,
+            "blk_write_bytes": 507000000000.0,
+            "pids": 1728
+          }
+        ]
+      },
+      {
+        "t_s": 45.402,
+        "rows": [
+          {
+            "name": "lakehouse-clickhouse",
+            "cpu_percent": 72.67,
+            "mem_used_bytes": 2122787586.048,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 227000000.0,
+            "net_out_bytes": 422000000.0,
+            "blk_read_bytes": 177000000.0,
+            "blk_write_bytes": 507000000000.0,
+            "pids": 1728
+          }
+        ]
+      },
+      {
+        "t_s": 47.405,
+        "rows": [
+          {
+            "name": "lakehouse-clickhouse",
+            "cpu_percent": 55.15,
+            "mem_used_bytes": 2113123909.632,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 227000000.0,
+            "net_out_bytes": 422000000.0,
+            "blk_read_bytes": 177000000.0,
+            "blk_write_bytes": 507000000000.0,
+            "pids": 1728
+          }
+        ]
+      },
+      {
+        "t_s": 49.416,
+        "rows": [
+          {
+            "name": "lakehouse-clickhouse",
+            "cpu_percent": 127.53,
+            "mem_used_bytes": 2134598746.112,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 227000000.0,
+            "net_out_bytes": 422000000.0,
+            "blk_read_bytes": 177000000.0,
+            "blk_write_bytes": 507000000000.0,
+            "pids": 1728
+          }
+        ]
+      },
+      {
+        "t_s": 51.421,
+        "rows": [
+          {
+            "name": "lakehouse-clickhouse",
+            "cpu_percent": 55.4,
+            "mem_used_bytes": 2129230036.992,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 227000000.0,
+            "net_out_bytes": 422000000.0,
+            "blk_read_bytes": 177000000.0,
+            "blk_write_bytes": 507000000000.0,
+            "pids": 1728
+          }
+        ]
+      },
+      {
+        "t_s": 53.43,
+        "rows": [
+          {
+            "name": "lakehouse-clickhouse",
+            "cpu_percent": 56.49,
+            "mem_used_bytes": 2112050167.808,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 227000000.0,
+            "net_out_bytes": 422000000.0,
+            "blk_read_bytes": 177000000.0,
+            "blk_write_bytes": 507000000000.0,
+            "pids": 1728
+          }
+        ]
+      },
+      {
+        "t_s": 55.441,
+        "rows": [
+          {
+            "name": "lakehouse-clickhouse",
+            "cpu_percent": 60.78,
+            "mem_used_bytes": 2103460233.216,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 227000000.0,
+            "net_out_bytes": 422000000.0,
+            "blk_read_bytes": 177000000.0,
+            "blk_write_bytes": 507000000000.0,
+            "pids": 1728
+          }
+        ]
+      },
+      {
+        "t_s": 57.451,
+        "rows": [
+          {
+            "name": "lakehouse-clickhouse",
+            "cpu_percent": 67.68,
+            "mem_used_bytes": 2134598746.112,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 227000000.0,
+            "net_out_bytes": 422000000.0,
+            "blk_read_bytes": 177000000.0,
+            "blk_write_bytes": 507000000000.0,
+            "pids": 1728
+          }
+        ]
+      },
+      {
+        "t_s": 59.457,
+        "rows": [
+          {
+            "name": "lakehouse-clickhouse",
+            "cpu_percent": 55.14,
+            "mem_used_bytes": 2090575331.328,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 227000000.0,
+            "net_out_bytes": 422000000.0,
+            "blk_read_bytes": 177000000.0,
+            "blk_write_bytes": 507000000000.0,
+            "pids": 1728
+          }
+        ]
+      },
+      {
+        "t_s": 61.466,
+        "rows": [
+          {
+            "name": "lakehouse-clickhouse",
+            "cpu_percent": 56.0,
+            "mem_used_bytes": 2124935069.696,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 227000000.0,
+            "net_out_bytes": 422000000.0,
+            "blk_read_bytes": 177000000.0,
+            "blk_write_bytes": 507000000000.0,
+            "pids": 1728
+          }
+        ]
+      },
+      {
+        "t_s": 63.476,
+        "rows": [
+          {
+            "name": "lakehouse-clickhouse",
+            "cpu_percent": 134.82,
+            "mem_used_bytes": 2119566360.576,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 227000000.0,
+            "net_out_bytes": 422000000.0,
+            "blk_read_bytes": 177000000.0,
+            "blk_write_bytes": 507000000000.0,
+            "pids": 1728
+          }
+        ]
+      },
+      {
+        "t_s": 65.479,
+        "rows": [
+          {
+            "name": "lakehouse-clickhouse",
+            "cpu_percent": 37.32,
+            "mem_used_bytes": 2178622160.896,
+            "mem_limit_bytes": 135076721459.2,
+            "net_in_bytes": 227000000.0,
+            "net_out_bytes": 422000000.0,
+            "blk_read_bytes": 177000000.0,
+            "blk_write_bytes": 507000000000.0,
+            "pids": 1728
+          }
+        ]
+      }
+    ]
+  },
+  "errors": [],
+  "raw_file": "results/raw/pilot/s55t1_100000_B2_c1_r5.requests.jsonl.gz"
+}

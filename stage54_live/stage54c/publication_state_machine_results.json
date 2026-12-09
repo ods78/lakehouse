@@ -1,0 +1,539 @@
+{
+  "atomicity_claim": false,
+  "generated_at": "2026-12-05T07:27:29.728173+00:00",
+  "results": [
+    {
+      "final_generation": "g2",
+      "final_status": "PUBLISHED",
+      "injected_failure": null,
+      "ledger": [
+        [
+          "s54c1205071130-g1",
+          "g1",
+          "PUBLISHED",
+          "PENDING",
+          "VISIBLE",
+          "[]"
+        ],
+        [
+          "s54c1205071130-g2",
+          "g2",
+          "VALIDATED",
+          "PENDING",
+          "HIDDEN",
+          "[]"
+        ],
+        [
+          "s54c1205071130-g2",
+          "g2",
+          "PERSISTED",
+          "PENDING",
+          "HIDDEN",
+          "[]"
+        ],
+        [
+          "s54c1205071130-g2",
+          "g2",
+          "STAGED",
+          "PENDING",
+          "HIDDEN",
+          "[]"
+        ],
+        [
+          "s54c1205071130-g2",
+          "g2",
+          "RECONCILED",
+          "PASS",
+          "HIDDEN",
+          "[]"
+        ],
+        [
+          "s54c1205071130-g2",
+          "g2",
+          "PUBLISHED",
+          "PASS",
+          "VISIBLE",
+          "[]"
+        ]
+      ],
+      "reconciliation": {
+        "attribute_mismatch": [],
+        "digest_equal": true,
+        "duplicate_mismatch": {},
+        "missing": [],
+        "persistent_digest": "afb1540b47548b3ec92d511b95e22a1d2fbf2a21e8e04d8d551070d2d6769686",
+        "staged_digest": "afb1540b47548b3ec92d511b95e22a1d2fbf2a21e8e04d8d551070d2d6769686",
+        "unexpected": []
+      },
+      "recoveries": [],
+      "scenario": "REC-01"
+    },
+    {
+      "final_generation": "g1",
+      "final_status": "BLOCKED",
+      "injected_failure": "before_iceberg",
+      "ledger": [
+        [
+          "s54c1205071255-g1",
+          "g1",
+          "PUBLISHED",
+          "PENDING",
+          "VISIBLE",
+          "[]"
+        ],
+        [
+          "s54c1205071255-g2",
+          "g2",
+          "BLOCKED",
+          "PENDING",
+          "HIDDEN",
+          "[{\"at\":\"2026-12-05T07:13:40.860446+00:00\",\"failure\":\"injected_before_iceberg_commit\"}]"
+        ],
+        [
+          "s54c1205071255-g2",
+          "g2",
+          "VALIDATED",
+          "PENDING",
+          "HIDDEN",
+          "[]"
+        ]
+      ],
+      "reconciliation": null,
+      "recoveries": [],
+      "scenario": "REC-02"
+    },
+    {
+      "final_generation": "g2",
+      "final_status": "PUBLISHED",
+      "injected_failure": "after_iceberg_before_serving",
+      "ledger": [
+        [
+          "s54c1205071421-g1",
+          "g1",
+          "PUBLISHED",
+          "PENDING",
+          "VISIBLE",
+          "[]"
+        ],
+        [
+          "s54c1205071421-g2",
+          "g2",
+          "VALIDATED",
+          "PENDING",
+          "HIDDEN",
+          "[]"
+        ],
+        [
+          "s54c1205071421-g2",
+          "g2",
+          "PERSISTED",
+          "PENDING",
+          "HIDDEN",
+          "[]"
+        ],
+        [
+          "s54c1205071421-g2",
+          "g2",
+          "BLOCKED",
+          "PENDING",
+          "HIDDEN",
+          "[{\"at\":\"2026-12-05T07:15:26.468742+00:00\",\"failure\":\"after_iceberg_before_serving\"}]"
+        ],
+        [
+          "s54c1205071421-g2",
+          "g2",
+          "RECONCILED",
+          "PASS",
+          "HIDDEN",
+          "[]"
+        ],
+        [
+          "s54c1205071421-g2",
+          "g2",
+          "PUBLISHED",
+          "PASS",
+          "VISIBLE",
+          "[]"
+        ]
+      ],
+      "reconciliation": null,
+      "recoveries": [
+        {
+          "action": "recovered",
+          "actions": [
+            "rewrote_complete_staging_generation",
+            "reconciled",
+            "released_visibility"
+          ],
+          "published_generation": "g2",
+          "states": [
+            "BLOCKED",
+            "PERSISTED",
+            "VALIDATED",
+            "PUBLISHED"
+          ]
+        },
+        {
+          "action": "no_op_already_published",
+          "published_generation": "g2",
+          "states": [
+            "VALIDATED",
+            "PERSISTED",
+            "BLOCKED",
+            "RECONCILED",
+            "PUBLISHED"
+          ]
+        }
+      ],
+      "scenario": "REC-03"
+    },
+    {
+      "final_generation": "g2",
+      "final_status": "PUBLISHED",
+      "injected_failure": "partial_serving",
+      "ledger": [
+        [
+          "s54c1205071547-g1",
+          "g1",
+          "PUBLISHED",
+          "PENDING",
+          "VISIBLE",
+          "[]"
+        ],
+        [
+          "s54c1205071547-g2",
+          "g2",
+          "PUBLISHED",
+          "PASS",
+          "VISIBLE",
+          "[]"
+        ],
+        [
+          "s54c1205071547-g2",
+          "g2",
+          "VALIDATED",
+          "PENDING",
+          "HIDDEN",
+          "[]"
+        ],
+        [
+          "s54c1205071547-g2",
+          "g2",
+          "PERSISTED",
+          "PENDING",
+          "HIDDEN",
+          "[]"
+        ],
+        [
+          "s54c1205071547-g2",
+          "g2",
+          "STAGED",
+          "PENDING",
+          "HIDDEN",
+          "[]"
+        ],
+        [
+          "s54c1205071547-g2",
+          "g2",
+          "BLOCKED",
+          "PENDING",
+          "HIDDEN",
+          "[{\"at\":\"2026-12-05T07:16:50.383156+00:00\",\"failure\":\"partial_serving_write:3of6\"}]"
+        ],
+        [
+          "s54c1205071547-g2",
+          "g2",
+          "RECONCILED",
+          "PASS",
+          "HIDDEN",
+          "[]"
+        ]
+      ],
+      "reconciliation": null,
+      "recoveries": [
+        {
+          "action": "recovered",
+          "actions": [
+            "rewrote_complete_staging_generation",
+            "reconciled",
+            "released_visibility"
+          ],
+          "published_generation": "g2",
+          "states": [
+            "BLOCKED",
+            "STAGED",
+            "PERSISTED",
+            "VALIDATED",
+            "PUBLISHED"
+          ]
+        },
+        {
+          "action": "no_op_already_published",
+          "published_generation": "g2",
+          "states": [
+            "PUBLISHED",
+            "VALIDATED",
+            "PERSISTED",
+            "STAGED",
+            "BLOCKED",
+            "RECONCILED"
+          ]
+        }
+      ],
+      "scenario": "REC-04"
+    },
+    {
+      "final_generation": "g2",
+      "final_status": "PUBLISHED",
+      "injected_failure": "after_serving_before_visibility",
+      "ledger": [
+        [
+          "s54c1205071712-g1",
+          "g1",
+          "PUBLISHED",
+          "PENDING",
+          "VISIBLE",
+          "[]"
+        ],
+        [
+          "s54c1205071712-g2",
+          "g2",
+          "PUBLISHED",
+          "PASS",
+          "VISIBLE",
+          "[]"
+        ],
+        [
+          "s54c1205071712-g2",
+          "g2",
+          "RECONCILED",
+          "PASS",
+          "HIDDEN",
+          "[]"
+        ],
+        [
+          "s54c1205071712-g2",
+          "g2",
+          "VALIDATED",
+          "PENDING",
+          "HIDDEN",
+          "[]"
+        ],
+        [
+          "s54c1205071712-g2",
+          "g2",
+          "PERSISTED",
+          "PENDING",
+          "HIDDEN",
+          "[]"
+        ],
+        [
+          "s54c1205071712-g2",
+          "g2",
+          "STAGED",
+          "PENDING",
+          "HIDDEN",
+          "[]"
+        ],
+        [
+          "s54c1205071712-g2",
+          "g2",
+          "RECONCILED",
+          "PASS",
+          "HIDDEN",
+          "[]"
+        ],
+        [
+          "s54c1205071712-g2",
+          "g2",
+          "BLOCKED",
+          "PASS",
+          "HIDDEN",
+          "[{\"at\":\"2026-12-05T07:18:19.480712+00:00\",\"failure\":\"after_serving_before_visibility_release\"}]"
+        ]
+      ],
+      "reconciliation": {
+        "attribute_mismatch": [],
+        "digest_equal": true,
+        "duplicate_mismatch": {},
+        "missing": [],
+        "persistent_digest": "afb1540b47548b3ec92d511b95e22a1d2fbf2a21e8e04d8d551070d2d6769686",
+        "staged_digest": "afb1540b47548b3ec92d511b95e22a1d2fbf2a21e8e04d8d551070d2d6769686",
+        "unexpected": []
+      },
+      "recoveries": [
+        {
+          "action": "recovered",
+          "actions": [
+            "reconciled",
+            "released_visibility"
+          ],
+          "published_generation": "g2",
+          "states": [
+            "BLOCKED",
+            "RECONCILED",
+            "STAGED",
+            "PERSISTED",
+            "VALIDATED",
+            "PUBLISHED"
+          ]
+        },
+        {
+          "action": "no_op_already_published",
+          "published_generation": "g2",
+          "states": [
+            "PUBLISHED",
+            "RECONCILED",
+            "VALIDATED",
+            "PERSISTED",
+            "STAGED",
+            "RECONCILED",
+            "BLOCKED"
+          ]
+        }
+      ],
+      "scenario": "REC-05"
+    },
+    {
+      "final_generation": "g1",
+      "final_status": "BLOCKED",
+      "injected_failure": "obsolete_writer",
+      "ledger": [
+        [
+          "s54c1205071838-g1",
+          "g1",
+          "PUBLISHED",
+          "PENDING",
+          "VISIBLE",
+          "[]"
+        ],
+        [
+          "s54c1205071838-g0",
+          "g0",
+          "VALIDATED",
+          "PENDING",
+          "HIDDEN",
+          "[]"
+        ],
+        [
+          "s54c1205071838-g0",
+          "g0",
+          "PERSISTED",
+          "PENDING",
+          "HIDDEN",
+          "[]"
+        ],
+        [
+          "s54c1205071838-g0",
+          "g0",
+          "STAGED",
+          "PENDING",
+          "HIDDEN",
+          "[]"
+        ],
+        [
+          "s54c1205071838-g0",
+          "g0",
+          "RECONCILED",
+          "PASS",
+          "HIDDEN",
+          "[]"
+        ],
+        [
+          "s54c1205071838-g0",
+          "g0",
+          "BLOCKED",
+          "PASS",
+          "HIDDEN",
+          "[{\"at\":\"2026-12-05T07:19:42.158657+00:00\",\"failure\":\"obsolete_writer:current=g1:attempted=g0\"}]"
+        ]
+      ],
+      "reconciliation": {
+        "attribute_mismatch": [],
+        "digest_equal": true,
+        "duplicate_mismatch": {},
+        "missing": [],
+        "persistent_digest": "b5275fc9c38956bd01fc7156592a4e88b75f9fd0f45768775f60fafaf36db91f",
+        "staged_digest": "b5275fc9c38956bd01fc7156592a4e88b75f9fd0f45768775f60fafaf36db91f",
+        "unexpected": []
+      },
+      "recoveries": [],
+      "scenario": "REC-06"
+    },
+    {
+      "final_generation": "g2",
+      "final_status": "PUBLISHED",
+      "injected_failure": null,
+      "ledger": [
+        [
+          "s54c1205072003-g1",
+          "g1",
+          "PUBLISHED",
+          "PENDING",
+          "VISIBLE",
+          "[]"
+        ],
+        [
+          "s54c1205072003-g2",
+          "g2",
+          "VALIDATED",
+          "PENDING",
+          "HIDDEN",
+          "[]"
+        ],
+        [
+          "s54c1205072003-g2",
+          "g2",
+          "PERSISTED",
+          "PENDING",
+          "HIDDEN",
+          "[]"
+        ],
+        [
+          "s54c1205072003-g2",
+          "g2",
+          "STAGED",
+          "PENDING",
+          "HIDDEN",
+          "[]"
+        ],
+        [
+          "s54c1205072003-g2",
+          "g2",
+          "RECONCILED",
+          "PASS",
+          "HIDDEN",
+          "[]"
+        ],
+        [
+          "s54c1205072003-g2",
+          "g2",
+          "PUBLISHED",
+          "PASS",
+          "VISIBLE",
+          "[]"
+        ]
+      ],
+      "reconciliation": {
+        "attribute_mismatch": [],
+        "digest_equal": true,
+        "duplicate_mismatch": {},
+        "missing": [],
+        "persistent_digest": "afb1540b47548b3ec92d511b95e22a1d2fbf2a21e8e04d8d551070d2d6769686",
+        "staged_digest": "afb1540b47548b3ec92d511b95e22a1d2fbf2a21e8e04d8d551070d2d6769686",
+        "unexpected": []
+      },
+      "recoveries": [],
+      "scenario": "REC-07"
+    }
+  ],
+  "states": [
+    "VALIDATED",
+    "PERSISTED",
+    "STAGED",
+    "RECONCILED",
+    "PUBLISHED",
+    "BLOCKED"
+  ],
+  "visibility_rule": "generation-specific staging + reconcile + ClickHouse EXCHANGE; obsolete writer blocked"
+}

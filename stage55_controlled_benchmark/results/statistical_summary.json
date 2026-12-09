@@ -1,0 +1,3595 @@
+{
+  "generated_at": "2026-12-07T17:16:37+00:00",
+  "run_id": "s55t1",
+  "design": {
+    "repetitions_per_cell": 5,
+    "unit_of_analysis": "one 60 s mixed-workload run at fixed config/size/concurrency",
+    "requests_within_a_run_are_not_environmental_replications": true,
+    "confidence_intervals": "not constructed; n=5 is too small for distribution-free CIs",
+    "significance": "no statistical significance is claimed between configurations",
+    "uncertainty_assumptions": [
+      "run-to-run variance on the shared host is the dominant uncertainty",
+      "no normality assumption is made; median and IQR are reported alongside mean and SD",
+      "requests within one run are autocorrelated and are not independent replications",
+      "container resource samples have roughly one-to-two second granularity",
+      "host load is recorded but not used to adjust or post-stratify the observations"
+    ],
+    "raw_run_level_observations": [
+      "results/controlled_architecture_results.json (runs[])",
+      "results/raw/pilot/<run>.json and <run>.requests.jsonl.gz",
+      "results/raw/microbench/<cell>.jsonl"
+    ]
+  },
+  "cells": {
+    "B1_100000_c1": {
+      "config": "B1",
+      "size": 100000,
+      "concurrency": 1,
+      "runs": 5,
+      "median_latency_s": {
+        "n": 5,
+        "values": [
+          0.187496,
+          0.196364,
+          0.183957,
+          0.184679,
+          0.181195
+        ],
+        "median": 0.184679,
+        "mean": 0.186738,
+        "sample_stdev": 0.00583,
+        "min": 0.181195,
+        "max": 0.196364,
+        "q1": 0.183957,
+        "q3": 0.187496,
+        "iqr": 0.003539,
+        "cv_percent": 3.122
+      },
+      "p95_latency_s": {
+        "n": 5,
+        "values": [
+          0.232149,
+          0.248391,
+          0.227702,
+          0.23127,
+          0.236708
+        ],
+        "median": 0.232149,
+        "mean": 0.235244,
+        "sample_stdev": 0.008019,
+        "min": 0.227702,
+        "max": 0.248391,
+        "q1": 0.23127,
+        "q3": 0.236708,
+        "iqr": 0.005438,
+        "cv_percent": 3.409
+      },
+      "p99_latency_s": {
+        "n": 5,
+        "values": [
+          0.253525,
+          0.268096,
+          0.249975,
+          0.266408,
+          0.263149
+        ],
+        "median": 0.263149,
+        "mean": 0.260231,
+        "sample_stdev": 0.008042,
+        "min": 0.249975,
+        "max": 0.268096,
+        "q1": 0.253525,
+        "q3": 0.266408,
+        "iqr": 0.012883,
+        "cv_percent": 3.09
+      },
+      "success_throughput_rps": {
+        "n": 5,
+        "values": [
+          4.667,
+          4.417,
+          4.73,
+          4.748,
+          4.788
+        ],
+        "median": 4.73,
+        "mean": 4.67,
+        "sample_stdev": 0.148,
+        "min": 4.417,
+        "max": 4.788,
+        "q1": 4.667,
+        "q3": 4.748,
+        "iqr": 0.081,
+        "cv_percent": 3.169
+      },
+      "correct_throughput_rps": {
+        "n": 5,
+        "values": [
+          4.667,
+          4.417,
+          4.73,
+          4.748,
+          4.788
+        ],
+        "median": 4.73,
+        "mean": 4.67,
+        "sample_stdev": 0.148,
+        "min": 4.417,
+        "max": 4.788,
+        "q1": 4.667,
+        "q3": 4.748,
+        "iqr": 0.081,
+        "cv_percent": 3.169
+      },
+      "requests": {
+        "n": 5,
+        "values": [
+          280.0,
+          265.0,
+          284.0,
+          285.0,
+          288.0
+        ],
+        "median": 284.0,
+        "mean": 280.0,
+        "sample_stdev": 9.0,
+        "min": 265.0,
+        "max": 288.0,
+        "q1": 280.0,
+        "q3": 285.0,
+        "iqr": 5.0,
+        "cv_percent": 3.21
+      },
+      "success": {
+        "n": 5,
+        "values": [
+          280.0,
+          265.0,
+          284.0,
+          285.0,
+          288.0
+        ],
+        "median": 284.0,
+        "mean": 280.0,
+        "sample_stdev": 9.0,
+        "min": 265.0,
+        "max": 288.0,
+        "q1": 280.0,
+        "q3": 285.0,
+        "iqr": 5.0,
+        "cv_percent": 3.21
+      },
+      "correct": {
+        "n": 5,
+        "values": [
+          280.0,
+          265.0,
+          284.0,
+          285.0,
+          288.0
+        ],
+        "median": 284.0,
+        "mean": 280.0,
+        "sample_stdev": 9.0,
+        "min": 265.0,
+        "max": 288.0,
+        "q1": 280.0,
+        "q3": 285.0,
+        "iqr": 5.0,
+        "cv_percent": 3.21
+      },
+      "failed": {
+        "n": 5,
+        "values": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "mean": 0.0,
+        "sample_stdev": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "q1": 0.0,
+        "q3": 0.0,
+        "iqr": 0.0,
+        "cv_percent": null
+      },
+      "actual_elapsed_s": {
+        "n": 5,
+        "values": [
+          60.0,
+          60.0,
+          60.046,
+          60.02,
+          60.146
+        ],
+        "median": 60.02,
+        "mean": 60.042,
+        "sample_stdev": 0.061,
+        "min": 60.0,
+        "max": 60.146,
+        "q1": 60.0,
+        "q3": 60.046,
+        "iqr": 0.046,
+        "cv_percent": 0.102
+      },
+      "correct_rate": 1.0,
+      "success_rate": 1.0
+    },
+    "B1_100000_c10": {
+      "config": "B1",
+      "size": 100000,
+      "concurrency": 10,
+      "runs": 5,
+      "median_latency_s": {
+        "n": 5,
+        "values": [
+          0.225858,
+          0.264617,
+          0.306365,
+          0.361385,
+          0.238216
+        ],
+        "median": 0.264617,
+        "mean": 0.279288,
+        "sample_stdev": 0.055295,
+        "min": 0.225858,
+        "max": 0.361385,
+        "q1": 0.238216,
+        "q3": 0.306365,
+        "iqr": 0.068149,
+        "cv_percent": 19.799
+      },
+      "p95_latency_s": {
+        "n": 5,
+        "values": [
+          0.646829,
+          0.57586,
+          0.604553,
+          0.631599,
+          0.484481
+        ],
+        "median": 0.604553,
+        "mean": 0.588664,
+        "sample_stdev": 0.06422,
+        "min": 0.484481,
+        "max": 0.646829,
+        "q1": 0.57586,
+        "q3": 0.631599,
+        "iqr": 0.055739,
+        "cv_percent": 10.909
+      },
+      "p99_latency_s": {
+        "n": 5,
+        "values": [
+          0.772362,
+          0.668529,
+          1.41267,
+          0.858261,
+          0.588427
+        ],
+        "median": 0.772362,
+        "mean": 0.86005,
+        "sample_stdev": 0.3254,
+        "min": 0.588427,
+        "max": 1.41267,
+        "q1": 0.668529,
+        "q3": 0.858261,
+        "iqr": 0.189732,
+        "cv_percent": 37.835
+      },
+      "success_throughput_rps": {
+        "n": 5,
+        "values": [
+          25.434,
+          27.625,
+          21.841,
+          22.446,
+          28.952
+        ],
+        "median": 25.434,
+        "mean": 25.26,
+        "sample_stdev": 3.117,
+        "min": 21.841,
+        "max": 28.952,
+        "q1": 22.446,
+        "q3": 27.625,
+        "iqr": 5.179,
+        "cv_percent": 12.34
+      },
+      "correct_throughput_rps": {
+        "n": 5,
+        "values": [
+          25.434,
+          27.625,
+          21.841,
+          22.446,
+          28.952
+        ],
+        "median": 25.434,
+        "mean": 25.26,
+        "sample_stdev": 3.117,
+        "min": 21.841,
+        "max": 28.952,
+        "q1": 22.446,
+        "q3": 27.625,
+        "iqr": 5.179,
+        "cv_percent": 12.34
+      },
+      "requests": {
+        "n": 5,
+        "values": [
+          1529.0,
+          1665.0,
+          1441.0,
+          1351.0,
+          1740.0
+        ],
+        "median": 1529.0,
+        "mean": 1545.0,
+        "sample_stdev": 159.0,
+        "min": 1351.0,
+        "max": 1740.0,
+        "q1": 1441.0,
+        "q3": 1665.0,
+        "iqr": 224.0,
+        "cv_percent": 10.29
+      },
+      "success": {
+        "n": 5,
+        "values": [
+          1529.0,
+          1665.0,
+          1441.0,
+          1351.0,
+          1740.0
+        ],
+        "median": 1529.0,
+        "mean": 1545.0,
+        "sample_stdev": 159.0,
+        "min": 1351.0,
+        "max": 1740.0,
+        "q1": 1441.0,
+        "q3": 1665.0,
+        "iqr": 224.0,
+        "cv_percent": 10.29
+      },
+      "correct": {
+        "n": 5,
+        "values": [
+          1529.0,
+          1665.0,
+          1441.0,
+          1351.0,
+          1740.0
+        ],
+        "median": 1529.0,
+        "mean": 1545.0,
+        "sample_stdev": 159.0,
+        "min": 1351.0,
+        "max": 1740.0,
+        "q1": 1441.0,
+        "q3": 1665.0,
+        "iqr": 224.0,
+        "cv_percent": 10.29
+      },
+      "failed": {
+        "n": 5,
+        "values": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "mean": 0.0,
+        "sample_stdev": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "q1": 0.0,
+        "q3": 0.0,
+        "iqr": 0.0,
+        "cv_percent": null
+      },
+      "actual_elapsed_s": {
+        "n": 5,
+        "values": [
+          60.117,
+          60.271,
+          65.978,
+          60.189,
+          60.1
+        ],
+        "median": 60.189,
+        "mean": 61.331,
+        "sample_stdev": 2.599,
+        "min": 60.1,
+        "max": 65.978,
+        "q1": 60.117,
+        "q3": 60.271,
+        "iqr": 0.153,
+        "cv_percent": 4.238
+      },
+      "correct_rate": 1.0,
+      "success_rate": 1.0
+    },
+    "B1_100000_c50": {
+      "config": "B1",
+      "size": 100000,
+      "concurrency": 50,
+      "runs": 5,
+      "median_latency_s": {
+        "n": 5,
+        "values": [
+          2.017603,
+          2.715824,
+          2.302948,
+          1.908403,
+          2.514013
+        ],
+        "median": 2.302948,
+        "mean": 2.291758,
+        "sample_stdev": 0.33596,
+        "min": 1.908403,
+        "max": 2.715824,
+        "q1": 2.017603,
+        "q3": 2.514013,
+        "iqr": 0.49641,
+        "cv_percent": 14.659
+      },
+      "p95_latency_s": {
+        "n": 5,
+        "values": [
+          3.030653,
+          4.212369,
+          3.393774,
+          2.954027,
+          3.648848
+        ],
+        "median": 3.393774,
+        "mean": 3.447934,
+        "sample_stdev": 0.511304,
+        "min": 2.954027,
+        "max": 4.212369,
+        "q1": 3.030653,
+        "q3": 3.648848,
+        "iqr": 0.618195,
+        "cv_percent": 14.829
+      },
+      "p99_latency_s": {
+        "n": 5,
+        "values": [
+          3.630049,
+          4.526762,
+          3.827127,
+          3.184338,
+          3.94704
+        ],
+        "median": 3.827127,
+        "mean": 3.823063,
+        "sample_stdev": 0.488826,
+        "min": 3.184338,
+        "max": 4.526762,
+        "q1": 3.630049,
+        "q3": 3.94704,
+        "iqr": 0.316991,
+        "cv_percent": 12.786
+      },
+      "success_throughput_rps": {
+        "n": 5,
+        "values": [
+          21.622,
+          16.741,
+          20.333,
+          23.417,
+          19.113
+        ],
+        "median": 20.333,
+        "mean": 20.245,
+        "sample_stdev": 2.526,
+        "min": 16.741,
+        "max": 23.417,
+        "q1": 19.113,
+        "q3": 21.622,
+        "iqr": 2.509,
+        "cv_percent": 12.477
+      },
+      "correct_throughput_rps": {
+        "n": 5,
+        "values": [
+          21.622,
+          16.741,
+          20.333,
+          23.417,
+          19.113
+        ],
+        "median": 20.333,
+        "mean": 20.245,
+        "sample_stdev": 2.526,
+        "min": 16.741,
+        "max": 23.417,
+        "q1": 19.113,
+        "q3": 21.622,
+        "iqr": 2.509,
+        "cv_percent": 12.477
+      },
+      "requests": {
+        "n": 5,
+        "values": [
+          1319.0,
+          1015.0,
+          1252.0,
+          1429.0,
+          1162.0
+        ],
+        "median": 1252.0,
+        "mean": 1235.0,
+        "sample_stdev": 157.0,
+        "min": 1015.0,
+        "max": 1429.0,
+        "q1": 1162.0,
+        "q3": 1319.0,
+        "iqr": 157.0,
+        "cv_percent": 12.708
+      },
+      "success": {
+        "n": 5,
+        "values": [
+          1319.0,
+          1015.0,
+          1252.0,
+          1429.0,
+          1162.0
+        ],
+        "median": 1252.0,
+        "mean": 1235.0,
+        "sample_stdev": 157.0,
+        "min": 1015.0,
+        "max": 1429.0,
+        "q1": 1162.0,
+        "q3": 1319.0,
+        "iqr": 157.0,
+        "cv_percent": 12.708
+      },
+      "correct": {
+        "n": 5,
+        "values": [
+          1319.0,
+          1015.0,
+          1252.0,
+          1429.0,
+          1162.0
+        ],
+        "median": 1252.0,
+        "mean": 1235.0,
+        "sample_stdev": 157.0,
+        "min": 1015.0,
+        "max": 1429.0,
+        "q1": 1162.0,
+        "q3": 1319.0,
+        "iqr": 157.0,
+        "cv_percent": 12.708
+      },
+      "failed": {
+        "n": 5,
+        "values": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "mean": 0.0,
+        "sample_stdev": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "q1": 0.0,
+        "q3": 0.0,
+        "iqr": 0.0,
+        "cv_percent": null
+      },
+      "actual_elapsed_s": {
+        "n": 5,
+        "values": [
+          61.004,
+          60.629,
+          61.574,
+          61.025,
+          60.797
+        ],
+        "median": 61.004,
+        "mean": 61.006,
+        "sample_stdev": 0.357,
+        "min": 60.629,
+        "max": 61.574,
+        "q1": 60.797,
+        "q3": 61.025,
+        "iqr": 0.228,
+        "cv_percent": 0.585
+      },
+      "correct_rate": 1.0,
+      "success_rate": 1.0
+    },
+    "B1_2000000_c1": {
+      "config": "B1",
+      "size": 2000000,
+      "concurrency": 1,
+      "runs": 5,
+      "median_latency_s": {
+        "n": 5,
+        "values": [
+          0.222694,
+          0.212515,
+          0.220539,
+          0.241977,
+          0.216127
+        ],
+        "median": 0.220539,
+        "mean": 0.22277,
+        "sample_stdev": 0.011437,
+        "min": 0.212515,
+        "max": 0.241977,
+        "q1": 0.216127,
+        "q3": 0.222694,
+        "iqr": 0.006567,
+        "cv_percent": 5.134
+      },
+      "p95_latency_s": {
+        "n": 5,
+        "values": [
+          0.334469,
+          0.345531,
+          0.350608,
+          0.355782,
+          0.314283
+        ],
+        "median": 0.345531,
+        "mean": 0.340135,
+        "sample_stdev": 0.016463,
+        "min": 0.314283,
+        "max": 0.355782,
+        "q1": 0.334469,
+        "q3": 0.350608,
+        "iqr": 0.016139,
+        "cv_percent": 4.84
+      },
+      "p99_latency_s": {
+        "n": 5,
+        "values": [
+          0.374936,
+          0.362545,
+          0.368066,
+          0.392996,
+          0.345652
+        ],
+        "median": 0.368066,
+        "mean": 0.368839,
+        "sample_stdev": 0.01731,
+        "min": 0.345652,
+        "max": 0.392996,
+        "q1": 0.362545,
+        "q3": 0.374936,
+        "iqr": 0.012391,
+        "cv_percent": 4.693
+      },
+      "success_throughput_rps": {
+        "n": 5,
+        "values": [
+          3.84,
+          3.883,
+          3.867,
+          3.598,
+          3.976
+        ],
+        "median": 3.867,
+        "mean": 3.833,
+        "sample_stdev": 0.141,
+        "min": 3.598,
+        "max": 3.976,
+        "q1": 3.84,
+        "q3": 3.883,
+        "iqr": 0.043,
+        "cv_percent": 3.679
+      },
+      "correct_throughput_rps": {
+        "n": 5,
+        "values": [
+          3.84,
+          3.883,
+          3.867,
+          3.598,
+          3.976
+        ],
+        "median": 3.867,
+        "mean": 3.833,
+        "sample_stdev": 0.141,
+        "min": 3.598,
+        "max": 3.976,
+        "q1": 3.84,
+        "q3": 3.883,
+        "iqr": 0.043,
+        "cv_percent": 3.679
+      },
+      "requests": {
+        "n": 5,
+        "values": [
+          231.0,
+          233.0,
+          232.0,
+          217.0,
+          239.0
+        ],
+        "median": 232.0,
+        "mean": 230.0,
+        "sample_stdev": 8.0,
+        "min": 217.0,
+        "max": 239.0,
+        "q1": 231.0,
+        "q3": 233.0,
+        "iqr": 2.0,
+        "cv_percent": 3.472
+      },
+      "success": {
+        "n": 5,
+        "values": [
+          231.0,
+          233.0,
+          232.0,
+          217.0,
+          239.0
+        ],
+        "median": 232.0,
+        "mean": 230.0,
+        "sample_stdev": 8.0,
+        "min": 217.0,
+        "max": 239.0,
+        "q1": 231.0,
+        "q3": 233.0,
+        "iqr": 2.0,
+        "cv_percent": 3.472
+      },
+      "correct": {
+        "n": 5,
+        "values": [
+          231.0,
+          233.0,
+          232.0,
+          217.0,
+          239.0
+        ],
+        "median": 232.0,
+        "mean": 230.0,
+        "sample_stdev": 8.0,
+        "min": 217.0,
+        "max": 239.0,
+        "q1": 231.0,
+        "q3": 233.0,
+        "iqr": 2.0,
+        "cv_percent": 3.472
+      },
+      "failed": {
+        "n": 5,
+        "values": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "mean": 0.0,
+        "sample_stdev": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "q1": 0.0,
+        "q3": 0.0,
+        "iqr": 0.0,
+        "cv_percent": null
+      },
+      "actual_elapsed_s": {
+        "n": 5,
+        "values": [
+          60.157,
+          60.0,
+          60.0,
+          60.313,
+          60.107
+        ],
+        "median": 60.107,
+        "mean": 60.116,
+        "sample_stdev": 0.13,
+        "min": 60.0,
+        "max": 60.313,
+        "q1": 60.0,
+        "q3": 60.157,
+        "iqr": 0.157,
+        "cv_percent": 0.216
+      },
+      "correct_rate": 1.0,
+      "success_rate": 1.0
+    },
+    "B1_2000000_c10": {
+      "config": "B1",
+      "size": 2000000,
+      "concurrency": 10,
+      "runs": 5,
+      "median_latency_s": {
+        "n": 5,
+        "values": [
+          0.679744,
+          1.390725,
+          2.254377,
+          1.560984,
+          0.684098
+        ],
+        "median": 1.390725,
+        "mean": 1.313986,
+        "sample_stdev": 0.661486,
+        "min": 0.679744,
+        "max": 2.254377,
+        "q1": 0.684098,
+        "q3": 1.560984,
+        "iqr": 0.876886,
+        "cv_percent": 50.342
+      },
+      "p95_latency_s": {
+        "n": 5,
+        "values": [
+          1.049301,
+          2.63155,
+          3.4286,
+          2.626473,
+          1.017918
+        ],
+        "median": 2.626473,
+        "mean": 2.150768,
+        "sample_stdev": 1.07085,
+        "min": 1.017918,
+        "max": 3.4286,
+        "q1": 1.049301,
+        "q3": 2.63155,
+        "iqr": 1.582249,
+        "cv_percent": 49.789
+      },
+      "p99_latency_s": {
+        "n": 5,
+        "values": [
+          1.195799,
+          3.282878,
+          3.768185,
+          3.025098,
+          1.21215
+        ],
+        "median": 3.025098,
+        "mean": 2.496822,
+        "sample_stdev": 1.209997,
+        "min": 1.195799,
+        "max": 3.768185,
+        "q1": 1.21215,
+        "q3": 3.282878,
+        "iqr": 2.070728,
+        "cv_percent": 48.461
+      },
+      "success_throughput_rps": {
+        "n": 5,
+        "values": [
+          13.957,
+          6.603,
+          4.714,
+          5.789,
+          13.778
+        ],
+        "median": 6.603,
+        "mean": 8.968,
+        "sample_stdev": 4.523,
+        "min": 4.714,
+        "max": 13.957,
+        "q1": 5.789,
+        "q3": 13.778,
+        "iqr": 7.989,
+        "cv_percent": 50.434
+      },
+      "correct_throughput_rps": {
+        "n": 5,
+        "values": [
+          13.957,
+          6.603,
+          4.714,
+          5.789,
+          13.778
+        ],
+        "median": 6.603,
+        "mean": 8.968,
+        "sample_stdev": 4.523,
+        "min": 4.714,
+        "max": 13.957,
+        "q1": 5.789,
+        "q3": 13.778,
+        "iqr": 7.989,
+        "cv_percent": 50.434
+      },
+      "requests": {
+        "n": 5,
+        "values": [
+          842.0,
+          400.0,
+          292.0,
+          350.0,
+          833.0
+        ],
+        "median": 400.0,
+        "mean": 543.0,
+        "sample_stdev": 271.0,
+        "min": 292.0,
+        "max": 842.0,
+        "q1": 350.0,
+        "q3": 833.0,
+        "iqr": 483.0,
+        "cv_percent": 49.871
+      },
+      "success": {
+        "n": 5,
+        "values": [
+          842.0,
+          400.0,
+          292.0,
+          350.0,
+          833.0
+        ],
+        "median": 400.0,
+        "mean": 543.0,
+        "sample_stdev": 271.0,
+        "min": 292.0,
+        "max": 842.0,
+        "q1": 350.0,
+        "q3": 833.0,
+        "iqr": 483.0,
+        "cv_percent": 49.871
+      },
+      "correct": {
+        "n": 5,
+        "values": [
+          842.0,
+          400.0,
+          292.0,
+          350.0,
+          833.0
+        ],
+        "median": 400.0,
+        "mean": 543.0,
+        "sample_stdev": 271.0,
+        "min": 292.0,
+        "max": 842.0,
+        "q1": 350.0,
+        "q3": 833.0,
+        "iqr": 483.0,
+        "cv_percent": 49.871
+      },
+      "failed": {
+        "n": 5,
+        "values": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "mean": 0.0,
+        "sample_stdev": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "q1": 0.0,
+        "q3": 0.0,
+        "iqr": 0.0,
+        "cv_percent": null
+      },
+      "actual_elapsed_s": {
+        "n": 5,
+        "values": [
+          60.327,
+          60.581,
+          61.938,
+          60.458,
+          60.459
+        ],
+        "median": 60.459,
+        "mean": 60.752,
+        "sample_stdev": 0.669,
+        "min": 60.327,
+        "max": 61.938,
+        "q1": 60.458,
+        "q3": 60.581,
+        "iqr": 0.123,
+        "cv_percent": 1.101
+      },
+      "correct_rate": 1.0,
+      "success_rate": 1.0
+    },
+    "B1_2000000_c50": {
+      "config": "B1",
+      "size": 2000000,
+      "concurrency": 50,
+      "runs": 5,
+      "median_latency_s": {
+        "n": 5,
+        "values": [
+          4.501569,
+          5.312841,
+          9.014938,
+          4.810789,
+          14.066947
+        ],
+        "median": 5.312841,
+        "mean": 7.541417,
+        "sample_stdev": 4.074842,
+        "min": 4.501569,
+        "max": 14.066947,
+        "q1": 4.810789,
+        "q3": 9.014938,
+        "iqr": 4.204149,
+        "cv_percent": 54.033
+      },
+      "p95_latency_s": {
+        "n": 5,
+        "values": [
+          7.074801,
+          8.948219,
+          14.577179,
+          7.551595,
+          21.857343
+        ],
+        "median": 8.948219,
+        "mean": 12.001827,
+        "sample_stdev": 6.268339,
+        "min": 7.074801,
+        "max": 21.857343,
+        "q1": 7.551595,
+        "q3": 14.577179,
+        "iqr": 7.025584,
+        "cv_percent": 52.228
+      },
+      "p99_latency_s": {
+        "n": 5,
+        "values": [
+          7.680181,
+          9.838375,
+          16.955258,
+          8.245019,
+          23.406414
+        ],
+        "median": 9.838375,
+        "mean": 13.225049,
+        "sample_stdev": 6.793204,
+        "min": 7.680181,
+        "max": 23.406414,
+        "q1": 8.245019,
+        "q3": 16.955258,
+        "iqr": 8.710239,
+        "cv_percent": 51.366
+      },
+      "success_throughput_rps": {
+        "n": 5,
+        "values": [
+          10.097,
+          7.974,
+          4.399,
+          9.253,
+          2.977
+        ],
+        "median": 7.974,
+        "mean": 6.94,
+        "sample_stdev": 3.104,
+        "min": 2.977,
+        "max": 10.097,
+        "q1": 4.399,
+        "q3": 9.253,
+        "iqr": 4.854,
+        "cv_percent": 44.726
+      },
+      "correct_throughput_rps": {
+        "n": 5,
+        "values": [
+          10.097,
+          7.974,
+          4.399,
+          9.253,
+          2.977
+        ],
+        "median": 7.974,
+        "mean": 6.94,
+        "sample_stdev": 3.104,
+        "min": 2.977,
+        "max": 10.097,
+        "q1": 4.399,
+        "q3": 9.253,
+        "iqr": 4.854,
+        "cv_percent": 44.726
+      },
+      "requests": {
+        "n": 5,
+        "values": [
+          623.0,
+          498.0,
+          279.0,
+          579.0,
+          188.0
+        ],
+        "median": 498.0,
+        "mean": 433.0,
+        "sample_stdev": 191.0,
+        "min": 188.0,
+        "max": 623.0,
+        "q1": 279.0,
+        "q3": 579.0,
+        "iqr": 300.0,
+        "cv_percent": 44.07
+      },
+      "success": {
+        "n": 5,
+        "values": [
+          623.0,
+          498.0,
+          279.0,
+          579.0,
+          188.0
+        ],
+        "median": 498.0,
+        "mean": 433.0,
+        "sample_stdev": 191.0,
+        "min": 188.0,
+        "max": 623.0,
+        "q1": 279.0,
+        "q3": 579.0,
+        "iqr": 300.0,
+        "cv_percent": 44.07
+      },
+      "correct": {
+        "n": 5,
+        "values": [
+          623.0,
+          498.0,
+          279.0,
+          579.0,
+          188.0
+        ],
+        "median": 498.0,
+        "mean": 433.0,
+        "sample_stdev": 191.0,
+        "min": 188.0,
+        "max": 623.0,
+        "q1": 279.0,
+        "q3": 579.0,
+        "iqr": 300.0,
+        "cv_percent": 44.07
+      },
+      "failed": {
+        "n": 5,
+        "values": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "mean": 0.0,
+        "sample_stdev": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "q1": 0.0,
+        "q3": 0.0,
+        "iqr": 0.0,
+        "cv_percent": null
+      },
+      "actual_elapsed_s": {
+        "n": 5,
+        "values": [
+          61.699,
+          62.454,
+          63.424,
+          62.574,
+          63.15
+        ],
+        "median": 62.574,
+        "mean": 62.66,
+        "sample_stdev": 0.67,
+        "min": 61.699,
+        "max": 63.424,
+        "q1": 62.454,
+        "q3": 63.15,
+        "iqr": 0.696,
+        "cv_percent": 1.069
+      },
+      "correct_rate": 1.0,
+      "success_rate": 1.0
+    },
+    "B2_100000_c1": {
+      "config": "B2",
+      "size": 100000,
+      "concurrency": 1,
+      "runs": 5,
+      "median_latency_s": {
+        "n": 5,
+        "values": [
+          0.030289,
+          0.030525,
+          0.02972,
+          0.028403,
+          0.029582
+        ],
+        "median": 0.02972,
+        "mean": 0.029704,
+        "sample_stdev": 0.000825,
+        "min": 0.028403,
+        "max": 0.030525,
+        "q1": 0.029582,
+        "q3": 0.030289,
+        "iqr": 0.000707,
+        "cv_percent": 2.777
+      },
+      "p95_latency_s": {
+        "n": 5,
+        "values": [
+          0.04591,
+          0.046364,
+          0.043272,
+          0.044435,
+          0.044576
+        ],
+        "median": 0.044576,
+        "mean": 0.044911,
+        "sample_stdev": 0.001238,
+        "min": 0.043272,
+        "max": 0.046364,
+        "q1": 0.044435,
+        "q3": 0.04591,
+        "iqr": 0.001475,
+        "cv_percent": 2.757
+      },
+      "p99_latency_s": {
+        "n": 5,
+        "values": [
+          0.051321,
+          0.054289,
+          0.048919,
+          0.050162,
+          0.049067
+        ],
+        "median": 0.050162,
+        "mean": 0.050752,
+        "sample_stdev": 0.002201,
+        "min": 0.048919,
+        "max": 0.054289,
+        "q1": 0.049067,
+        "q3": 0.051321,
+        "iqr": 0.002254,
+        "cv_percent": 4.337
+      },
+      "success_throughput_rps": {
+        "n": 5,
+        "values": [
+          12.2,
+          12.133,
+          12.3,
+          12.517,
+          12.293
+        ],
+        "median": 12.293,
+        "mean": 12.289,
+        "sample_stdev": 0.145,
+        "min": 12.133,
+        "max": 12.517,
+        "q1": 12.2,
+        "q3": 12.3,
+        "iqr": 0.1,
+        "cv_percent": 1.18
+      },
+      "correct_throughput_rps": {
+        "n": 5,
+        "values": [
+          12.2,
+          12.133,
+          12.3,
+          12.517,
+          12.293
+        ],
+        "median": 12.293,
+        "mean": 12.289,
+        "sample_stdev": 0.145,
+        "min": 12.133,
+        "max": 12.517,
+        "q1": 12.2,
+        "q3": 12.3,
+        "iqr": 0.1,
+        "cv_percent": 1.18
+      },
+      "requests": {
+        "n": 5,
+        "values": [
+          732.0,
+          728.0,
+          738.0,
+          751.0,
+          738.0
+        ],
+        "median": 738.0,
+        "mean": 737.0,
+        "sample_stdev": 9.0,
+        "min": 728.0,
+        "max": 751.0,
+        "q1": 732.0,
+        "q3": 738.0,
+        "iqr": 6.0,
+        "cv_percent": 1.221
+      },
+      "success": {
+        "n": 5,
+        "values": [
+          732.0,
+          728.0,
+          738.0,
+          751.0,
+          738.0
+        ],
+        "median": 738.0,
+        "mean": 737.0,
+        "sample_stdev": 9.0,
+        "min": 728.0,
+        "max": 751.0,
+        "q1": 732.0,
+        "q3": 738.0,
+        "iqr": 6.0,
+        "cv_percent": 1.221
+      },
+      "correct": {
+        "n": 5,
+        "values": [
+          732.0,
+          728.0,
+          738.0,
+          751.0,
+          738.0
+        ],
+        "median": 738.0,
+        "mean": 737.0,
+        "sample_stdev": 9.0,
+        "min": 728.0,
+        "max": 751.0,
+        "q1": 732.0,
+        "q3": 738.0,
+        "iqr": 6.0,
+        "cv_percent": 1.221
+      },
+      "failed": {
+        "n": 5,
+        "values": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "mean": 0.0,
+        "sample_stdev": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "q1": 0.0,
+        "q3": 0.0,
+        "iqr": 0.0,
+        "cv_percent": null
+      },
+      "actual_elapsed_s": {
+        "n": 5,
+        "values": [
+          60.0,
+          60.0,
+          60.0,
+          60.0,
+          60.037
+        ],
+        "median": 60.0,
+        "mean": 60.007,
+        "sample_stdev": 0.016,
+        "min": 60.0,
+        "max": 60.037,
+        "q1": 60.0,
+        "q3": 60.0,
+        "iqr": 0.0,
+        "cv_percent": 0.027
+      },
+      "correct_rate": 1.0,
+      "success_rate": 1.0
+    },
+    "B2_100000_c10": {
+      "config": "B2",
+      "size": 100000,
+      "concurrency": 10,
+      "runs": 5,
+      "median_latency_s": {
+        "n": 5,
+        "values": [
+          0.026311,
+          0.026324,
+          0.02373,
+          0.025774,
+          0.026328
+        ],
+        "median": 0.026311,
+        "mean": 0.025693,
+        "sample_stdev": 0.001123,
+        "min": 0.02373,
+        "max": 0.026328,
+        "q1": 0.025774,
+        "q3": 0.026324,
+        "iqr": 0.00055,
+        "cv_percent": 4.371
+      },
+      "p95_latency_s": {
+        "n": 5,
+        "values": [
+          0.039889,
+          0.041689,
+          0.037785,
+          0.039865,
+          0.039333
+        ],
+        "median": 0.039865,
+        "mean": 0.039712,
+        "sample_stdev": 0.001398,
+        "min": 0.037785,
+        "max": 0.041689,
+        "q1": 0.039333,
+        "q3": 0.039889,
+        "iqr": 0.000556,
+        "cv_percent": 3.52
+      },
+      "p99_latency_s": {
+        "n": 5,
+        "values": [
+          0.04622,
+          0.054856,
+          0.045442,
+          0.046599,
+          0.045188
+        ],
+        "median": 0.04622,
+        "mean": 0.047661,
+        "sample_stdev": 0.004062,
+        "min": 0.045188,
+        "max": 0.054856,
+        "q1": 0.045442,
+        "q3": 0.046599,
+        "iqr": 0.001157,
+        "cv_percent": 8.523
+      },
+      "success_throughput_rps": {
+        "n": 5,
+        "values": [
+          126.867,
+          126.082,
+          131.199,
+          127.823,
+          126.561
+        ],
+        "median": 126.867,
+        "mean": 127.706,
+        "sample_stdev": 2.053,
+        "min": 126.082,
+        "max": 131.199,
+        "q1": 126.561,
+        "q3": 127.823,
+        "iqr": 1.262,
+        "cv_percent": 1.608
+      },
+      "correct_throughput_rps": {
+        "n": 5,
+        "values": [
+          126.867,
+          126.082,
+          131.199,
+          127.823,
+          126.561
+        ],
+        "median": 126.867,
+        "mean": 127.706,
+        "sample_stdev": 2.053,
+        "min": 126.082,
+        "max": 131.199,
+        "q1": 126.561,
+        "q3": 127.823,
+        "iqr": 1.262,
+        "cv_percent": 1.608
+      },
+      "requests": {
+        "n": 5,
+        "values": [
+          7612.0,
+          7569.0,
+          7875.0,
+          7671.0,
+          7598.0
+        ],
+        "median": 7612.0,
+        "mean": 7665.0,
+        "sample_stdev": 123.0,
+        "min": 7569.0,
+        "max": 7875.0,
+        "q1": 7598.0,
+        "q3": 7671.0,
+        "iqr": 73.0,
+        "cv_percent": 1.605
+      },
+      "success": {
+        "n": 5,
+        "values": [
+          7612.0,
+          7569.0,
+          7875.0,
+          7671.0,
+          7598.0
+        ],
+        "median": 7612.0,
+        "mean": 7665.0,
+        "sample_stdev": 123.0,
+        "min": 7569.0,
+        "max": 7875.0,
+        "q1": 7598.0,
+        "q3": 7671.0,
+        "iqr": 73.0,
+        "cv_percent": 1.605
+      },
+      "correct": {
+        "n": 5,
+        "values": [
+          7612.0,
+          7569.0,
+          7875.0,
+          7671.0,
+          7598.0
+        ],
+        "median": 7612.0,
+        "mean": 7665.0,
+        "sample_stdev": 123.0,
+        "min": 7569.0,
+        "max": 7875.0,
+        "q1": 7598.0,
+        "q3": 7671.0,
+        "iqr": 73.0,
+        "cv_percent": 1.605
+      },
+      "failed": {
+        "n": 5,
+        "values": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "mean": 0.0,
+        "sample_stdev": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "q1": 0.0,
+        "q3": 0.0,
+        "iqr": 0.0,
+        "cv_percent": null
+      },
+      "actual_elapsed_s": {
+        "n": 5,
+        "values": [
+          60.0,
+          60.032,
+          60.023,
+          60.012,
+          60.034
+        ],
+        "median": 60.023,
+        "mean": 60.02,
+        "sample_stdev": 0.014,
+        "min": 60.0,
+        "max": 60.034,
+        "q1": 60.012,
+        "q3": 60.032,
+        "iqr": 0.02,
+        "cv_percent": 0.023
+      },
+      "correct_rate": 1.0,
+      "success_rate": 1.0
+    },
+    "B2_100000_c50": {
+      "config": "B2",
+      "size": 100000,
+      "concurrency": 50,
+      "runs": 5,
+      "median_latency_s": {
+        "n": 5,
+        "values": [
+          0.038679,
+          0.038083,
+          0.039991,
+          0.037324,
+          0.04375
+        ],
+        "median": 0.038679,
+        "mean": 0.039565,
+        "sample_stdev": 0.002535,
+        "min": 0.037324,
+        "max": 0.04375,
+        "q1": 0.038083,
+        "q3": 0.039991,
+        "iqr": 0.001908,
+        "cv_percent": 6.407
+      },
+      "p95_latency_s": {
+        "n": 5,
+        "values": [
+          0.165626,
+          0.156671,
+          0.17839,
+          0.119455,
+          0.182321
+        ],
+        "median": 0.165626,
+        "mean": 0.160493,
+        "sample_stdev": 0.025109,
+        "min": 0.119455,
+        "max": 0.182321,
+        "q1": 0.156671,
+        "q3": 0.17839,
+        "iqr": 0.021719,
+        "cv_percent": 15.645
+      },
+      "p99_latency_s": {
+        "n": 5,
+        "values": [
+          0.246426,
+          0.257342,
+          0.242718,
+          0.232417,
+          0.246972
+        ],
+        "median": 0.246426,
+        "mean": 0.245175,
+        "sample_stdev": 0.008967,
+        "min": 0.232417,
+        "max": 0.257342,
+        "q1": 0.242718,
+        "q3": 0.246972,
+        "iqr": 0.004254,
+        "cv_percent": 3.657
+      },
+      "success_throughput_rps": {
+        "n": 5,
+        "values": [
+          416.005,
+          429.412,
+          405.81,
+          450.312,
+          390.545
+        ],
+        "median": 416.005,
+        "mean": 418.417,
+        "sample_stdev": 22.802,
+        "min": 390.545,
+        "max": 450.312,
+        "q1": 405.81,
+        "q3": 429.412,
+        "iqr": 23.602,
+        "cv_percent": 5.45
+      },
+      "correct_throughput_rps": {
+        "n": 5,
+        "values": [
+          416.005,
+          429.412,
+          405.81,
+          450.312,
+          390.545
+        ],
+        "median": 416.005,
+        "mean": 418.417,
+        "sample_stdev": 22.802,
+        "min": 390.545,
+        "max": 450.312,
+        "q1": 405.81,
+        "q3": 429.412,
+        "iqr": 23.602,
+        "cv_percent": 5.45
+      },
+      "requests": {
+        "n": 5,
+        "values": [
+          24979.0,
+          25839.0,
+          24363.0,
+          27029.0,
+          23455.0
+        ],
+        "median": 24979.0,
+        "mean": 25133.0,
+        "sample_stdev": 1372.0,
+        "min": 23455.0,
+        "max": 27029.0,
+        "q1": 24363.0,
+        "q3": 25839.0,
+        "iqr": 1476.0,
+        "cv_percent": 5.459
+      },
+      "success": {
+        "n": 5,
+        "values": [
+          24979.0,
+          25839.0,
+          24363.0,
+          27029.0,
+          23455.0
+        ],
+        "median": 24979.0,
+        "mean": 25133.0,
+        "sample_stdev": 1372.0,
+        "min": 23455.0,
+        "max": 27029.0,
+        "q1": 24363.0,
+        "q3": 25839.0,
+        "iqr": 1476.0,
+        "cv_percent": 5.459
+      },
+      "correct": {
+        "n": 5,
+        "values": [
+          24979.0,
+          25839.0,
+          24363.0,
+          27029.0,
+          23455.0
+        ],
+        "median": 24979.0,
+        "mean": 25133.0,
+        "sample_stdev": 1372.0,
+        "min": 23455.0,
+        "max": 27029.0,
+        "q1": 24363.0,
+        "q3": 25839.0,
+        "iqr": 1476.0,
+        "cv_percent": 5.459
+      },
+      "failed": {
+        "n": 5,
+        "values": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "mean": 0.0,
+        "sample_stdev": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "q1": 0.0,
+        "q3": 0.0,
+        "iqr": 0.0,
+        "cv_percent": null
+      },
+      "actual_elapsed_s": {
+        "n": 5,
+        "values": [
+          60.045,
+          60.173,
+          60.036,
+          60.023,
+          60.057
+        ],
+        "median": 60.045,
+        "mean": 60.067,
+        "sample_stdev": 0.061,
+        "min": 60.023,
+        "max": 60.173,
+        "q1": 60.036,
+        "q3": 60.057,
+        "iqr": 0.021,
+        "cv_percent": 0.102
+      },
+      "correct_rate": 1.0,
+      "success_rate": 1.0
+    },
+    "B2_2000000_c1": {
+      "config": "B2",
+      "size": 2000000,
+      "concurrency": 1,
+      "runs": 5,
+      "median_latency_s": {
+        "n": 5,
+        "values": [
+          0.035949,
+          0.038307,
+          0.035326,
+          0.035343,
+          0.03518
+        ],
+        "median": 0.035343,
+        "mean": 0.036021,
+        "sample_stdev": 0.001312,
+        "min": 0.03518,
+        "max": 0.038307,
+        "q1": 0.035326,
+        "q3": 0.035949,
+        "iqr": 0.000623,
+        "cv_percent": 3.642
+      },
+      "p95_latency_s": {
+        "n": 5,
+        "values": [
+          0.055906,
+          0.0608,
+          0.056545,
+          0.055385,
+          0.057191
+        ],
+        "median": 0.056545,
+        "mean": 0.057165,
+        "sample_stdev": 0.002142,
+        "min": 0.055385,
+        "max": 0.0608,
+        "q1": 0.055906,
+        "q3": 0.057191,
+        "iqr": 0.001285,
+        "cv_percent": 3.747
+      },
+      "p99_latency_s": {
+        "n": 5,
+        "values": [
+          0.061393,
+          0.068148,
+          0.062398,
+          0.061123,
+          0.065359
+        ],
+        "median": 0.062398,
+        "mean": 0.063684,
+        "sample_stdev": 0.003008,
+        "min": 0.061123,
+        "max": 0.068148,
+        "q1": 0.061393,
+        "q3": 0.065359,
+        "iqr": 0.003966,
+        "cv_percent": 4.723
+      },
+      "success_throughput_rps": {
+        "n": 5,
+        "values": [
+          11.283,
+          10.883,
+          11.3,
+          11.366,
+          11.347
+        ],
+        "median": 11.3,
+        "mean": 11.236,
+        "sample_stdev": 0.2,
+        "min": 10.883,
+        "max": 11.366,
+        "q1": 11.283,
+        "q3": 11.347,
+        "iqr": 0.064,
+        "cv_percent": 1.78
+      },
+      "correct_throughput_rps": {
+        "n": 5,
+        "values": [
+          11.283,
+          10.883,
+          11.3,
+          11.366,
+          11.347
+        ],
+        "median": 11.3,
+        "mean": 11.236,
+        "sample_stdev": 0.2,
+        "min": 10.883,
+        "max": 11.366,
+        "q1": 11.283,
+        "q3": 11.347,
+        "iqr": 0.064,
+        "cv_percent": 1.78
+      },
+      "requests": {
+        "n": 5,
+        "values": [
+          677.0,
+          653.0,
+          678.0,
+          682.0,
+          681.0
+        ],
+        "median": 678.0,
+        "mean": 674.0,
+        "sample_stdev": 12.0,
+        "min": 653.0,
+        "max": 682.0,
+        "q1": 677.0,
+        "q3": 681.0,
+        "iqr": 4.0,
+        "cv_percent": 1.78
+      },
+      "success": {
+        "n": 5,
+        "values": [
+          677.0,
+          653.0,
+          678.0,
+          682.0,
+          681.0
+        ],
+        "median": 678.0,
+        "mean": 674.0,
+        "sample_stdev": 12.0,
+        "min": 653.0,
+        "max": 682.0,
+        "q1": 677.0,
+        "q3": 681.0,
+        "iqr": 4.0,
+        "cv_percent": 1.78
+      },
+      "correct": {
+        "n": 5,
+        "values": [
+          677.0,
+          653.0,
+          678.0,
+          682.0,
+          681.0
+        ],
+        "median": 678.0,
+        "mean": 674.0,
+        "sample_stdev": 12.0,
+        "min": 653.0,
+        "max": 682.0,
+        "q1": 677.0,
+        "q3": 681.0,
+        "iqr": 4.0,
+        "cv_percent": 1.78
+      },
+      "failed": {
+        "n": 5,
+        "values": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "mean": 0.0,
+        "sample_stdev": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "q1": 0.0,
+        "q3": 0.0,
+        "iqr": 0.0,
+        "cv_percent": null
+      },
+      "actual_elapsed_s": {
+        "n": 5,
+        "values": [
+          60.0,
+          60.0,
+          60.0,
+          60.002,
+          60.014
+        ],
+        "median": 60.0,
+        "mean": 60.003,
+        "sample_stdev": 0.006,
+        "min": 60.0,
+        "max": 60.014,
+        "q1": 60.0,
+        "q3": 60.002,
+        "iqr": 0.002,
+        "cv_percent": 0.01
+      },
+      "correct_rate": 1.0,
+      "success_rate": 1.0
+    },
+    "B2_2000000_c10": {
+      "config": "B2",
+      "size": 2000000,
+      "concurrency": 10,
+      "runs": 5,
+      "median_latency_s": {
+        "n": 5,
+        "values": [
+          0.092845,
+          0.073062,
+          0.068995,
+          0.068811,
+          0.077002
+        ],
+        "median": 0.073062,
+        "mean": 0.076143,
+        "sample_stdev": 0.009925,
+        "min": 0.068811,
+        "max": 0.092845,
+        "q1": 0.068995,
+        "q3": 0.077002,
+        "iqr": 0.008007,
+        "cv_percent": 13.035
+      },
+      "p95_latency_s": {
+        "n": 5,
+        "values": [
+          0.299524,
+          0.288393,
+          0.426292,
+          0.409083,
+          0.275316
+        ],
+        "median": 0.299524,
+        "mean": 0.339722,
+        "sample_stdev": 0.071944,
+        "min": 0.275316,
+        "max": 0.426292,
+        "q1": 0.288393,
+        "q3": 0.409083,
+        "iqr": 0.12069,
+        "cv_percent": 21.177
+      },
+      "p99_latency_s": {
+        "n": 5,
+        "values": [
+          0.369446,
+          0.395066,
+          0.505659,
+          0.495607,
+          0.412914
+        ],
+        "median": 0.412914,
+        "mean": 0.435738,
+        "sample_stdev": 0.061325,
+        "min": 0.369446,
+        "max": 0.505659,
+        "q1": 0.395066,
+        "q3": 0.495607,
+        "iqr": 0.100541,
+        "cv_percent": 14.074
+      },
+      "success_throughput_rps": {
+        "n": 5,
+        "values": [
+          49.837,
+          55.888,
+          50.992,
+          50.824,
+          55.05
+        ],
+        "median": 50.992,
+        "mean": 52.518,
+        "sample_stdev": 2.746,
+        "min": 49.837,
+        "max": 55.888,
+        "q1": 50.824,
+        "q3": 55.05,
+        "iqr": 4.226,
+        "cv_percent": 5.229
+      },
+      "correct_throughput_rps": {
+        "n": 5,
+        "values": [
+          49.837,
+          55.888,
+          50.992,
+          50.824,
+          55.05
+        ],
+        "median": 50.992,
+        "mean": 52.518,
+        "sample_stdev": 2.746,
+        "min": 49.837,
+        "max": 55.888,
+        "q1": 50.824,
+        "q3": 55.05,
+        "iqr": 4.226,
+        "cv_percent": 5.229
+      },
+      "requests": {
+        "n": 5,
+        "values": [
+          2995.0,
+          3358.0,
+          3062.0,
+          3065.0,
+          3306.0
+        ],
+        "median": 3065.0,
+        "mean": 3157.0,
+        "sample_stdev": 163.0,
+        "min": 2995.0,
+        "max": 3358.0,
+        "q1": 3062.0,
+        "q3": 3306.0,
+        "iqr": 244.0,
+        "cv_percent": 5.163
+      },
+      "success": {
+        "n": 5,
+        "values": [
+          2995.0,
+          3358.0,
+          3062.0,
+          3065.0,
+          3306.0
+        ],
+        "median": 3065.0,
+        "mean": 3157.0,
+        "sample_stdev": 163.0,
+        "min": 2995.0,
+        "max": 3358.0,
+        "q1": 3062.0,
+        "q3": 3306.0,
+        "iqr": 244.0,
+        "cv_percent": 5.163
+      },
+      "correct": {
+        "n": 5,
+        "values": [
+          2995.0,
+          3358.0,
+          3062.0,
+          3065.0,
+          3306.0
+        ],
+        "median": 3065.0,
+        "mean": 3157.0,
+        "sample_stdev": 163.0,
+        "min": 2995.0,
+        "max": 3358.0,
+        "q1": 3062.0,
+        "q3": 3306.0,
+        "iqr": 244.0,
+        "cv_percent": 5.163
+      },
+      "failed": {
+        "n": 5,
+        "values": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "mean": 0.0,
+        "sample_stdev": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "q1": 0.0,
+        "q3": 0.0,
+        "iqr": 0.0,
+        "cv_percent": null
+      },
+      "actual_elapsed_s": {
+        "n": 5,
+        "values": [
+          60.096,
+          60.084,
+          60.049,
+          60.306,
+          60.054
+        ],
+        "median": 60.084,
+        "mean": 60.118,
+        "sample_stdev": 0.107,
+        "min": 60.049,
+        "max": 60.306,
+        "q1": 60.054,
+        "q3": 60.096,
+        "iqr": 0.041,
+        "cv_percent": 0.178
+      },
+      "correct_rate": 1.0,
+      "success_rate": 1.0
+    },
+    "B2_2000000_c50": {
+      "config": "B2",
+      "size": 2000000,
+      "concurrency": 50,
+      "runs": 5,
+      "median_latency_s": {
+        "n": 5,
+        "values": [
+          0.833009,
+          0.747156,
+          0.740787,
+          0.778408,
+          0.751687
+        ],
+        "median": 0.751687,
+        "mean": 0.770209,
+        "sample_stdev": 0.037918,
+        "min": 0.740787,
+        "max": 0.833009,
+        "q1": 0.747156,
+        "q3": 0.778408,
+        "iqr": 0.031252,
+        "cv_percent": 4.923
+      },
+      "p95_latency_s": {
+        "n": 5,
+        "values": [
+          2.043031,
+          1.663014,
+          1.523631,
+          1.701452,
+          1.565985
+        ],
+        "median": 1.663014,
+        "mean": 1.699423,
+        "sample_stdev": 0.205003,
+        "min": 1.523631,
+        "max": 2.043031,
+        "q1": 1.565985,
+        "q3": 1.701452,
+        "iqr": 0.135467,
+        "cv_percent": 12.063
+      },
+      "p99_latency_s": {
+        "n": 5,
+        "values": [
+          2.717417,
+          2.213976,
+          1.90744,
+          2.274096,
+          2.046157
+        ],
+        "median": 2.213976,
+        "mean": 2.231817,
+        "sample_stdev": 0.307247,
+        "min": 1.90744,
+        "max": 2.717417,
+        "q1": 2.046157,
+        "q3": 2.274096,
+        "iqr": 0.227939,
+        "cv_percent": 13.767
+      },
+      "success_throughput_rps": {
+        "n": 5,
+        "values": [
+          47.813,
+          53.87,
+          54.725,
+          51.755,
+          53.774
+        ],
+        "median": 53.774,
+        "mean": 52.387,
+        "sample_stdev": 2.78,
+        "min": 47.813,
+        "max": 54.725,
+        "q1": 51.755,
+        "q3": 53.87,
+        "iqr": 2.115,
+        "cv_percent": 5.307
+      },
+      "correct_throughput_rps": {
+        "n": 5,
+        "values": [
+          47.813,
+          53.87,
+          54.725,
+          51.755,
+          53.774
+        ],
+        "median": 53.774,
+        "mean": 52.387,
+        "sample_stdev": 2.78,
+        "min": 47.813,
+        "max": 54.725,
+        "q1": 51.755,
+        "q3": 53.87,
+        "iqr": 2.115,
+        "cv_percent": 5.307
+      },
+      "requests": {
+        "n": 5,
+        "values": [
+          2913.0,
+          3251.0,
+          3326.0,
+          3137.0,
+          3261.0
+        ],
+        "median": 3251.0,
+        "mean": 3178.0,
+        "sample_stdev": 163.0,
+        "min": 2913.0,
+        "max": 3326.0,
+        "q1": 3137.0,
+        "q3": 3261.0,
+        "iqr": 124.0,
+        "cv_percent": 5.13
+      },
+      "success": {
+        "n": 5,
+        "values": [
+          2913.0,
+          3251.0,
+          3326.0,
+          3137.0,
+          3261.0
+        ],
+        "median": 3251.0,
+        "mean": 3178.0,
+        "sample_stdev": 163.0,
+        "min": 2913.0,
+        "max": 3326.0,
+        "q1": 3137.0,
+        "q3": 3261.0,
+        "iqr": 124.0,
+        "cv_percent": 5.13
+      },
+      "correct": {
+        "n": 5,
+        "values": [
+          2913.0,
+          3251.0,
+          3326.0,
+          3137.0,
+          3261.0
+        ],
+        "median": 3251.0,
+        "mean": 3178.0,
+        "sample_stdev": 163.0,
+        "min": 2913.0,
+        "max": 3326.0,
+        "q1": 3137.0,
+        "q3": 3261.0,
+        "iqr": 124.0,
+        "cv_percent": 5.13
+      },
+      "failed": {
+        "n": 5,
+        "values": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "mean": 0.0,
+        "sample_stdev": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "q1": 0.0,
+        "q3": 0.0,
+        "iqr": 0.0,
+        "cv_percent": null
+      },
+      "actual_elapsed_s": {
+        "n": 5,
+        "values": [
+          60.925,
+          60.349,
+          60.777,
+          60.613,
+          60.643
+        ],
+        "median": 60.643,
+        "mean": 60.661,
+        "sample_stdev": 0.214,
+        "min": 60.349,
+        "max": 60.925,
+        "q1": 60.613,
+        "q3": 60.777,
+        "iqr": 0.164,
+        "cv_percent": 0.353
+      },
+      "correct_rate": 1.0,
+      "success_rate": 1.0
+    },
+    "B3_100000_c1": {
+      "config": "B3",
+      "size": 100000,
+      "concurrency": 1,
+      "runs": 5,
+      "median_latency_s": {
+        "n": 5,
+        "values": [
+          0.085818,
+          0.096861,
+          0.030398,
+          0.031412,
+          0.031881
+        ],
+        "median": 0.031881,
+        "mean": 0.055274,
+        "sample_stdev": 0.033158,
+        "min": 0.030398,
+        "max": 0.096861,
+        "q1": 0.031412,
+        "q3": 0.085818,
+        "iqr": 0.054406,
+        "cv_percent": 59.988
+      },
+      "p95_latency_s": {
+        "n": 5,
+        "values": [
+          0.246663,
+          0.23203,
+          0.226698,
+          0.229685,
+          0.232352
+        ],
+        "median": 0.23203,
+        "mean": 0.233486,
+        "sample_stdev": 0.007707,
+        "min": 0.226698,
+        "max": 0.246663,
+        "q1": 0.229685,
+        "q3": 0.232352,
+        "iqr": 0.002667,
+        "cv_percent": 3.301
+      },
+      "p99_latency_s": {
+        "n": 5,
+        "values": [
+          0.262772,
+          0.258028,
+          0.24503,
+          0.246624,
+          0.254265
+        ],
+        "median": 0.254265,
+        "mean": 0.253344,
+        "sample_stdev": 0.007516,
+        "min": 0.24503,
+        "max": 0.262772,
+        "q1": 0.246624,
+        "q3": 0.258028,
+        "iqr": 0.011404,
+        "cv_percent": 2.967
+      },
+      "success_throughput_rps": {
+        "n": 5,
+        "values": [
+          6.309,
+          6.112,
+          6.787,
+          6.661,
+          6.515
+        ],
+        "median": 6.515,
+        "mean": 6.477,
+        "sample_stdev": 0.271,
+        "min": 6.112,
+        "max": 6.787,
+        "q1": 6.309,
+        "q3": 6.661,
+        "iqr": 0.352,
+        "cv_percent": 4.184
+      },
+      "correct_throughput_rps": {
+        "n": 5,
+        "values": [
+          6.309,
+          6.112,
+          6.787,
+          6.661,
+          6.515
+        ],
+        "median": 6.515,
+        "mean": 6.477,
+        "sample_stdev": 0.271,
+        "min": 6.112,
+        "max": 6.787,
+        "q1": 6.309,
+        "q3": 6.661,
+        "iqr": 0.352,
+        "cv_percent": 4.184
+      },
+      "requests": {
+        "n": 5,
+        "values": [
+          379.0,
+          367.0,
+          408.0,
+          401.0,
+          391.0
+        ],
+        "median": 391.0,
+        "mean": 389.0,
+        "sample_stdev": 17.0,
+        "min": 367.0,
+        "max": 408.0,
+        "q1": 379.0,
+        "q3": 401.0,
+        "iqr": 22.0,
+        "cv_percent": 4.368
+      },
+      "success": {
+        "n": 5,
+        "values": [
+          379.0,
+          367.0,
+          408.0,
+          401.0,
+          391.0
+        ],
+        "median": 391.0,
+        "mean": 389.0,
+        "sample_stdev": 17.0,
+        "min": 367.0,
+        "max": 408.0,
+        "q1": 379.0,
+        "q3": 401.0,
+        "iqr": 22.0,
+        "cv_percent": 4.368
+      },
+      "correct": {
+        "n": 5,
+        "values": [
+          379.0,
+          367.0,
+          408.0,
+          401.0,
+          391.0
+        ],
+        "median": 391.0,
+        "mean": 389.0,
+        "sample_stdev": 17.0,
+        "min": 367.0,
+        "max": 408.0,
+        "q1": 379.0,
+        "q3": 401.0,
+        "iqr": 22.0,
+        "cv_percent": 4.368
+      },
+      "failed": {
+        "n": 5,
+        "values": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "mean": 0.0,
+        "sample_stdev": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "q1": 0.0,
+        "q3": 0.0,
+        "iqr": 0.0,
+        "cv_percent": null
+      },
+      "actual_elapsed_s": {
+        "n": 5,
+        "values": [
+          60.077,
+          60.048,
+          60.116,
+          60.197,
+          60.014
+        ],
+        "median": 60.077,
+        "mean": 60.09,
+        "sample_stdev": 0.07,
+        "min": 60.014,
+        "max": 60.197,
+        "q1": 60.048,
+        "q3": 60.116,
+        "iqr": 0.068,
+        "cv_percent": 0.116
+      },
+      "correct_rate": 1.0,
+      "success_rate": 1.0
+    },
+    "B3_100000_c10": {
+      "config": "B3",
+      "size": 100000,
+      "concurrency": 10,
+      "runs": 5,
+      "median_latency_s": {
+        "n": 5,
+        "values": [
+          0.078239,
+          0.065906,
+          0.074813,
+          0.093056,
+          0.061061
+        ],
+        "median": 0.074813,
+        "mean": 0.074615,
+        "sample_stdev": 0.012377,
+        "min": 0.061061,
+        "max": 0.093056,
+        "q1": 0.065906,
+        "q3": 0.078239,
+        "iqr": 0.012333,
+        "cv_percent": 16.588
+      },
+      "p95_latency_s": {
+        "n": 5,
+        "values": [
+          0.399724,
+          0.386271,
+          0.581018,
+          0.569231,
+          0.345695
+        ],
+        "median": 0.399724,
+        "mean": 0.456388,
+        "sample_stdev": 0.11028,
+        "min": 0.345695,
+        "max": 0.581018,
+        "q1": 0.386271,
+        "q3": 0.569231,
+        "iqr": 0.18296,
+        "cv_percent": 24.164
+      },
+      "p99_latency_s": {
+        "n": 5,
+        "values": [
+          0.508156,
+          0.572457,
+          0.67725,
+          0.741208,
+          0.429495
+        ],
+        "median": 0.572457,
+        "mean": 0.585713,
+        "sample_stdev": 0.125651,
+        "min": 0.429495,
+        "max": 0.741208,
+        "q1": 0.508156,
+        "q3": 0.67725,
+        "iqr": 0.169094,
+        "cv_percent": 21.453
+      },
+      "success_throughput_rps": {
+        "n": 5,
+        "values": [
+          37.074,
+          53.462,
+          43.488,
+          38.796,
+          53.298
+        ],
+        "median": 43.488,
+        "mean": 45.224,
+        "sample_stdev": 7.807,
+        "min": 37.074,
+        "max": 53.462,
+        "q1": 38.796,
+        "q3": 53.298,
+        "iqr": 14.502,
+        "cv_percent": 17.263
+      },
+      "correct_throughput_rps": {
+        "n": 5,
+        "values": [
+          37.074,
+          53.462,
+          43.488,
+          38.796,
+          53.298
+        ],
+        "median": 43.488,
+        "mean": 45.224,
+        "sample_stdev": 7.807,
+        "min": 37.074,
+        "max": 53.462,
+        "q1": 38.796,
+        "q3": 53.298,
+        "iqr": 14.502,
+        "cv_percent": 17.263
+      },
+      "requests": {
+        "n": 5,
+        "values": [
+          2953.0,
+          3224.0,
+          2613.0,
+          2349.0,
+          3361.0
+        ],
+        "median": 2953.0,
+        "mean": 2900.0,
+        "sample_stdev": 420.0,
+        "min": 2349.0,
+        "max": 3361.0,
+        "q1": 2613.0,
+        "q3": 3224.0,
+        "iqr": 611.0,
+        "cv_percent": 14.483
+      },
+      "success": {
+        "n": 5,
+        "values": [
+          2953.0,
+          3224.0,
+          2613.0,
+          2349.0,
+          3361.0
+        ],
+        "median": 2953.0,
+        "mean": 2900.0,
+        "sample_stdev": 420.0,
+        "min": 2349.0,
+        "max": 3361.0,
+        "q1": 2613.0,
+        "q3": 3224.0,
+        "iqr": 611.0,
+        "cv_percent": 14.483
+      },
+      "correct": {
+        "n": 5,
+        "values": [
+          2953.0,
+          3224.0,
+          2613.0,
+          2349.0,
+          3361.0
+        ],
+        "median": 2953.0,
+        "mean": 2900.0,
+        "sample_stdev": 420.0,
+        "min": 2349.0,
+        "max": 3361.0,
+        "q1": 2613.0,
+        "q3": 3224.0,
+        "iqr": 611.0,
+        "cv_percent": 14.483
+      },
+      "failed": {
+        "n": 5,
+        "values": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "mean": 0.0,
+        "sample_stdev": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "q1": 0.0,
+        "q3": 0.0,
+        "iqr": 0.0,
+        "cv_percent": null
+      },
+      "actual_elapsed_s": {
+        "n": 5,
+        "values": [
+          79.651,
+          60.305,
+          60.086,
+          60.547,
+          63.061
+        ],
+        "median": 60.547,
+        "mean": 64.73,
+        "sample_stdev": 8.427,
+        "min": 60.086,
+        "max": 79.651,
+        "q1": 60.305,
+        "q3": 63.061,
+        "iqr": 2.756,
+        "cv_percent": 13.019
+      },
+      "correct_rate": 1.0,
+      "success_rate": 1.0
+    },
+    "B3_100000_c50": {
+      "config": "B3",
+      "size": 100000,
+      "concurrency": 50,
+      "runs": 5,
+      "median_latency_s": {
+        "n": 5,
+        "values": [
+          1.511506,
+          1.57962,
+          0.229084,
+          0.319955,
+          0.366508
+        ],
+        "median": 0.366508,
+        "mean": 0.801335,
+        "sample_stdev": 0.681605,
+        "min": 0.229084,
+        "max": 1.57962,
+        "q1": 0.319955,
+        "q3": 1.511506,
+        "iqr": 1.191551,
+        "cv_percent": 85.059
+      },
+      "p95_latency_s": {
+        "n": 5,
+        "values": [
+          3.359602,
+          3.851298,
+          3.883445,
+          2.72552,
+          2.633528
+        ],
+        "median": 3.359602,
+        "mean": 3.290679,
+        "sample_stdev": 0.596169,
+        "min": 2.633528,
+        "max": 3.883445,
+        "q1": 2.72552,
+        "q3": 3.851298,
+        "iqr": 1.125778,
+        "cv_percent": 18.117
+      },
+      "p99_latency_s": {
+        "n": 5,
+        "values": [
+          3.869189,
+          4.684265,
+          4.422933,
+          3.244343,
+          2.864146
+        ],
+        "median": 3.869189,
+        "mean": 3.816975,
+        "sample_stdev": 0.767772,
+        "min": 2.864146,
+        "max": 4.684265,
+        "q1": 3.244343,
+        "q3": 4.422933,
+        "iqr": 1.17859,
+        "cv_percent": 20.115
+      },
+      "success_throughput_rps": {
+        "n": 5,
+        "values": [
+          35.828,
+          30.821,
+          33.694,
+          45.707,
+          45.886
+        ],
+        "median": 35.828,
+        "mean": 38.387,
+        "sample_stdev": 6.993,
+        "min": 30.821,
+        "max": 45.886,
+        "q1": 33.694,
+        "q3": 45.707,
+        "iqr": 12.013,
+        "cv_percent": 18.217
+      },
+      "correct_throughput_rps": {
+        "n": 5,
+        "values": [
+          35.828,
+          30.821,
+          33.694,
+          45.707,
+          45.886
+        ],
+        "median": 35.828,
+        "mean": 38.387,
+        "sample_stdev": 6.993,
+        "min": 30.821,
+        "max": 45.886,
+        "q1": 33.694,
+        "q3": 45.707,
+        "iqr": 12.013,
+        "cv_percent": 18.217
+      },
+      "requests": {
+        "n": 5,
+        "values": [
+          2183.0,
+          1909.0,
+          2052.0,
+          2782.0,
+          2791.0
+        ],
+        "median": 2183.0,
+        "mean": 2343.0,
+        "sample_stdev": 416.0,
+        "min": 1909.0,
+        "max": 2791.0,
+        "q1": 2052.0,
+        "q3": 2782.0,
+        "iqr": 730.0,
+        "cv_percent": 17.752
+      },
+      "success": {
+        "n": 5,
+        "values": [
+          2183.0,
+          1909.0,
+          2052.0,
+          2782.0,
+          2791.0
+        ],
+        "median": 2183.0,
+        "mean": 2343.0,
+        "sample_stdev": 416.0,
+        "min": 1909.0,
+        "max": 2791.0,
+        "q1": 2052.0,
+        "q3": 2782.0,
+        "iqr": 730.0,
+        "cv_percent": 17.752
+      },
+      "correct": {
+        "n": 5,
+        "values": [
+          2183.0,
+          1909.0,
+          2052.0,
+          2782.0,
+          2791.0
+        ],
+        "median": 2183.0,
+        "mean": 2343.0,
+        "sample_stdev": 416.0,
+        "min": 1909.0,
+        "max": 2791.0,
+        "q1": 2052.0,
+        "q3": 2782.0,
+        "iqr": 730.0,
+        "cv_percent": 17.752
+      },
+      "failed": {
+        "n": 5,
+        "values": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "mean": 0.0,
+        "sample_stdev": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "q1": 0.0,
+        "q3": 0.0,
+        "iqr": 0.0,
+        "cv_percent": null
+      },
+      "actual_elapsed_s": {
+        "n": 5,
+        "values": [
+          60.931,
+          61.939,
+          60.9,
+          60.866,
+          60.824
+        ],
+        "median": 60.9,
+        "mean": 61.092,
+        "sample_stdev": 0.475,
+        "min": 60.824,
+        "max": 61.939,
+        "q1": 60.866,
+        "q3": 60.931,
+        "iqr": 0.065,
+        "cv_percent": 0.778
+      },
+      "correct_rate": 1.0,
+      "success_rate": 1.0
+    },
+    "B3_2000000_c1": {
+      "config": "B3",
+      "size": 2000000,
+      "concurrency": 1,
+      "runs": 5,
+      "median_latency_s": {
+        "n": 5,
+        "values": [
+          0.108489,
+          0.067396,
+          0.059477,
+          0.118319,
+          0.105881
+        ],
+        "median": 0.105881,
+        "mean": 0.091912,
+        "sample_stdev": 0.026553,
+        "min": 0.059477,
+        "max": 0.118319,
+        "q1": 0.067396,
+        "q3": 0.108489,
+        "iqr": 0.041093,
+        "cv_percent": 28.889
+      },
+      "p95_latency_s": {
+        "n": 5,
+        "values": [
+          0.327155,
+          0.360265,
+          0.330775,
+          0.347893,
+          0.327922
+        ],
+        "median": 0.330775,
+        "mean": 0.338802,
+        "sample_stdev": 0.014678,
+        "min": 0.327155,
+        "max": 0.360265,
+        "q1": 0.327922,
+        "q3": 0.347893,
+        "iqr": 0.019971,
+        "cv_percent": 4.332
+      },
+      "p99_latency_s": {
+        "n": 5,
+        "values": [
+          0.357768,
+          0.398263,
+          0.365475,
+          0.375369,
+          0.350236
+        ],
+        "median": 0.365475,
+        "mean": 0.369422,
+        "sample_stdev": 0.018619,
+        "min": 0.350236,
+        "max": 0.398263,
+        "q1": 0.357768,
+        "q3": 0.375369,
+        "iqr": 0.017601,
+        "cv_percent": 5.04
+      },
+      "success_throughput_rps": {
+        "n": 5,
+        "values": [
+          5.133,
+          4.633,
+          5.413,
+          4.767,
+          5.167
+        ],
+        "median": 5.133,
+        "mean": 5.023,
+        "sample_stdev": 0.317,
+        "min": 4.633,
+        "max": 5.413,
+        "q1": 4.767,
+        "q3": 5.167,
+        "iqr": 0.4,
+        "cv_percent": 6.311
+      },
+      "correct_throughput_rps": {
+        "n": 5,
+        "values": [
+          5.133,
+          4.633,
+          5.413,
+          4.767,
+          5.167
+        ],
+        "median": 5.133,
+        "mean": 5.023,
+        "sample_stdev": 0.317,
+        "min": 4.633,
+        "max": 5.413,
+        "q1": 4.767,
+        "q3": 5.167,
+        "iqr": 0.4,
+        "cv_percent": 6.311
+      },
+      "requests": {
+        "n": 5,
+        "values": [
+          308.0,
+          278.0,
+          325.0,
+          286.0,
+          310.0
+        ],
+        "median": 308.0,
+        "mean": 301.0,
+        "sample_stdev": 19.0,
+        "min": 278.0,
+        "max": 325.0,
+        "q1": 286.0,
+        "q3": 310.0,
+        "iqr": 24.0,
+        "cv_percent": 6.304
+      },
+      "success": {
+        "n": 5,
+        "values": [
+          308.0,
+          278.0,
+          325.0,
+          286.0,
+          310.0
+        ],
+        "median": 308.0,
+        "mean": 301.0,
+        "sample_stdev": 19.0,
+        "min": 278.0,
+        "max": 325.0,
+        "q1": 286.0,
+        "q3": 310.0,
+        "iqr": 24.0,
+        "cv_percent": 6.304
+      },
+      "correct": {
+        "n": 5,
+        "values": [
+          308.0,
+          278.0,
+          325.0,
+          286.0,
+          310.0
+        ],
+        "median": 308.0,
+        "mean": 301.0,
+        "sample_stdev": 19.0,
+        "min": 278.0,
+        "max": 325.0,
+        "q1": 286.0,
+        "q3": 310.0,
+        "iqr": 24.0,
+        "cv_percent": 6.304
+      },
+      "failed": {
+        "n": 5,
+        "values": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "mean": 0.0,
+        "sample_stdev": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "q1": 0.0,
+        "q3": 0.0,
+        "iqr": 0.0,
+        "cv_percent": null
+      },
+      "actual_elapsed_s": {
+        "n": 5,
+        "values": [
+          60.0,
+          60.0,
+          60.045,
+          60.0,
+          60.0
+        ],
+        "median": 60.0,
+        "mean": 60.009,
+        "sample_stdev": 0.02,
+        "min": 60.0,
+        "max": 60.045,
+        "q1": 60.0,
+        "q3": 60.0,
+        "iqr": 0.0,
+        "cv_percent": 0.033
+      },
+      "correct_rate": 1.0,
+      "success_rate": 1.0
+    },
+    "B3_2000000_c10": {
+      "config": "B3",
+      "size": 2000000,
+      "concurrency": 10,
+      "runs": 5,
+      "median_latency_s": {
+        "n": 5,
+        "values": [
+          0.270153,
+          0.064112,
+          0.185178,
+          0.2334,
+          0.060233
+        ],
+        "median": 0.185178,
+        "mean": 0.162615,
+        "sample_stdev": 0.096526,
+        "min": 0.060233,
+        "max": 0.270153,
+        "q1": 0.064112,
+        "q3": 0.2334,
+        "iqr": 0.169288,
+        "cv_percent": 59.359
+      },
+      "p95_latency_s": {
+        "n": 5,
+        "values": [
+          1.132648,
+          2.668815,
+          1.872996,
+          1.047921,
+          5.158583
+        ],
+        "median": 1.872996,
+        "mean": 2.376193,
+        "sample_stdev": 1.687546,
+        "min": 1.047921,
+        "max": 5.158583,
+        "q1": 1.132648,
+        "q3": 2.668815,
+        "iqr": 1.536167,
+        "cv_percent": 71.019
+      },
+      "p99_latency_s": {
+        "n": 5,
+        "values": [
+          1.386501,
+          3.59053,
+          2.177071,
+          1.201886,
+          5.32752
+        ],
+        "median": 2.177071,
+        "mean": 2.736702,
+        "sample_stdev": 1.727227,
+        "min": 1.201886,
+        "max": 5.32752,
+        "q1": 1.386501,
+        "q3": 3.59053,
+        "iqr": 2.204029,
+        "cv_percent": 63.113
+      },
+      "success_throughput_rps": {
+        "n": 5,
+        "values": [
+          20.689,
+          8.771,
+          13.615,
+          21.9,
+          5.284
+        ],
+        "median": 13.615,
+        "mean": 14.052,
+        "sample_stdev": 7.256,
+        "min": 5.284,
+        "max": 21.9,
+        "q1": 8.771,
+        "q3": 20.689,
+        "iqr": 11.918,
+        "cv_percent": 51.638
+      },
+      "correct_throughput_rps": {
+        "n": 5,
+        "values": [
+          20.689,
+          8.771,
+          13.615,
+          21.9,
+          5.284
+        ],
+        "median": 13.615,
+        "mean": 14.052,
+        "sample_stdev": 7.256,
+        "min": 5.284,
+        "max": 21.9,
+        "q1": 8.771,
+        "q3": 20.689,
+        "iqr": 11.918,
+        "cv_percent": 51.638
+      },
+      "requests": {
+        "n": 5,
+        "values": [
+          1259.0,
+          538.0,
+          821.0,
+          1327.0,
+          324.0
+        ],
+        "median": 821.0,
+        "mean": 854.0,
+        "sample_stdev": 439.0,
+        "min": 324.0,
+        "max": 1327.0,
+        "q1": 538.0,
+        "q3": 1259.0,
+        "iqr": 721.0,
+        "cv_percent": 51.417
+      },
+      "success": {
+        "n": 5,
+        "values": [
+          1259.0,
+          538.0,
+          821.0,
+          1327.0,
+          324.0
+        ],
+        "median": 821.0,
+        "mean": 854.0,
+        "sample_stdev": 439.0,
+        "min": 324.0,
+        "max": 1327.0,
+        "q1": 538.0,
+        "q3": 1259.0,
+        "iqr": 721.0,
+        "cv_percent": 51.417
+      },
+      "correct": {
+        "n": 5,
+        "values": [
+          1259.0,
+          538.0,
+          821.0,
+          1327.0,
+          324.0
+        ],
+        "median": 821.0,
+        "mean": 854.0,
+        "sample_stdev": 439.0,
+        "min": 324.0,
+        "max": 1327.0,
+        "q1": 538.0,
+        "q3": 1259.0,
+        "iqr": 721.0,
+        "cv_percent": 51.417
+      },
+      "failed": {
+        "n": 5,
+        "values": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "mean": 0.0,
+        "sample_stdev": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "q1": 0.0,
+        "q3": 0.0,
+        "iqr": 0.0,
+        "cv_percent": null
+      },
+      "actual_elapsed_s": {
+        "n": 5,
+        "values": [
+          60.853,
+          61.34,
+          60.299,
+          60.592,
+          61.312
+        ],
+        "median": 60.853,
+        "mean": 60.879,
+        "sample_stdev": 0.453,
+        "min": 60.299,
+        "max": 61.34,
+        "q1": 60.592,
+        "q3": 61.312,
+        "iqr": 0.72,
+        "cv_percent": 0.744
+      },
+      "correct_rate": 1.0,
+      "success_rate": 1.0
+    },
+    "B3_2000000_c50": {
+      "config": "B3",
+      "size": 2000000,
+      "concurrency": 50,
+      "runs": 5,
+      "median_latency_s": {
+        "n": 5,
+        "values": [
+          0.063129,
+          8.192177,
+          3.193472,
+          0.392911,
+          4.068432
+        ],
+        "median": 3.193472,
+        "mean": 3.182024,
+        "sample_stdev": 3.293711,
+        "min": 0.063129,
+        "max": 8.192177,
+        "q1": 0.392911,
+        "q3": 4.068432,
+        "iqr": 3.675521,
+        "cv_percent": 103.51
+      },
+      "p95_latency_s": {
+        "n": 5,
+        "values": [
+          14.566095,
+          22.771248,
+          9.042097,
+          7.725106,
+          9.330462
+        ],
+        "median": 9.330462,
+        "mean": 12.687002,
+        "sample_stdev": 6.212792,
+        "min": 7.725106,
+        "max": 22.771248,
+        "q1": 9.042097,
+        "q3": 14.566095,
+        "iqr": 5.523998,
+        "cv_percent": 48.97
+      },
+      "p99_latency_s": {
+        "n": 5,
+        "values": [
+          16.746148,
+          24.208463,
+          9.783822,
+          8.529072,
+          10.169847
+        ],
+        "median": 10.169847,
+        "mean": 13.88747,
+        "sample_stdev": 6.596742,
+        "min": 8.529072,
+        "max": 24.208463,
+        "q1": 9.783822,
+        "q3": 16.746148,
+        "iqr": 6.962326,
+        "cv_percent": 47.501
+      },
+      "success_throughput_rps": {
+        "n": 5,
+        "values": [
+          8.64,
+          5.255,
+          14.436,
+          17.124,
+          13.285
+        ],
+        "median": 13.285,
+        "mean": 11.748,
+        "sample_stdev": 4.752,
+        "min": 5.255,
+        "max": 17.124,
+        "q1": 8.64,
+        "q3": 14.436,
+        "iqr": 5.796,
+        "cv_percent": 40.449
+      },
+      "correct_throughput_rps": {
+        "n": 5,
+        "values": [
+          8.64,
+          5.255,
+          14.436,
+          17.124,
+          13.285
+        ],
+        "median": 13.285,
+        "mean": 11.748,
+        "sample_stdev": 4.752,
+        "min": 5.255,
+        "max": 17.124,
+        "q1": 8.64,
+        "q3": 14.436,
+        "iqr": 5.796,
+        "cv_percent": 40.449
+      },
+      "requests": {
+        "n": 5,
+        "values": [
+          548.0,
+          343.0,
+          912.0,
+          1063.0,
+          847.0
+        ],
+        "median": 847.0,
+        "mean": 743.0,
+        "sample_stdev": 291.0,
+        "min": 343.0,
+        "max": 1063.0,
+        "q1": 548.0,
+        "q3": 912.0,
+        "iqr": 364.0,
+        "cv_percent": 39.187
+      },
+      "success": {
+        "n": 5,
+        "values": [
+          548.0,
+          343.0,
+          912.0,
+          1063.0,
+          847.0
+        ],
+        "median": 847.0,
+        "mean": 743.0,
+        "sample_stdev": 291.0,
+        "min": 343.0,
+        "max": 1063.0,
+        "q1": 548.0,
+        "q3": 912.0,
+        "iqr": 364.0,
+        "cv_percent": 39.187
+      },
+      "correct": {
+        "n": 5,
+        "values": [
+          548.0,
+          343.0,
+          912.0,
+          1063.0,
+          847.0
+        ],
+        "median": 847.0,
+        "mean": 743.0,
+        "sample_stdev": 291.0,
+        "min": 343.0,
+        "max": 1063.0,
+        "q1": 548.0,
+        "q3": 912.0,
+        "iqr": 364.0,
+        "cv_percent": 39.187
+      },
+      "failed": {
+        "n": 5,
+        "values": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "mean": 0.0,
+        "sample_stdev": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "q1": 0.0,
+        "q3": 0.0,
+        "iqr": 0.0,
+        "cv_percent": null
+      },
+      "actual_elapsed_s": {
+        "n": 5,
+        "values": [
+          63.422,
+          65.269,
+          63.174,
+          62.076,
+          63.757
+        ],
+        "median": 63.422,
+        "mean": 63.54,
+        "sample_stdev": 1.154,
+        "min": 62.076,
+        "max": 65.269,
+        "q1": 63.174,
+        "q3": 63.757,
+        "iqr": 0.583,
+        "cv_percent": 1.816
+      },
+      "correct_rate": 1.0,
+      "success_rate": 1.0
+    }
+  },
+  "recommendation": {
+    "median_cv_percent_across_cells": 5.88,
+    "cells_with_cv_over_10_percent": 8,
+    "more_repetitions_justified": true,
+    "rationale": "pilot n=5 quantifies spread; larger n would be needed before any comparative significance test or CI."
+  }
+}
